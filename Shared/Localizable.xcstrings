@@ -321,6 +321,16 @@
         }
       }
     },
+    "Ask your bank for a gambling block — most large banks have one, it is free, and it works even if every app fails.\n\nSelf-exclude at the operator. Legal markets have registers; offshore sites have email. Both are worth the ten minutes.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Попроси в банке блокировку азартных платежей — у крупных банков она есть, она бесплатна и работает, даже если подведёт каждое приложение.\n\nСамоисключись у оператора. В легальных рынках есть реестры, у офшорных — почта. Оба стоят десяти минут."
+          }
+        }
+      }
+    },
     "B RETURNS 96%": {
       "localizations": {
         "ru": {
@@ -747,6 +757,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Каждый эксперимент здесь гоняет настоящую математику машины — те же числа, что индустрия пишет в своих внутренних таблицах. Выиграть тут нечего: ни монет, ни призов. Это и есть урок. Начни с 01."
+          }
+        }
+      }
+    },
+    "Everything in 0bet is free — the shield, the intelligence, the course. The whole project is open source. If it bought you a morning you didn't have to fix, you can support it — pay what you can, from a dollar. The project lives at github.com/egorfedorov/0bet.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Всё в 0bet бесплатно — щит, разведка, курс. Проект целиком в открытом коде. Если он купил тебе утро, которое не надо чинить — его можно поддержать: сколько можешь, от доллара. Проект живёт на github.com/egorfedorov/0bet."
           }
         }
       }
