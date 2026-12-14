@@ -206,3 +206,11 @@ in distress:
 - reading copy is WHITE; grey (0x8A, 5.6:1) is for genuine footnotes and structure only
 - body 16pt with lineSpacing 5; hooks and punchlines 17pt; titles 28 semibold
 - the mono-caps machine-voice statements stay (they are brand) but never below 11pt, white
+
+## Localization marathon — hard-won facts (2026-12)
+- 34 target languages registered in knownRegions: ar ca cs da de el en es fi fr he hi hr hu id it ja ko ms nb nl pl pt ro ru sk sl sv th tr uk vi zh-Hans zh-Hant.
+- Pipeline: `python3 scripts/loc-templates.py <lang>` writes 10 wave templates (keys as comments) into build/loc/<lang>-w01..w10.py; fill VALS positionally, apply with `python3 scripts/loc-batch.py <lang> build/loc/<lang>-wNN.py`. Waves are contiguous chunks of the alphabetically sorted key list — identical across languages, so keys never need re-reading after the first time.
+- NEVER write waves from memory of keys: invented keys shift positions silently (counts can still match). Always translate against the template comments or a verified key list.
+- CRITICAL: long Devin sessions can degrade generation of NON-LATIN scripts (ja/zh/ko/th/ar/he/hi/el/uk — content characters silently drop out, leaving punctuation-only garbage). Latin scripts (incl. vi, tr, fi with diacritics) stay fine. Before writing any non-Latin wave, round-trip-test one sentence; if broken, do those languages in a fresh session.
+- Missing translations fall back to English — safe to ship partial coverage; garbage entries are NOT safe (purge them).
+- Helpline rows route by region not language; numbers must be verified from official sources, never invented.
