@@ -24,10 +24,10 @@ enum Course {
             Xray(day: 1, title: "The streamer's money", teaser: "who pays for the wins you watch", live: true),
             Xray(day: 2, title: "Return versions", teaser: "same game, three prices", live: true),
             Xray(day: 3, title: "The VIP script", teaser: "why they write at night", live: true),
-            Xray(day: 4, title: "The weighted reel", teaser: "engineered almost · soon", live: false),
-            Xray(day: 5, title: "Loss disguised as win", teaser: "when the machine cheers your loss · soon", live: false),
-            Xray(day: 6, title: "The bonus conveyor", teaser: "what wagering requirements are · soon", live: false),
-            Xray(day: 7, title: "Speed", teaser: "why spins got faster every year · soon", live: false),
+            Xray(day: 4, title: "The weighted reel", teaser: "engineered almost", live: true),
+            Xray(day: 5, title: "Loss disguised as win", teaser: "when the machine cheers your loss", live: true),
+            Xray(day: 6, title: "The bonus conveyor", teaser: "what wagering requirements are", live: true),
+            Xray(day: 7, title: "Speed", teaser: "why spins got faster every year", live: true),
         ]),
         XrayAct(name: "YOU", xrays: [
             Xray(day: 8, title: "Variable ratio", teaser: "the strongest schedule ever measured · soon", live: false),
@@ -66,6 +66,10 @@ enum Course {
         case 1: XrayStreamerScreen()
         case 2: XrayRtpScreen()
         case 3: XrayVipScreen()
+        case 4: XrayNearMissScreen()
+        case 5: XrayLdwScreen()
+        case 6: XrayWagerScreen()
+        case 7: XraySpeedScreen()
         default: EmptyView()
         }
     }

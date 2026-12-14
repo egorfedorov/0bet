@@ -8,18 +8,24 @@
 
 /* Begin PBXBuildFile section */
 		0070F9BF0BABE320D0CA968F /* InkFont.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75C2004F025A3D9DEBB15918 /* InkFont.swift */; };
+		049414B31FD6A7262A3E99A0 /* FONTS.md in Resources */ = {isa = PBXBuildFile; fileRef = 9C4742CB4CF9A58CBECC5181 /* FONTS.md */; };
 		0537ECA01C8424F8D583E3AC /* Ink.swift in Sources */ = {isa = PBXBuildFile; fileRef = D675C853962BC34685BDF938 /* Ink.swift */; };
 		0803F14DCCB7DC91B9F77CF0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 03136A18A4FA7B09BAD22B6B /* Assets.xcassets */; };
 		0A36082C6CF0FE31CB37D7C7 /* OnboardingScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 448AE408A429332A12C25987 /* OnboardingScreen.swift */; };
 		0A76589563AD325ECE846AA8 /* casino-domains.txt in Resources */ = {isa = PBXBuildFile; fileRef = D17CE670541265FB51021704 /* casino-domains.txt */; };
+		0DA4562B76AE3B5C1044F334 /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 732A26A8B9B58A7084FB6648 /* OFL.txt */; };
 		0ECE9E0BD9368221C1F9B4CB /* JetBrainsMono-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 27828F964D07B436B495CF8E /* JetBrainsMono-Regular.ttf */; };
 		0F1A512AEF6691F7C566883D /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 1870FA47A6C94BE50600B641 /* Localizable.xcstrings */; };
+		126B9F2AE7A8467E4ED67B15 /* FONTS.md in Resources */ = {isa = PBXBuildFile; fileRef = 9C4742CB4CF9A58CBECC5181 /* FONTS.md */; };
 		196A6540E275F87151CC6847 /* blockerList.json in Resources */ = {isa = PBXBuildFile; fileRef = A31185011FF32F57A1CC7FF0 /* blockerList.json */; };
 		1D9A907C7B41F31E4127B508 /* MedeoSans-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B8B6AF6C7277F662CA123FA8 /* MedeoSans-Variable.ttf */; };
 		23ABA2D6D04C36BB017D66CE /* OperatorScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6D77D2700139A2595AABE3F /* OperatorScreen.swift */; };
 		2572523C4E109FC3E0CB671C /* LabScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D6E7D68070B56FCF1012947 /* LabScreen.swift */; };
 		279E0E9736696383503EF392 /* Notify.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD24C08464F8BE5DF262DFFD /* Notify.swift */; };
+		2BD833E2AFF8E6040DEC2BDD /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 732A26A8B9B58A7084FB6648 /* OFL.txt */; };
+		2C4C81D6882D75D5DA032176 /* FONTS.md in Resources */ = {isa = PBXBuildFile; fileRef = 9C4742CB4CF9A58CBECC5181 /* FONTS.md */; };
 		2CA35B75DA3B409FA86C826E /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 1870FA47A6C94BE50600B641 /* Localizable.xcstrings */; };
+		3129EFAB4D72290BA7F82224 /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 732A26A8B9B58A7084FB6648 /* OFL.txt */; };
 		379296DEC99928017ADB5C75 /* MonteCarlo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CA6F62B14F22C3A7C17B677 /* MonteCarlo.swift */; };
 		396A86ECA255F40F29B3F6D1 /* DNSShield.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0F9F235B2BBF47E67AB11E /* DNSShield.swift */; };
 		3AE2E4CE080059FF4478436B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 03136A18A4FA7B09BAD22B6B /* Assets.xcassets */; };
@@ -27,8 +33,10 @@
 		3F00D3F1DE13F0C53194FFBA /* DayStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4819F858F7FE357C62050BF /* DayStore.swift */; };
 		40E098DEA86973611C677E79 /* Ink.swift in Sources */ = {isa = PBXBuildFile; fileRef = D675C853962BC34685BDF938 /* Ink.swift */; };
 		413CC539CDAA9003E07E6074 /* CommitmentScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 441D57E446FEA0D313FF7458 /* CommitmentScreen.swift */; };
+		41BFEF381BFBB0B7DE9F4B09 /* XrayLdwScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBFD3E2CBFA763F968884F00 /* XrayLdwScreen.swift */; };
 		42BFED778979AA9FF2B6279C /* DayStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4819F858F7FE357C62050BF /* DayStore.swift */; };
 		4315ACD05A420E3BD5B60716 /* MonteCarlo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CA6F62B14F22C3A7C17B677 /* MonteCarlo.swift */; };
+		4979203E58AF74151D9315D0 /* XraySpeedScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3452F93B15B2E2C21086D56D /* XraySpeedScreen.swift */; };
 		4B79B5841D34D03778965386 /* JetBrainsMono-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EE403B8E4F254A39A533DFBD /* JetBrainsMono-Bold.ttf */; };
 		4C66E9D2C64DCE700F066F57 /* InkFont.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75C2004F025A3D9DEBB15918 /* InkFont.swift */; };
 		4E2636CC89F9AE664BF37E4C /* SafariBlocker.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 5723C02E74081D4B943CDF18 /* SafariBlocker.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
@@ -67,6 +75,7 @@
 		961C1217D764EC48890310BA /* TeachingStrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 658B86E0ADF3AF022BD13CDE /* TeachingStrip.swift */; };
 		9639663C33EF06682DCFFA57 /* JetBrainsMono-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EE403B8E4F254A39A533DFBD /* JetBrainsMono-Bold.ttf */; };
 		96565A8E09A5DE6B31F5001E /* JetBrainsMono-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4328D85C60DFC8939163A567 /* JetBrainsMono-Medium.ttf */; };
+		B09140FF3F56E0DF3B9F716C /* XraySpeedScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3452F93B15B2E2C21086D56D /* XraySpeedScreen.swift */; };
 		B0C0F30C2D1E1DB46DFABF5C /* DNSShield.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0F9F235B2BBF47E67AB11E /* DNSShield.swift */; };
 		B15EDA510DAAAA048B52DD2C /* DayScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CBD6A7D7A65A538223BC227 /* DayScreen.swift */; };
 		B2E158A277C55120E6395CA8 /* ShieldPreviewScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3379D10E9FFF6DA520D28C0A /* ShieldPreviewScreen.swift */; };
@@ -74,11 +83,16 @@
 		B4E1B918A0CD16B024720C30 /* UrgeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9001C9B120074E0CE1E2D0BC /* UrgeScreen.swift */; };
 		B58FA59AA1D5F88A8B2890E1 /* WebShield.swift in Sources */ = {isa = PBXBuildFile; fileRef = F83AD557865BA2ACABE16E42 /* WebShield.swift */; };
 		B7315B738ABE4E0E266F363B /* JetBrainsMono-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EE403B8E4F254A39A533DFBD /* JetBrainsMono-Bold.ttf */; };
+		B733F60B6D0B0314935780D3 /* XrayLdwScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBFD3E2CBFA763F968884F00 /* XrayLdwScreen.swift */; };
 		B845388038DC64DFD06ABB99 /* JetBrainsMono-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4328D85C60DFC8939163A567 /* JetBrainsMono-Medium.ttf */; };
 		BA54EB2805BE231464383039 /* ContentBlockerRequestHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16F39EC1089A1B0CC82AB1CC /* ContentBlockerRequestHandler.swift */; };
 		BCB1ACE5FBBA0E4E01A32374 /* MedeoSans-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B8B6AF6C7277F662CA123FA8 /* MedeoSans-Variable.ttf */; };
 		BCFCBAC6127EE2114BF5821D /* UrgeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9001C9B120074E0CE1E2D0BC /* UrgeScreen.swift */; };
 		BF865081C6DBE1082CE0EFF6 /* Ink.swift in Sources */ = {isa = PBXBuildFile; fileRef = D675C853962BC34685BDF938 /* Ink.swift */; };
+		C550B3CEAEA6ACD6610D1492 /* XrayNearMissScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB8D33E965D6CEE5D34B0546 /* XrayNearMissScreen.swift */; };
+		C569745BD95BD01C95E840FC /* XrayNearMissScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB8D33E965D6CEE5D34B0546 /* XrayNearMissScreen.swift */; };
+		C65B65659E8B9F7D0F17BAD4 /* XrayWagerScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D1D67DFB13EBC2DD9D4EB41 /* XrayWagerScreen.swift */; };
+		CCB0B3010850EBDE5AD0EC33 /* XrayWagerScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D1D67DFB13EBC2DD9D4EB41 /* XrayWagerScreen.swift */; };
 		D92DFE207E6FAB06CABA2C65 /* DebugSeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = F52BFB84B08E812D78A8656B /* DebugSeed.swift */; };
 		DAAF6EE597AE98EC8557B089 /* XrayVipScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B751C282D85B9C57DB2D0BF2 /* XrayVipScreen.swift */; };
 		DB2C2583D4B8C0BD56D56451 /* ZerobetMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70497D2AB5BC76BD8C0BD07C /* ZerobetMacApp.swift */; };
@@ -139,6 +153,7 @@
 		12B6BF4C81206FA12827F186 /* LaunchOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchOverlay.swift; sourceTree = "<group>"; };
 		16F39EC1089A1B0CC82AB1CC /* ContentBlockerRequestHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentBlockerRequestHandler.swift; sourceTree = "<group>"; };
 		1870FA47A6C94BE50600B641 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		1D1D67DFB13EBC2DD9D4EB41 /* XrayWagerScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayWagerScreen.swift; sourceTree = "<group>"; };
 		1D6E7D68070B56FCF1012947 /* LabScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabScreen.swift; sourceTree = "<group>"; };
 		25F190D94553BF5FE473B582 /* XrayRtpScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayRtpScreen.swift; sourceTree = "<group>"; };
 		27828F964D07B436B495CF8E /* JetBrainsMono-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "JetBrainsMono-Regular.ttf"; sourceTree = "<group>"; };
@@ -147,6 +162,7 @@
 		2CBD6A7D7A65A538223BC227 /* DayScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayScreen.swift; sourceTree = "<group>"; };
 		30E311B4F774BA2F2DC0C393 /* Course.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Course.swift; sourceTree = "<group>"; };
 		3379D10E9FFF6DA520D28C0A /* ShieldPreviewScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShieldPreviewScreen.swift; sourceTree = "<group>"; };
+		3452F93B15B2E2C21086D56D /* XraySpeedScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XraySpeedScreen.swift; sourceTree = "<group>"; };
 		3CE74F1BBF482E1D6585265F /* ZerobetWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = ZerobetWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		4328D85C60DFC8939163A567 /* JetBrainsMono-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "JetBrainsMono-Medium.ttf"; sourceTree = "<group>"; };
 		441D57E446FEA0D313FF7458 /* CommitmentScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommitmentScreen.swift; sourceTree = "<group>"; };
@@ -159,15 +175,18 @@
 		658B86E0ADF3AF022BD13CDE /* TeachingStrip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeachingStrip.swift; sourceTree = "<group>"; };
 		6F1DD44319ABE802C7FE6C42 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		70497D2AB5BC76BD8C0BD07C /* ZerobetMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZerobetMacApp.swift; sourceTree = "<group>"; };
+		732A26A8B9B58A7084FB6648 /* OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = OFL.txt; sourceTree = "<group>"; };
 		75C2004F025A3D9DEBB15918 /* InkFont.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InkFont.swift; sourceTree = "<group>"; };
 		7B9D9A8D4A628EF688163C31 /* HelpScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelpScreen.swift; sourceTree = "<group>"; };
 		8ED118065FB9B0E9E5C75B7D /* InkType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InkType.swift; sourceTree = "<group>"; };
 		9001C9B120074E0CE1E2D0BC /* UrgeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UrgeScreen.swift; sourceTree = "<group>"; };
 		946E932F1DE86A3EBBBD12AE /* BrandSquares.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandSquares.swift; sourceTree = "<group>"; };
+		9C4742CB4CF9A58CBECC5181 /* FONTS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = FONTS.md; sourceTree = "<group>"; };
 		9D54F58CDCB38998826B1B31 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		A31185011FF32F57A1CC7FF0 /* blockerList.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = blockerList.json; sourceTree = "<group>"; };
 		A40E5825A1CF0B25D3F2D317 /* InkButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InkButton.swift; sourceTree = "<group>"; };
 		A88DF98AD0F9352984A88414 /* XrayStreamerScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayStreamerScreen.swift; sourceTree = "<group>"; };
+		AB8D33E965D6CEE5D34B0546 /* XrayNearMissScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayNearMissScreen.swift; sourceTree = "<group>"; };
 		ACD82B5DE0D447D596E9F38D /* ProvablyFairScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProvablyFairScreen.swift; sourceTree = "<group>"; };
 		ADDA6B0BDD9D345D6DCD0BE4 /* 0bet.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = 0bet.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B751C282D85B9C57DB2D0BF2 /* XrayVipScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayVipScreen.swift; sourceTree = "<group>"; };
@@ -177,6 +196,7 @@
 		C5063F8E5D8D579FFA629AF1 /* blocker.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = blocker.entitlements; sourceTree = "<group>"; };
 		D17CE670541265FB51021704 /* casino-domains.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "casino-domains.txt"; sourceTree = "<group>"; };
 		D675C853962BC34685BDF938 /* Ink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ink.swift; sourceTree = "<group>"; };
+		EBFD3E2CBFA763F968884F00 /* XrayLdwScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayLdwScreen.swift; sourceTree = "<group>"; };
 		EDC73C53D68F0E562FBAA48E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		EE403B8E4F254A39A533DFBD /* JetBrainsMono-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "JetBrainsMono-Bold.ttf"; sourceTree = "<group>"; };
 		F4819F858F7FE357C62050BF /* DayStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayStore.swift; sourceTree = "<group>"; };
@@ -231,10 +251,12 @@
 		5D743922CD1881A4F58B4979 /* Fonts */ = {
 			isa = PBXGroup;
 			children = (
+				9C4742CB4CF9A58CBECC5181 /* FONTS.md */,
 				EE403B8E4F254A39A533DFBD /* JetBrainsMono-Bold.ttf */,
 				4328D85C60DFC8939163A567 /* JetBrainsMono-Medium.ttf */,
 				27828F964D07B436B495CF8E /* JetBrainsMono-Regular.ttf */,
 				B8B6AF6C7277F662CA123FA8 /* MedeoSans-Variable.ttf */,
+				732A26A8B9B58A7084FB6648 /* OFL.txt */,
 			);
 			path = Fonts;
 			sourceTree = "<group>";
@@ -263,9 +285,13 @@
 				ACD82B5DE0D447D596E9F38D /* ProvablyFairScreen.swift */,
 				0665BC26A58B54F571ECA854 /* ThreeNightsScreen.swift */,
 				5B2A9AF513F39890BC460DED /* TurnoverTrapScreen.swift */,
+				EBFD3E2CBFA763F968884F00 /* XrayLdwScreen.swift */,
+				AB8D33E965D6CEE5D34B0546 /* XrayNearMissScreen.swift */,
 				25F190D94553BF5FE473B582 /* XrayRtpScreen.swift */,
+				3452F93B15B2E2C21086D56D /* XraySpeedScreen.swift */,
 				A88DF98AD0F9352984A88414 /* XrayStreamerScreen.swift */,
 				B751C282D85B9C57DB2D0BF2 /* XrayVipScreen.swift */,
+				1D1D67DFB13EBC2DD9D4EB41 /* XrayWagerScreen.swift */,
 			);
 			path = Lab;
 			sourceTree = "<group>";
@@ -477,11 +503,13 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2C4C81D6882D75D5DA032176 /* FONTS.md in Resources */,
 				9639663C33EF06682DCFFA57 /* JetBrainsMono-Bold.ttf in Resources */,
 				96565A8E09A5DE6B31F5001E /* JetBrainsMono-Medium.ttf in Resources */,
 				77F8E5A39EE207798F43DD77 /* JetBrainsMono-Regular.ttf in Resources */,
 				2CA35B75DA3B409FA86C826E /* Localizable.xcstrings in Resources */,
 				BCB1ACE5FBBA0E4E01A32374 /* MedeoSans-Variable.ttf in Resources */,
+				0DA4562B76AE3B5C1044F334 /* OFL.txt in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -498,11 +526,13 @@
 			buildActionMask = 2147483647;
 			files = (
 				3AE2E4CE080059FF4478436B /* Assets.xcassets in Resources */,
+				049414B31FD6A7262A3E99A0 /* FONTS.md in Resources */,
 				4B79B5841D34D03778965386 /* JetBrainsMono-Bold.ttf in Resources */,
 				FDD8040AABFD922B050EC24C /* JetBrainsMono-Medium.ttf in Resources */,
 				0ECE9E0BD9368221C1F9B4CB /* JetBrainsMono-Regular.ttf in Resources */,
 				0F1A512AEF6691F7C566883D /* Localizable.xcstrings in Resources */,
 				1D9A907C7B41F31E4127B508 /* MedeoSans-Variable.ttf in Resources */,
+				2BD833E2AFF8E6040DEC2BDD /* OFL.txt in Resources */,
 				67EFE370C77389B21CE7F54C /* casino-domains.txt in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -512,11 +542,13 @@
 			buildActionMask = 2147483647;
 			files = (
 				0803F14DCCB7DC91B9F77CF0 /* Assets.xcassets in Resources */,
+				126B9F2AE7A8467E4ED67B15 /* FONTS.md in Resources */,
 				B7315B738ABE4E0E266F363B /* JetBrainsMono-Bold.ttf in Resources */,
 				B845388038DC64DFD06ABB99 /* JetBrainsMono-Medium.ttf in Resources */,
 				F46BD489DBA6D5CFA2545E1C /* JetBrainsMono-Regular.ttf in Resources */,
 				59A74E8197D7A28BE25E9B07 /* Localizable.xcstrings in Resources */,
 				7909E0EBF92F4D993C08272E /* MedeoSans-Variable.ttf in Resources */,
+				3129EFAB4D72290BA7F82224 /* OFL.txt in Resources */,
 				0A76589563AD325ECE846AA8 /* casino-domains.txt in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -564,9 +596,13 @@
 				50BBC0F2AA5A856D84B9828A /* TurnoverTrapScreen.swift in Sources */,
 				BCFCBAC6127EE2114BF5821D /* UrgeScreen.swift in Sources */,
 				5C5032B4D006BA539A6B1068 /* WebShield.swift in Sources */,
+				B733F60B6D0B0314935780D3 /* XrayLdwScreen.swift in Sources */,
+				C550B3CEAEA6ACD6610D1492 /* XrayNearMissScreen.swift in Sources */,
 				8C1D7A04724FD9B0FF2B329B /* XrayRtpScreen.swift in Sources */,
+				B09140FF3F56E0DF3B9F716C /* XraySpeedScreen.swift in Sources */,
 				8862854FE4C9C9B590589E5E /* XrayStreamerScreen.swift in Sources */,
 				DAAF6EE597AE98EC8557B089 /* XrayVipScreen.swift in Sources */,
+				CCB0B3010850EBDE5AD0EC33 /* XrayWagerScreen.swift in Sources */,
 				EAE24644F8FBC2E9BB8A1F1A /* ZerobetApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -612,9 +648,13 @@
 				70D39BCB061329CA400A00F7 /* TurnoverTrapScreen.swift in Sources */,
 				B4E1B918A0CD16B024720C30 /* UrgeScreen.swift in Sources */,
 				B58FA59AA1D5F88A8B2890E1 /* WebShield.swift in Sources */,
+				41BFEF381BFBB0B7DE9F4B09 /* XrayLdwScreen.swift in Sources */,
+				C569745BD95BD01C95E840FC /* XrayNearMissScreen.swift in Sources */,
 				EAA2280519B8E2CE559C363A /* XrayRtpScreen.swift in Sources */,
+				4979203E58AF74151D9315D0 /* XraySpeedScreen.swift in Sources */,
 				6C684894A8793FD1B31569B1 /* XrayStreamerScreen.swift in Sources */,
 				837643195CB52C0FD07D4C45 /* XrayVipScreen.swift in Sources */,
+				C65B65659E8B9F7D0F17BAD4 /* XrayWagerScreen.swift in Sources */,
 				DB2C2583D4B8C0BD56D56451 /* ZerobetMacApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
