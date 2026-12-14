@@ -39,24 +39,24 @@ enum Course {
             Xray(day: 14, title: "The memory edit", teaser: "why you remember wins that never paid", live: true),
         ]),
         XrayAct(name: "THE INDUSTRY", xrays: [
-            Xray(day: 15, title: "LTV", teaser: "your price in their spreadsheet · soon", live: false),
-            Xray(day: 16, title: "The mirror business", teaser: "why blocks breed mirrors · soon", live: false),
-            Xray(day: 17, title: "Whales", teaser: "where the revenue really comes from · soon", live: false),
-            Xray(day: 18, title: "The streamer contract", teaser: "the actual paper · soon", live: false),
-            Xray(day: 19, title: "The younger brothers", teaser: "loot boxes and the grey zone · soon", live: false),
-            Xray(day: 20, title: "Offshore", teaser: "why licenses live where they live · soon", live: false),
-            Xray(day: 21, title: "The targeting", teaser: "how ads find the vulnerable · soon", live: false),
+            Xray(day: 15, title: "LTV", teaser: "your price in their spreadsheet", live: true),
+            Xray(day: 16, title: "The mirror business", teaser: "why blocks breed mirrors", live: true),
+            Xray(day: 17, title: "Whales", teaser: "where the revenue really comes from", live: true),
+            Xray(day: 18, title: "The streamer contract", teaser: "the actual paper", live: true),
+            Xray(day: 19, title: "The younger brothers", teaser: "loot boxes and the grey zone", live: true),
+            Xray(day: 20, title: "Offshore", teaser: "why licenses live where they live", live: true),
+            Xray(day: 21, title: "The targeting", teaser: "how ads find the vulnerable", live: true),
         ]),
         XrayAct(name: "THE WAY OUT", xrays: [
-            Xray(day: 22, title: "Why willpower loses", teaser: "the evidence · soon", live: false),
-            Xray(day: 23, title: "Environment beats character", teaser: "the blocking truth · soon", live: false),
-            Xray(day: 24, title: "The urge curve", teaser: "what twenty minutes does · soon", live: false),
-            Xray(day: 25, title: "The money after", teaser: "where it actually goes · soon", live: false),
-            Xray(day: 26, title: "Relapse as data", teaser: "what the machine reads in shame · soon", live: false),
-            Xray(day: 27, title: "I don't vs I can't", teaser: "the identity shift · soon", live: false),
-            Xray(day: 28, title: "The people who make it", teaser: "what the data says · soon", live: false),
-            Xray(day: 29, title: "Your machine, audited", teaser: "your own annual cost · soon", live: false),
-            Xray(day: 30, title: "The last x-ray", teaser: "the only bet the house can't take · soon", live: false),
+            Xray(day: 22, title: "Why willpower loses", teaser: "the evidence", live: true),
+            Xray(day: 23, title: "Environment beats character", teaser: "the blocking truth", live: true),
+            Xray(day: 24, title: "The urge curve", teaser: "what twenty minutes does", live: true),
+            Xray(day: 25, title: "The money after", teaser: "where it actually goes", live: true),
+            Xray(day: 26, title: "Relapse as data", teaser: "what the machine reads in shame", live: true),
+            Xray(day: 27, title: "I don't vs I can't", teaser: "the identity shift", live: true),
+            Xray(day: 28, title: "The people who make it", teaser: "what the data says", live: true),
+            Xray(day: 29, title: "Your machine, audited", teaser: "your own annual cost", live: true),
+            Xray(day: 30, title: "The last x-ray", teaser: "the only bet the house can't take", live: true),
         ]),
     ] }
 
@@ -77,6 +77,22 @@ enum Course {
         case 12: XrayWinnerCurseScreen()
         case 13: XrayTiltScreen()
         case 14: XrayMemoryEditScreen()
+        case 15: XrayLtvScreen()
+        case 16: XrayMirrorsScreen()
+        case 17: XrayWhalesScreen()
+        case 18: XrayContractScreen()
+        case 19: XrayLootScreen()
+        case 20: XrayOffshoreScreen()
+        case 21: XrayTargetingScreen()
+        case 22: XrayWillpowerScreen()
+        case 23: XrayEnvironmentScreen()
+        case 24: XrayUrgeCurveScreen()
+        case 25: XrayMoneyAfterScreen()
+        case 26: XrayRelapseScreen()
+        case 27: XrayIdentityScreen()
+        case 28: XrayRecoveryScreen()
+        case 29: XrayAuditScreen()
+        case 30: XrayLastScreen()
         default: EmptyView()
         }
     }

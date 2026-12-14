@@ -1,18 +1,22 @@
 import SwiftUI
 
-/// The launch of 0bet is the inversion of the promise of 1oto: five hollow squares, and nothing
-/// ever fills them. The word types once, the scan runs once, and the day begins.
+/// The launch of 0bet: one hollow square draws itself, and nothing ever fills it.
+/// The word types once, and the day begins. One square — not five: five belonged to the old app.
 struct LaunchOverlay: View {
     @Binding var done: Bool
 
     @State private var typed = ""
+    @State private var drawn: CGFloat = 0
     private let line = "zero bets a day."
 
     var body: some View {
         ZStack {
             Ink.black.ignoresSafeArea()
             VStack(spacing: 0) {
-                BrandSquares(size: 26, gap: 8)
+                Rectangle()
+                    .trim(from: 0, to: drawn)
+                    .stroke(Ink.white, lineWidth: 2)
+                    .frame(width: 58, height: 58)
                 Text("0bet")
                     .font(InkFont.sans(34, weight: .semibold))
                     .foregroundStyle(Ink.white)
@@ -31,6 +35,7 @@ struct LaunchOverlay: View {
             }
         }
         .task {
+            withAnimation(.easeInOut(duration: 0.7)) { drawn = 1 }
             for i in 0...line.count {
                 typed = String(line.prefix(i))
                 try? await Task.sleep(for: .milliseconds(55))

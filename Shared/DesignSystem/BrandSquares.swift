@@ -1,24 +1,5 @@
 import SwiftUI
 
-/// The brand of 0bet is the inversion of 1oto: there the middle square of five fills once a day;
-/// here nothing ever fills. The empty square is the product.
-struct BrandSquares: View {
-    var size: CGFloat = 22
-    var gap: CGFloat = 7
-    var weight: CGFloat = 1.5
-    var color: Color = Ink.white
-
-    var body: some View {
-        HStack(spacing: gap) {
-            ForEach(0..<5, id: \.self) { _ in
-                Rectangle()
-                    .strokeBorder(color, lineWidth: weight)
-                    .frame(width: size, height: size)
-            }
-        }
-    }
-}
-
 /// The one empty square of the day. No corners, no viewfinder, nothing photographic —
 /// a square that stays hollow because nothing was bet. Purity is the point: the casino fills
 /// every pixel with noise; this screen holds one quiet shape.

@@ -19,7 +19,7 @@ struct OnboardingScreen: View {
             Ink.black.ignoresSafeArea()
             VStack(alignment: .leading, spacing: 0) {
                 HStack {
-                    BrandSquares(size: 12, gap: 4, weight: 1, color: Ink.grey)
+                    Rectangle().strokeBorder(Ink.grey, lineWidth: 1).frame(width: 12, height: 12)
                     Spacer()
                     InkLabel("BEFORE THE FIRST DAY · \(page + 1)/3")
                 }
