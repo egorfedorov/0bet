@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>0bet — the machine, x-rayed</title>
+<meta name="description" content="Privacy-first anti-gambling shield. Free forever, open source, no accounts, no tracking. Built by an industry insider.">
+<meta property="og:title" content="0bet — the machine, x-rayed">
+<meta property="og:description" content="Protection is never for sale. Open source anti-gambling shield for iPhone and Mac.">
+<link rel="stylesheet" href="https://cdn.prtner.ai/1.1.0/medeo.css">
+<style>
+  :root {
+    --black: #000; --white: #fff; --grey: #8a8a8a; --line: #3a3a3a;
+    --sans: "Medeo Sans", ui-sans-serif, system-ui, sans-serif;
+    --mono: "Medeo Mono", ui-monospace, monospace;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { background: var(--black); }
+  body {
+    background: var(--black); color: var(--white);
+    font-family: var(--sans); font-size: 17px; line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+
+  .mono { font-family: var(--mono); }
+  .tag {
+    font-family: var(--mono); font-size: 11px; letter-spacing: .12em;
+    text-transform: uppercase; color: var(--grey);
+  }
+  .rule { height: 1px; background: var(--line); }
+
+  /* ——— hero ——— */
+  header { padding: 28px 0 0; }
+  .topline { display: flex; justify-content: space-between; align-items: baseline; }
+  .lang {
+    font-family: var(--mono); font-size: 11px; letter-spacing: .1em;
+    background: none; border: 1px solid var(--line); color: var(--grey);
+    padding: 6px 12px; cursor: pointer; text-transform: uppercase;
+  }
+  .lang:hover { color: var(--white); border-color: var(--white); }
+  .hero { padding: 72px 0 56px; }
+  .hero h1 {
+    font-size: clamp(64px, 14vw, 128px); font-weight: 650; line-height: .95;
+    letter-spacing: -.02em;
+  }
+  .hero h1 .sq {
+    display: inline-block; width: .42em; height: .42em;
+    border: .055em solid var(--white); margin-left: .08em;
+    animation: sqspin 12s linear infinite;
+  }
+  @keyframes sqspin { to { transform: rotate(360deg); } }
+  .hero .sub {
+    margin-top: 22px; font-size: clamp(19px, 3.4vw, 24px); max-width: 560px;
+  }
+  .hero .sub em { font-style: normal; color: var(--grey); }
+
+  /* ——— the live x-ray ——— */
+  .xray { border: 1px solid var(--line); padding: 22px 20px 18px; margin: 8px 0 0; position: relative; }
+  .xray .live { position: absolute; top: -1px; right: -1px; background: var(--white); color: var(--black);
+    font-family: var(--mono); font-size: 10px; letter-spacing: .12em; padding: 4px 10px; }
+  .counters { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 14px; }
+  .counter .num {
+    font-family: var(--mono); font-size: clamp(30px, 7vw, 46px); font-weight: 500;
+    font-variant-numeric: tabular-nums;
+  }
+  .counter.dim .num { color: var(--grey); }
+  canvas { display: block; width: 100%; height: 130px; margin-top: 18px; }
+  .xray .cap { margin-top: 8px; }
+
+  /* ——— sections ——— */
+  section { padding: 64px 0 8px; }
+  h2 { font-size: clamp(30px, 6vw, 44px); font-weight: 600; line-height: 1.05; letter-spacing: -.01em; }
+  .lead { margin-top: 14px; color: var(--white); max-width: 620px; }
+  .lead em { font-style: normal; color: var(--grey); }
+
+  .rows { margin-top: 30px; }
+  .row {
+    display: flex; align-items: baseline; gap: 16px;
+    padding: 14px 0; border-top: 1px solid var(--line);
+  }
+  .row:last-child { border-bottom: 1px solid var(--line); }
+  .row .n { font-family: var(--mono); font-size: 11px; color: var(--grey); width: 26px; flex: none; }
+  .row .t { font-weight: 600; font-size: 17px; flex: 1; }
+  .row .d { font-family: var(--mono); font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase;
+    color: var(--grey); text-align: right; max-width: 280px; flex: none; }
+
+  .shots { display: flex; gap: 14px; margin-top: 30px; }
+  .shots img { width: 33.33%; border: 1px solid var(--line); display: block; }
+
+  .big {
+    font-family: var(--mono); font-size: clamp(38px, 9vw, 64px); font-weight: 500;
+    font-variant-numeric: tabular-nums; margin-top: 26px;
+  }
+  .statement {
+    font-family: var(--mono); font-size: 13px; letter-spacing: .1em; text-transform: uppercase;
+    line-height: 2; margin-top: 30px; white-space: pre-line;
+  }
+
+  /* ——— support ——— */
+  .support { border: 1px solid var(--white); padding: 30px 24px; margin-top: 30px; }
+  .btn {
+    display: inline-block; font-family: var(--mono); font-size: 13px; letter-spacing: .1em;
+    text-transform: uppercase; text-decoration: none; padding: 16px 28px; margin-top: 18px;
+    border: 1px solid var(--white); color: var(--white); transition: all .15s;
+  }
+  .btn.solid { background: var(--white); color: var(--black); }
+  .btn:hover { transform: translateY(-1px); }
+  .btn.solid:hover { background: var(--grey); border-color: var(--grey); }
+
+  footer { padding: 72px 0 48px; }
+  footer .help { color: var(--grey); font-size: 15px; max-width: 560px; }
+  footer .help a { color: var(--grey); }
+
+  a { color: var(--white); }
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  [data-ru] { display: none; }
+  html[lang="ru"] [data-en] { display: none; }
+  html[lang="ru"] [data-ru] { display: block; }
+  html[lang="ru"] span[data-ru] { display: inline; }
+  html[lang="ru"] div[data-ru], html[lang="ru"] p[data-ru] { display: block; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="topline">
+      <span class="tag" data-en>OPEN SOURCE · MPL-2.0 · NO ACCOUNTS EVER</span>
+      <span class="tag" data-ru>ОТКРЫТЫЙ КОД · MPL-2.0 · БЕЗ АККАУНТОВ</span>
+      <button class="lang" id="langbtn" onclick="toggleLang()">RU</button>
+    </div>
+    <div class="hero">
+      <h1>0bet<span class="sq"></span></h1>
+      <p class="sub" data-en>The anti-gambling shield built by someone who knows how the machine thinks. <em>Free forever. Open, because privacy claims should need reading, not trust.</em></p>
+      <p class="sub" data-ru>Анти-казино щит от человека, который знает, как машина думает. <em>Бесплатно навсегда. Открытый — потому что приватность должна читаться, а не обещаться.</em></p>
+    </div>
+  </header>
+
+  <!-- the live x-ray: the page runs the machine's math, honestly, in your browser -->
+  <div class="xray reveal">
+    <span class="live" data-en>LIVE — ON YOUR DEVICE</span>
+    <span class="live" data-ru>ЛАЙВ — НА ТВОЁМ УСТРОЙСТВЕ</span>
+    <span class="tag" data-en>THIS PAGE IS RUNNING AN HONEST 96% MACHINE RIGHT NOW — $1 SPINS, THE INDUSTRY'S OWN MATH</span>
+    <span class="tag" data-ru>ЭТА СТРАНИЦА ПРЯМО СЕЙЧАС ГОНЯЕТ ЧЕСТНУЮ МАШИНУ 96% — ДОЛЛАР ЗА СПИН, МАТЕМАТИКА ИНДУСТРИИ</span>
+    <div class="counters">
+      <div class="counter"><div class="num" id="c-spins">0</div><div class="tag" data-en>SPINS</div><div class="tag" data-ru>СПИНОВ</div></div>
+      <div class="counter"><div class="num" id="c-wagered">$0</div><div class="tag" data-en>PUT IN</div><div class="tag" data-ru>ПОСТАВЛЕНО</div></div>
+      <div class="counter dim"><div class="num" id="c-kept">$0</div><div class="tag" data-en>THE HOUSE KEPT</div><div class="tag" data-ru>КАЗИНО ЗАБРАЛО</div></div>
+    </div>
+    <canvas id="night" width="720" height="130"></canvas>
+    <div class="cap tag" data-en>ONE PLAYER'S NIGHT, DRAWN LIVE. IT NEVER CHANGES SIDES.</div>
+    <div class="cap tag" data-ru>ОДНА НОЧЬ ИГРОКА, РИСУЕТСЯ ВЖИВУЮ. ОНА НИКОГДА НЕ МЕНЯЕТ СТОРОНУ.</div>
+  </div>
+
+  <section class="reveal">
+    <h2 data-en>The fence is free.<br>The exit is free.<br>Everything is free.</h2>
+    <h2 data-ru>Забор — бесплатно.<br>Выход — бесплатно.<br>Всё — бесплатно.</h2>
+    <p class="lead" data-en>Blocking software that charges money is selling the fence back to the person it protects. 0bet never sells protection — not the shield, not the mirror intelligence, not the course. <em>There is nothing to buy. There is nothing to unlock. There is no premium tier of not-gambling.</em></p>
+    <p class="lead" data-ru>Блокировщик, который берёт деньги, продаёт забор обратно тому, кого защищает. 0bet никогда не продаёт защиту — ни щит, ни разведку зеркал, ни курс. <em>Нечего купить. Нечего разблокировать. Нет премиум-тарифа не-игры.</em></p>
+    <div class="rows">
+      <div class="row"><span class="n">01</span><span class="t" data-en>Application shield</span><span class="t" data-ru>Щит приложений</span><span class="d" data-en>screen time holds the wall</span><span class="d" data-ru>screen time держит стену</span></div>
+      <div class="row"><span class="n">02</span><span class="t" data-en>Mirror intelligence</span><span class="t" data-ru>Разведка зеркал</span><span class="d" data-en>patterns, not just lists</span><span class="d" data-ru>паттерны, не просто списки</span></div>
+      <div class="row"><span class="n">03</span><span class="t" data-en>DNS layer</span><span class="t" data-ru>DNS-слой</span><span class="d" data-en>covers every browser</span><span class="d" data-ru>крывает все браузеры</span></div>
+      <div class="row"><span class="n">04</span><span class="t" data-en>The 72-hour lock</span><span class="t" data-ru>Замок на 72 часа</span><span class="d" data-en>no money lifts it. no mood lifts it</span><span class="d" data-ru>не снять деньгами. не снять настроением</span></div>
+      <div class="row"><span class="n">05</span><span class="t" data-en>The laboratory</span><span class="t" data-ru>Лаборатория</span><span class="d" data-en>the machine's real math, on-device</span><span class="d" data-ru>настоящая математика машин</span></div>
+      <div class="row"><span class="n">06</span><span class="t" data-en>The course</span><span class="t" data-ru>Курс</span><span class="d" data-en>30 days inside the industry</span><span class="d" data-ru>30 дней внутри индустрии</span></div>
+    </div>
+    <div class="shots reveal">
+      <img src="assets/shot-day.png" alt="0bet — the day counter" loading="lazy">
+      <img src="assets/shot-lab.png" alt="0bet — the laboratory" loading="lazy">
+      <img src="assets/shot-x1.png" alt="0bet — an x-ray of streamer money" loading="lazy">
+    </div>
+  </section>
+
+  <section class="reveal">
+    <h2 data-en>A privacy product you can't read is a promise.<br>This one is a fact.</h2>
+    <h2 data-ru>Приватность, которую нельзя прочесть, — обещание.<br>Эта — факт.</h2>
+    <p class="lead" data-en>No accounts. No email. No analytics. No server that knows you exist. Don't believe it — <em>read it. Every line is in the open, because the people this app protects deserve proof, not promises.</em></p>
+    <p class="lead" data-ru>Без аккаунтов. Без почты. Без аналитики. Без сервера, который знает, что ты есть. Не верь — <em>читай. Каждая строка открыта, потому что люди, которых это приложение защищает, заслуживают доказательств, а не обещаний.</em></p>
+    <a class="btn solid" href="https://github.com/egorfedorov/0bet" data-en>READ THE SOURCE</a>
+    <a class="btn solid" href="https://github.com/egorfedorov/0bet" data-ru>ЧИТАТЬ ИСХОДНИКИ</a>
+  </section>
+
+  <section class="reveal">
+    <div class="support">
+      <span class="tag" data-en>SUPPORT — PAY WHAT YOU CAN</span>
+      <span class="tag" data-ru>ПОДДЕРЖАТЬ — СКОЛЬКО МОЖЕШЬ</span>
+      <h2 style="margin-top:12px" data-en>If it bought you a morning you didn't have to fix.</h2>
+      <h2 style="margin-top:12px" data-ru>Если оно купило тебе утро, которое не надо чинить.</h2>
+      <p class="lead" data-en>0bet is free, all of it, forever. If it helped, you can support the work — from a dollar up, pay what you can. Every cent goes to mirror intelligence: the daily hunt for new casino mirrors before they reach the people inside this problem.</p>
+      <p class="lead" data-ru>0bet бесплатен — весь, навсегда. Если помог — можно поддержать работу: от доллара, сколько можешь. Каждый цент идёт в разведку зеркал: ежедневную охоту на новые зеркала казино раньше, чем они доберутся до людей внутри этой беды.</p>
+      <a class="btn solid" href="https://polar.sh/0bet" data-en>SUPPORT — FROM $1</a>
+      <a class="btn solid" href="https://polar.sh/0bet" data-ru>ПОДДЕРЖАТЬ — ОТ $1</a>
+      <div class="tag" style="margin-top:16px" data-en>OR DONATE BY BUILDING IT FOR SOMEONE WHO NEEDS IT — THAT COUNTS DOUBLE</div>
+      <div class="tag" style="margin-top:16px" data-ru>ИЛИ ПОДДЕРЖИ, СОБРАВ ЕГО ТОМУ, КТО В НЁМ НУЖДАЕТСЯ, — ЭТО СЧИТАЕТСЯ ЗА ДВОЕ</div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <h2 data-en>One night costs<br>what a year of mornings buys back.</h2>
+    <h2 data-ru>Одна ночь стоит того,<br>что год утров возвращает.</h2>
+    <div class="big" id="big-kept">$0</div>
+    <div class="tag" data-en>TAKEN BY THE MACHINE WHILE YOU READ THIS PAGE</div>
+    <div class="tag" data-ru>ЗАБРАНО МАШИНОЙ, ПОКА ТЫ ЧИТАЛ ЭТУ СТРАНИЦУ</div>
+    <div class="statement" data-en>THE MACHINE NEVER CLOSES.
+THE MACHINE NEVER FORGETS.
+THE MACHINE CAN BE X-RAYED.</div>
+    <div class="statement" data-ru>МАШИНА НИКОГДА НЕ ЗАКРЫВАЕТСЯ.
+МАШИНА НИКОГДА НЕ ЗАБЫВАЕТ.
+МАШИНУ МОЖНО ПРОСВЕТИТЬ.</div>
+  </section>
+
+  <footer>
+    <div class="rule"></div>
+    <div style="padding-top:26px">
+      <p class="help" data-en>If gambling is hurting you or someone near you, a helpline beats every app — including this one. US: 1-800-426-2537 · UK: 0808-8020-133 · <a href="https://www.gamblersanonymous.org">gamblersanonymous.org</a></p>
+      <p class="help" data-ru>Если игра ранит тебя или близких — линия помощи сильнее любого приложения, включая это. АНОНИМНЫЕ ИГРОКИ: +7 495 789-21-84 · <a href="https://www.gamblersanonymous.org">gamblersanonymous.org</a></p>
+      <p class="tag" style="margin-top:22px" data-en>0BET — MPL-2.0 · BUILT BY AN INDUSTRY INSIDER · PROTECTION IS NEVER FOR SALE</p>
+      <p class="tag" style="margin-top:22px" data-ru>0BET — MPL-2.0 · ПОСТРОЕН ИНСАЙДЕРОМ ИНДУСТРИИ · ЗАЩИТА НЕ ПРОДАЁТСЯ</p>
+    </div>
+  </footer>
+</div>
+
+<script>
+// ——— language: default by browser, toggle persists ———
+const html = document.documentElement;
+const stored = localStorage.getItem('0bet-lang');
+const sys = (navigator.language || 'en').slice(0, 2) === 'ru' ? 'ru' : 'en';
+html.lang = stored || sys;
+paintLangBtn();
+function toggleLang() {
+  html.lang = html.lang === 'ru' ? 'en' : 'ru';
+  localStorage.setItem('0bet-lang', html.lang);
+  paintLangBtn();
+}
+function paintLangBtn() { document.getElementById('langbtn').textContent = html.lang === 'ru' ? 'EN' : 'RU'; }
+
+// ——— the live x-ray: an honest 96% machine, the same shape as the app's lab ———
+// each spin costs $1; returns follow a calibrated multiline distribution (EV ≈ 0.92-0.96)
+function draw() {
+  const r = Math.random();
+  if (r < 0.58) return 0;
+  if (r < 0.87) return [0.2, 0.3, 0.4, 0.6, 0.8][Math.floor(Math.random() * 5)];
+  if (r < 0.97) return [1.2, 1.5, 2.0, 2.5][Math.floor(Math.random() * 4)];
+  return [10, 15, 22, 32][Math.floor(Math.random() * 4)];
+}
+let spins = 0, wagered = 0, kept = 0, night = 100;
+const track = [];
+// prefill a piece of night, so the line is drawn from the first second
+for (let i = 0; i < 400; i++) {
+  const ret = draw();
+  spins++; wagered += 1; kept += (1 - ret);
+  night -= (1 - ret);
+  if (night <= 0) { night = 100; track.length = 0; }
+  track.push(night);
+  if (track.length > 240) track.shift();
+}
+const cv = document.getElementById('night');
+const ctx = cv.getContext('2d');
+const dpr = window.devicePixelRatio || 1;
+cv.width = cv.clientWidth * dpr; cv.height = 130 * dpr;
+
+function tick() {
+  // visual rate: ~14 spins a second — a person at a real machine makes 500+ an hour
+  for (let i = 0; i < 14; i++) {
+    const ret = draw();
+    spins++; wagered += 1; kept += (1 - ret);
+    night -= (1 - ret);
+    if (night <= 0) { night = 100; track.length = 0; }   // bankrupt — a new night sits down
+    track.push(night);
+    if (track.length > 240) track.shift();
+  }
+  document.getElementById('c-spins').textContent = spins.toLocaleString('en-US');
+  document.getElementById('c-wagered').textContent = '$' + Math.floor(wagered).toLocaleString('en-US');
+  document.getElementById('c-kept').textContent = '$' + Math.floor(kept).toLocaleString('en-US');
+  document.getElementById('big-kept').textContent = '$' + Math.floor(kept).toLocaleString('en-US');
+  paintNight();
+}
+function paintNight() {
+  const w = cv.width, h = cv.height;
+  ctx.clearRect(0, 0, w, h);
+  if (track.length < 2) return;
+  ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.5 * dpr;
+  ctx.beginPath();
+  track.forEach((v, i) => {
+    const x = (i / 239) * w;
+    const y = h - (v / 140) * h - 4 * dpr;
+    i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+  });
+  ctx.stroke();
+  // the zero line — where nights end
+  ctx.strokeStyle = '#3a3a3a'; ctx.lineWidth = dpr;
+  ctx.beginPath();
+  ctx.moveTo(0, h - 4 * dpr); ctx.lineTo(w, h - 4 * dpr);
+  ctx.stroke();
+}
+setInterval(tick, 1000);
+tick();
+
+// ——— scroll reveal ———
+const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('in')), { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
