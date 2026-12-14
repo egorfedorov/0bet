@@ -1,0 +1,13 @@
+0bet is a self-restriction tool for people with gambling addiction. The person using the app is the person being protected: they make one decision, in a strong moment, to put casinos and betting apps behind a shield — and the app makes that decision expensive to undo in a weak moment.
+
+We use the Screen Time frameworks exactly as designed for self-control:
+
+— FamilyControls: the person authorizes once and picks gambling apps in Apple's own FamilyActivityPicker. 0bet never learns which apps or sites were selected — the selection stays opaque to us by design, and we consider that a feature, not a limitation.
+
+— ManagedSettings: we apply shielding to that opaque selection so a casino app cannot open during a moment of relapse.
+
+— DeviceActivity: we schedule monitoring windows (for example payday periods, when relapse risk is highest) so the shield can hold automatically during those windows.
+
+The app collects no usage data, no browsing history, no personal information. Everything stays on the device. There are no accounts and no analytics. The entitlement is used for nothing except what the person themselves asked the app to do.
+
+0bet is a self-help tool for adults managing their own behavior — a commitment device, in the same family as Apple's own Screen Time self-limits, but designed specifically for gambling disorder, where the cost of a weak moment is measured in thousands of dollars and in lives.

@@ -1,0 +1,9 @@
+# build artifacts and signing material — never published
+build/
+DerivedData/
+*.xcarchive
+xcuserdata/
+*.xcuserstate
+.DS_Store
+# xcodegen output is regenerable from project.yml, but it is kept in the repo
+# so a fresh clone opens in Xcode without tooling — see README

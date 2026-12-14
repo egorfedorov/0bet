@@ -1,0 +1,3806 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "$50 free chip. no deposit. just come say hi": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "фишка на $50. без депозита. просто зайди скажи привет"
+          }
+        }
+      }
+    },
+    "%@ KEPT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СБЕРЕЖЕНО %@"
+          }
+        }
+      }
+    },
+    "%lld DOMAINS ANSWER NOTHING": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld ДОМЕНОВ ОТВЕЧАЮТ ПУСТОТОЙ"
+          }
+        }
+      }
+    },
+    "%lld DOMAINS · ON": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld ДОМЕНОВ · ВКЛ"
+          }
+        }
+      }
+    },
+    "%lld HOURS": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Ч"
+          }
+        }
+      }
+    },
+    "%lld/%lld HELD — REFRESH IT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ДЕРЖИТСЯ %lld/%lld — ОБНОВИТЬ"
+          }
+        }
+      }
+    },
+    "04:00 · −$400": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "04:00 · −$400"
+          }
+        }
+      }
+    },
+    "0bet keeps casinos, betting apps and crypto gambling behind a shield — and answers the worst ninety seconds of the day with your own words.\n\nThe square stays empty. That is what winning looks like here.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "0bet держит казино, букмекеров и крипто-игорные приложения за щитом — и отвечает на худшие девяносто секунд дня твоими собственными словами.\n\nКвадрат остаётся пустым. Вот как здесь выглядит победа."
+          }
+        }
+      }
+    },
+    "200 spins, a dollar each — the same night on both machines. Nothing on the game says its version. What changes is never what you see — only what it costs.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "200 спинов по доллару — одна и та же ночь на обеих машинах. На игре версия не написана. Меняется не то, что ты видишь, — только то, что ты платишь."
+          }
+        }
+      }
+    },
+    "25–45% of player losses is the industry's standard paper. $200 a month is a quiet average for an active player.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "25–45% с проигрышей игроков — стандартная бумага индустрии. $200 в месяц — тихий средний проигрыш активного игрока."
+          }
+        }
+      }
+    },
+    "30 DAYS INSIDE THE INDUSTRY": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 ДНЕЙ ВНУТРИ ИНДУСТРИИ"
+          }
+        }
+      }
+    },
+    "A DAY USED TO COST, ABOUT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ДЕНЬ РАНЬШЕ СТОИЛ, ПРИМЕРНО"
+          }
+        }
+      }
+    },
+    "A LOSS": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПРОИГРЫШ"
+          }
+        }
+      }
+    },
+    "A RETURNS 96%": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "А ОТДАЁТ 96"
+          }
+        }
+      }
+    },
+    "A WIN": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ВЫИГРЫШ"
+          }
+        }
+      }
+    },
+    "A counter that lies\nis worse than none.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Счётчик, который врёт,\nхуже, чем никакой."
+          }
+        }
+      }
+    },
+    "A self-help tool, not a treatment. If gambling is hurting you or the people around you, a helpline beats every app — including this one.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Инструмент самопомощи, а не лечение. Если игра бьёт тебя или тех, кто рядом, — телефонная линия сильнее любого приложения. Включая это."
+          }
+        }
+      }
+    },
+    "A thousand players, a hundred dollars each, one dollar a spin, two hundred spins a night. The money does not vanish: what the players lose is exactly what the house keeps. The simulation never leaves your phone.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тысяча игроков, по сто долларов каждому, доллар за спин, двести спинов за ночь. Деньги не исчезают: что игроки теряют — в точности то, что забирает казино. Симуляция никогда не покидает твой телефон."
+          }
+        }
+      }
+    },
+    "A thousand players, a hundred each, a dollar a spin. Money doesn't vanish: what players lose is exactly what the house keeps.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тысяча игроков, по сотне каждый, доллар за спин. Деньги не исчезают: что игроки теряют — в точности то, что забирает казино."
+          }
+        }
+      }
+    },
+    "A win pays double; you win 48 of 100 on average. Honest dice, exactly as the industry runs them.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выигрыш платит двойное; в среднем ты выигрываешь 48 из 100. Честные кости — в точности как у индустрии."
+          }
+        }
+      }
+    },
+    "A ×4000 hit, live, fifty thousand in a night. You watched it happen. Here is the ledger of what you were actually watching.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Множитель ×4000 в прямом эфире, пятьдесят тысяч за ночь. Ты смотрел, как это случилось. Вот книга учёта того, что ты на самом деле видел."
+          }
+        }
+      }
+    },
+    "ANOTHER PHONE · A VPN WE DON'T KNOW\nA FULL RESET · YOUR OWN %lld HOURS\n\nNO APP CAN. ANYONE PROMISING MORE IS LYING.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ДРУГОЙ ТЕЛЕФОН · VPN, КОТОРОГО МЫ НЕ ЗНАЕМ\nПОЛНЫЙ СБРОС · ТВОИ СОБСТВЕННЫЕ %lld ЧАСОВ\n\nНИКАКОЕ ПРИЛОЖЕНИЕ НЕ МОЖЕТ. КТО ОБЕЩАЕТ БОЛЬШЕ — ВРЁТ."
+          }
+        }
+      }
+    },
+    "ANYWHERE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ОТОВСЮДУ"
+          }
+        }
+      }
+    },
+    "APPLE KEEPS THE LIST PRIVATE — 0BET NEVER LEARNS WHICH APPS YOU PICKED. THAT IS THE DESIGN, NOT A LIMITATION.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "APPLE ХРАНИТ СПИСОК В ТАЙНЕ — 0BET НИКОГДА НЕ УЗНАЕТ, ЧТО ТЫ ВЫБРАЛ. ЭТО ЗАДУМАНО ТАК, А НЕ ОГРАНИЧЕНИЕ."
+          }
+        }
+      }
+    },
+    "APPS": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПРИЛОЖЕНИЯ"
+          }
+        }
+      }
+    },
+    "ASK YOUR BANK FOR A GAMBLING BLOCK — MOST LARGE BANKS HAVE ONE, IT IS FREE, AND IT WORKS EVEN IF EVERY APP FAILS.\n\nSELF-EXCLUDE AT THE OPERATOR. LEGAL MARKETS HAVE REGISTERS; OFFSHORE SITES HAVE EMAIL. BOTH ARE WORTH THE TEN MINUTES.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПОПРОСИ В БАНКЕ БЛОКИРОВКУ АЗАРТНЫХ ОПЕРАЦИЙ — У БОЛЬШИНСТВА КРУПНЫХ БАНКОВ ОНА ЕСТЬ, ОНА БЕСПЛАТНА, И ОНА РАБОТАЕТ, ДАЖЕ ЕСЛИ ВСЕ ПРИЛОЖЕНИЯ ПАДАЮТ.\n\nСАМОИСКЛЮЧИСЬ У ОПЕРАТОРА. В ЛЕГАЛЬНЫХ СТРАНАХ ЕСТЬ РЕЕСТРЫ; У ОФШОРНЫХ — ПОЧТА. ОБА СТОЯТ ДЕСЯТИ МИНУТ."
+          }
+        }
+      }
+    },
+    "ASKING STARTS THE CLOCK. IT DOES NOT OPEN ANYTHING.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПРОСЬБА ЗАПУСКАЕТ ЧАСЫ. ОНА НИЧЕГО НЕ ОТКРЫВАЕТ."
+          }
+        }
+      }
+    },
+    "ASKING THE SYSTEM…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СПРАШИВАЮ СИСТЕМУ…"
+          }
+        }
+      }
+    },
+    "AVERAGE LOSS PER PLAYER": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СРЕДНИЙ ПРОИГРЫШ ИГРОКА"
+          }
+        }
+      }
+    },
+    "Almost": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Почти"
+          }
+        }
+      }
+    },
+    "Apple gives content blockers to Safari alone — so Chrome, Firefox, Edge and the rest are covered one level deeper, where every browser must ask before anything loads: the phone's DNS. The button hands you a small profile; you install it once in Settings.\n\nSaid honestly: the resolver belongs to ControlD — they promise no logs, but a third party carries the traffic until our own resolver ships. A VPN overrides it, and the profile lifts out of Settings without a password. It is coverage, not a lock — the lock is the 72 hours.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple отдаёт контент-блокеры только Safari — поэтому Chrome, Firefox, Edge и остальные закрываются уровнем глубже, там, где каждый браузер обязан спросить до любой загрузки: DNS телефона. Кнопка передаёт тебе маленький профиль; ты ставишь его один раз в Настройках.\n\nСказано честно: резолвер принадлежит ControlD — они обещают отсутствие логов, но третья сторона несёт трафик, пока не выйдет наш собственный резолвер. VPN его перекрывает, а сам профиль снимается в Настройках без пароля. Это покрытие, а не замок — замок это 72 часа."
+          }
+        }
+      }
+    },
+    "Apps → Safari → Extensions": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Приложения → Safari → Расширения"
+          }
+        }
+      }
+    },
+    "B RETURNS 96%": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Б ОТДАЁТ 96"
+          }
+        }
+      }
+    },
+    "BACK": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "НАЗАД"
+          }
+        }
+      }
+    },
+    "BACK TO THE DAY": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "НАЗАД КО ДНЮ"
+          }
+        }
+      }
+    },
+    "BEFORE THE FIRST DAY · %lld/3": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПЕРЕД ПЕРВЫМ ДНЁМ · %lld/3"
+          }
+        }
+      }
+    },
+    "BET $50": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СТАВКА $50"
+          }
+        }
+      }
+    },
+    "BET / SPIN": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СТАВКА / СПИН"
+          }
+        }
+      }
+    },
+    "BET THRU": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПРОКРУТ"
+          }
+        }
+      }
+    },
+    "BREAK THE WALL": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СЛОМАТЬ СТЕНУ"
+          }
+        }
+      }
+    },
+    "BUILD THE WALL": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПОСТРОИТЬ СТЕНУ"
+          }
+        }
+      }
+    },
+    "Blocking the messages does nothing — the script lives in every channel at once. What works is what the spreadsheet cannot model: a door you cannot open alone, and evenings that are not empty.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Блокировка сообщений ничего не даёт — скрипт живёт во всех каналах сразу. Работает то, чего таблица не умеет моделировать: дверь, которую ты не можешь открыть один, и вечера, которые не пустые."
+          }
+        }
+      }
+    },
+    "Blocking the messages does nothing — the script lives in every channel. What works is what the spreadsheet can't model: a door you can't open alone.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Блокировать сообщения бесполезно — скрипт живёт во всех каналах. Работает то, что таблица не умеет считать: дверь, которую ты не откроешь один."
+          }
+        }
+      }
+    },
+    "CALL THE LINE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПОЗВОНИТЬ НА ЛИНИЮ"
+          }
+        }
+      }
+    },
+    "CAN'T TELL": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "НЕ РАЗЛИЧИТЬ"
+          }
+        }
+      }
+    },
+    "CANCEL THE REQUEST — STAY STRONG": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ОТМЕНИТЬ ЗАПРОС — ВЫДЕРЖАТЬ"
+          }
+        }
+      }
+    },
+    "CHOOSE WHAT TO SHIELD": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ВЫБРАТЬ, ЧТО ЗА ЩИТОМ"
+          }
+        }
+      }
+    },
+    "CHROME AND EVERYTHING ELSE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CHROME И ВСЁ ОСТАЛЬНОЕ"
+          }
+        }
+      }
+    },
+    "CLIENT SEED — YOURS": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СИД КЛИЕНТА — ТВОЙ"
+          }
+        }
+      }
+    },
+    "COMMITMENT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ОБЯЗАТЕЛЬСТВО"
+          }
+        }
+      }
+    },
+    "COMMITMENT — SHOWN FIRST": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ОТПЕЧАТОК — ПОКАЗАН ДО ИГРЫ"
+          }
+        }
+      }
+    },
+    "CONTINUE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ДАЛЕЕ"
+          }
+        }
+      }
+    },
+    "COOLDOWN": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПАУЗА"
+          }
+        }
+      }
+    },
+    "Casino and betting apps you chose in Apple's picker stay behind the shield. Apple keeps your choices private — 0bet never learns which ones they are.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Казино и букмекеры, которые ты выбрал в пикере Apple, остаются за щитом. Apple хранит твой выбор в тайне — 0bet никогда не узнает, что именно ты выбрал."
+          }
+        }
+      }
+    },
+    "Correct. Nobody can.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Правильно. Никто не может."
+          }
+        }
+      }
+    },
+    "Crypto casinos hand you the audit yourself: the machine commits to its secret seed before a single roll, and afterwards you can recompute every one. The scheme below is real, running on your phone. Check it the way they tell you to.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Крипто-казино сами отдают тебе аудит: машина публикует отпечаток своего секретного сида до первого броска, а после ты можешь пересчитать каждый. Схема ниже — настоящая и работает на твоём телефоне. Проверь её так, как они тебя учат."
+          }
+        }
+      }
+    },
+    "DAY": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ДЕНЬ"
+          }
+        }
+      }
+    },
+    "DAY %@": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ДЕНЬ %@"
+          }
+        }
+      }
+    },
+    "DAY %lld": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ДЕНЬ %lld"
+          }
+        }
+      }
+    },
+    "DAY 12 · 22:15": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ДЕНЬ 12 · 22:15"
+          }
+        }
+      }
+    },
+    "DAY 9 · 21:40": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ДЕНЬ 9 · 21:40"
+          }
+        }
+      }
+    },
+    "DEAL TWO NEW NIGHTS": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "РАЗДАТЬ ДВЕ НОВЫЕ НОЧИ"
+          }
+        }
+      }
+    },
+    "DEPOSIT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ДЕПОЗИТ"
+          }
+        }
+      }
+    },
+    "DNS · WHOLE PHONE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DNS · ВЕСЬ ТЕЛЕФОН"
+          }
+        }
+      }
+    },
+    "DONE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ГОТОВО"
+          }
+        }
+      }
+    },
+    "DOWN $120 · CHASE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "МИНУС $120 · ДОГОН"
+          }
+        }
+      }
+    },
+    "Day nine of your silence, 21:40 — exactly when it was measured to arrive. Every line below is standard practice. The note under it is the mechanism.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Девятый день молчания, 21:40 — точно по замеренному времени. Каждая строка ниже — стандартная практика. Заметка под ней — механизм."
+          }
+        }
+      }
+    },
+    "Day nine of your silence, 21:40. The message arrives exactly when it was measured to arrive. This is a recreation — every line is standard industry practice, and the note under each line is the mechanism.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Девятый день твоего молчания, 21:40. Сообщение приходит ровно тогда, когда его замерили приходить. Это реконструкция — каждая строка в ней стандартная практика индустрии, а заметка под каждой — механизм."
+          }
+        }
+      }
+    },
+    "ENDED": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "КОНЕЦ"
+          }
+        }
+      }
+    },
+    "EVERY DOLLAR OF THAT CHECK STARTED AS SOMEBODY'S LOSS. THE STREAMER IS NOT LUCKY — THE STREAMER IS INSURED. THE INSURANCE IS YOU.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "КАЖДЫЙ ДОЛЛАР ЭТОГО ЧЕКА НАЧИНАЛСЯ ЧЬИМ-ТО ПРОИГРЫШЕМ. СТРИМЕР НЕ ВЕЗУЧИЙ — СТРИМЕР ЗАСТРАХОВАН. СТРАХОВКА — ЭТО ТЫ."
+          }
+        }
+      }
+    },
+    "EXTREME": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЖЁСТКАЯ"
+          }
+        }
+      }
+    },
+    "Environment beats character": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Среда бьёт характер"
+          }
+        }
+      }
+    },
+    "Every day opens unsealed. One tap — «today I don't bet» — and the square is yours to keep empty until midnight. Small, winnable, daily: that is how long fights are carried.\n\nOne notification a day can say the day is open. Never two, never at night, never anything else — the channel is protected.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Каждый день открывается нескреплённым. Один тап — «сегодня я не ставлю» — и квадрат твой, чтобы хранить его пустым до полуночи. Маленькое, выигрываемое, ежедневное: так и носят длинные бои.\n\nОдно уведомление в день может сказать, что день открыт. Никогда два, никогда ночью, никогда ничего другого — канал под защитой."
+          }
+        }
+      }
+    },
+    "Every dollar of it was somebody's loss. The streamer isn't lucky. The streamer is insured. The insurance is you.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Каждый доллар этого чека — чей-то проигрыш. Стример не везучий. Стример застрахован. Страховка — ты."
+          }
+        }
+      }
+    },
+    "Every experiment here runs the machine's real math — the same numbers the industry writes in its internal sheets. There is nothing to win: no coins, no prizes. That is the lesson. Start with 01.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Каждый эксперимент здесь гоняет настоящую математику машины — те же числа, что индустрия пишет в своих внутренних таблицах. Выиграть тут нечего: ни монет, ни призов. Это и есть урок. Начни с 01."
+          }
+        }
+      }
+    },
+    "Extreme": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Крайняя"
+          }
+        }
+      }
+    },
+    "FREE FOREVER": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "БЕСПЛАТНО НАВСЕГДА"
+          }
+        }
+      }
+    },
+    "GOT IT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПОНЯТНО"
+          }
+        }
+      }
+    },
+    "HAND ME THE DNS PROFILE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПОЛУЧИТЬ DNS-ПРОФИЛЬ"
+          }
+        }
+      }
+    },
+    "HELP": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПОМОЩЬ"
+          }
+        }
+      }
+    },
+    "HIDE FROM THE DOCK": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СКРЫТЬ ИЗ ДОКА"
+          }
+        }
+      }
+    },
+    "HOUSE KEEPS": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "КАЗИНО ЗАБИРАЕТ"
+          }
+        }
+      }
+    },
+    "I AM STILL HERE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Я ВСЁ ЕЩЁ ЗДЕСЬ"
+          }
+        }
+      }
+    },
+    "I BET TODAY — RESTART THE COUNT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Я СТАВИЛ СЕГОДНЯ — НАЧАТЬ СЧЁТ ЗАНОВО"
+          }
+        }
+      }
+    },
+    "I WANT TO WEAKEN THE SHIELD": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Я ХОЧУ ОСЛАБИТЬ ЩИТ"
+          }
+        }
+      }
+    },
+    "I don't vs I can't": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«Не играю» против «не могу»"
+          }
+        }
+      }
+    },
+    "IF YOU ASKED TO WEAKEN IT JUST NOW, THE WAIT WOULD BE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЕСЛИ БЫ ТЫ ПОПРОСИЛ ОСЛАБИТЬ ЕГО ПРЯМО СЕЙЧАС, ОЖИДАНИЕ БЫЛО БЫ"
+          }
+        }
+      }
+    },
+    "IN 4 · HOLD 2 · OUT 6 — ": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ВДОХ 4 · ДЕРЖИМ 2 · ВЫДОХ 6 — "
+          }
+        }
+      }
+    },
+    "IN PROFIT — THE ADS OF TOMORROW": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В ПЛЮСЕ — ЗАВТРАШНЯЯ РЕКЛАМА"
+          }
+        }
+      }
+    },
+    "IT ONLY FEEDS ONE COUNTER: THE MONEY THAT STAYS YOURS.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЭТО ПИТАЕТ ОДИН-ЕДИНСТВЕННЫЙ СЧЁТЧИК: ДЕНЬГИ, КОТОРЫЕ ОСТАЮТСЯ ТВОИМИ."
+          }
+        }
+      }
+    },
+    "If you bet, say it. The day count restarts at one — that is what a streak means. But nothing you kept is erased: the money and the spins stay in the lifetime count, because they are yours and they happened.\n\nThe relapse is information, not failure. The worst day to quit again is tomorrow; the best is today.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Если ты ставил — скажи. Счёт дней начинается с единицы: это и значит серия. Но ничто из сохранённого не стирается: деньги и спины остаются в общем счёте, потому что они твои и они были.\n\nСрыв — это информация, а не провал. Худший день, чтобы снова начать, — завтра. Лучший — сегодня."
+          }
+        }
+      }
+    },
+    "Install, enter the phone's passcode": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Установи, введи код телефона"
+          }
+        }
+      }
+    },
+    "It peaks at minute four.\nIt has never stayed.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пик — на четвёртой минуте.\nОна никогда не оставалась."
+          }
+        }
+      }
+    },
+    "LAB": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЛАБ"
+          }
+        }
+      }
+    },
+    "LAB 01": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЛАБ 01"
+          }
+        }
+      }
+    },
+    "LAB 02": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЛАБ 02"
+          }
+        }
+      }
+    },
+    "LOCK": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЗАМОК"
+          }
+        }
+      }
+    },
+    "LOCKED %lldH · TAP FOR STATUS": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЗАМОК %lld Ч · НАЖМИ — СТАТУС"
+          }
+        }
+      }
+    },
+    "LTV": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LTV"
+          }
+        }
+      }
+    },
+    "Long-press the home screen wallpaper, tap +, find 0bet. The square will stand there all day — and one tap on it opens the urge screen, before the casino can open.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зажми обои домашнего экрана, нажми +, найди 0bet. Квадрат будет стоять там весь день — и один тап открывает экран тяги раньше, чем успеет открыться казино."
+          }
+        }
+      }
+    },
+    "Loss disguised as win": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проигрыш в обёртке выигрыша"
+          }
+        }
+      }
+    },
+    "MINUTES A NIGHT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "МИНУТ ЗА НОЧЬ"
+          }
+        }
+      }
+    },
+    "MONEY FIRST AID": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ДЕНЬГИ: СКОРАЯ ПОМОЩЬ"
+          }
+        }
+      }
+    },
+    "MONEY KEPT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СБЕРЕЖЕНО"
+          }
+        }
+      }
+    },
+    "MONEY KEPT · %@": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СБЕРЕЖЕНО · %@"
+          }
+        }
+      }
+    },
+    "MONEY KEPT — ALL ROAD": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СБЕРЕЖЕНО — ЗА ВСЮ ДОРОГУ"
+          }
+        }
+      }
+    },
+    "NIGHT A": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "НОЧЬ А"
+          }
+        }
+      }
+    },
+    "NIGHT B": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "НОЧЬ Б"
+          }
+        }
+      }
+    },
+    "NIGHTS / MONTH": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "НОЧЕЙ В МЕСЯЦ"
+          }
+        }
+      }
+    },
+    "NO COINS. NO PRIZES. NOTHING TO WIN HERE — THAT IS THE LESSON.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "НИКАКИХ МОНЕТ. НИКАКИХ ПРИЗОВ. ЗДЕСЬ НЕЧЕГО ВЫИГРАТЬ — ЭТО И ЕСТЬ УРОК."
+          }
+        }
+      }
+    },
+    "NO PLEDGE SEALED YET": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СЛОВО ЕЩЁ НЕ ДАНО"
+          }
+        }
+      }
+    },
+    "NO — I WILL OPEN IT MYSELF": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "НЕТ — ОТКРОЮ САМ"
+          }
+        }
+      }
+    },
+    "NOT BUILT — STAKE STILL OPENS": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "НЕ ПОСТРОЕНА — STAKE ПОКА ОТКРЫВАЕТСЯ"
+          }
+        }
+      }
+    },
+    "NOT YET — I CAN STILL HOLD TODAY": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЕЩЁ НЕТ — Я ЕЩЁ МОГУ ДЕРЖАТЬ СЕГОДНЯ"
+          }
+        }
+      }
+    },
+    "NOTHING BET TODAY": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СЕГОДНЯ — НИ ОДНОЙ СТАВКИ"
+          }
+        }
+      }
+    },
+    "NOTICE WHAT THE LEVERS NEVER OFFERED: A SETTING WHERE THE PLAYER WINS. IT DOES NOT EXIST — NOT IN THIS MACHINE, NOT IN ANY MACHINE YOU EVER PLAYED. FLIP EVERY LEVER AND RUN IT AGAIN. THE LEDGER NEVER CHANGES SIDES.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЗАМЕТЬ, ЧЕГО РЫЧАГИ НИКОГДА НЕ ПРЕДЛАГАЛИ: НАСТРОЙКИ, ГДЕ ВЫИГРЫВАЕТ ИГРОК. ЕЁ НЕ СУЩЕСТВУЕТ — НИ В ЭТОЙ МАШИНЕ, НИ В ЛЮБОЙ, В КОТОРУЮ ТЫ ИГРАЛ. ЩЕЛКНИ КАЖДЫЙ РЫЧАГ И ЗАПУСТИ СНОВА. КНИГА УЧЁТА НИКОГДА НЕ МЕНЯЕТ СТОРОНУ."
+          }
+        }
+      }
+    },
+    "OFF IN THIS BUILD": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ВЫКЛ В ЭТОЙ СБОРКЕ"
+          }
+        }
+      }
+    },
+    "ONE HONEST LAYER: EVERY BROWSER THAT ASKS THIS MAC FOR AN ANSWER GETS NOTHING BACK. IT DOES NOT SEE A BROWSER RUNNING ITS OWN SECURE DNS, NOR A MIRROR YOUNGER THAN THE LIST.\n\nTHE PASSWORD IS THE POINT: THE SYSTEM ASKS FOR IT TO BUILD THE WALL — AND WILL ASK AGAIN TO BREAK IT.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ОДИН ЧЕСТНЫЙ СЛОЙ: КАЖДЫЙ БРАУЗЕР, КОТОРЫЙ СПРАШИВАЕТ ОТВЕТ У ЭТОГО МАКА, ПОЛУЧАЕТ ПУСТОТУ. ОН НЕ ВИДИТ БРАУЗЕР С СОБСТВЕННЫМ ЗАЩИЩЁННЫМ DNS И ЗЕРКАЛО МОЛОЖЕ СПИСКА.\n\nПАРОЛЬ — ЭТО И ЕСТЬ СМЫСЛ: СИСТЕМА СПРОСИТ ЕГО, ЧТОБЫ ПОСТРОИТЬ СТЕНУ, — И СПРОСИТ СНОВА, ЧТОБЫ ЕЁ СЛОМАТЬ."
+          }
+        }
+      }
+    },
+    "OPEN THE DAY": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ОТКРЫТЬ ДЕНЬ"
+          }
+        }
+      }
+    },
+    "Offshore": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Оффшор"
+          }
+        }
+      }
+    },
+    "One decision,\nmade once.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Одно решение,\nпринятое один раз."
+          }
+        }
+      }
+    },
+    "One hundred dollars, one dollar a spin, two hundred spins a night. Bust ends the night early — as it does in life. The simulation runs on your phone; nothing leaves it.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сто долларов, доллар за спин, двести спинов за ночь. Ноль заканчивает ночь раньше — как и в жизни. Симуляция работает на твоём телефоне; ничего не уходит наружу."
+          }
+        }
+      }
+    },
+    "One line, one tap: today you don't bet.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Одна строка, один тап: сегодня ты не ставишь."
+          }
+        }
+      }
+    },
+    "One night can't carry an 8-cent difference to your gut. That's exactly why the versions exist: real money, perfectly invisible.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Одна ночь не доносит разницу в восемь центов до твоего нюха. Именно поэтому версии и существуют: настоящие деньги — идеально невидимые."
+          }
+        }
+      }
+    },
+    "One night in two hundred spins cannot separate an 8-cent difference in price. Even the casino's own floor manager could not tell these apart by watching. That is exactly why the versions exist: the difference is real money, and it is perfectly invisible.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Одна ночь в двести спинов не различает разницу в цене на восемь центов. Даже менеджер зала казино не отличил бы их, глядя на экран. Именно поэтому версии и существуют: разница — настоящие деньги, и она идеально невидима."
+          }
+        }
+      }
+    },
+    "One slot, three prices: 96, 94, 88. The casino picks — the screen never says which. Two honest nights below, dealt on your phone. One machine is kind. Spot it.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Одна игра, три цены: 96, 94, 88. Казино выбирает — экран не говорит какую. Две честные ночи ниже, разданы на твоём телефоне. Одна машина добрая. Найди её."
+          }
+        }
+      }
+    },
+    "Open it — Settings appears": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открой его — появятся Настройки"
+          }
+        }
+      }
+    },
+    "Open the phone's Settings": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открой Настройки телефона"
+          }
+        }
+      }
+    },
+    "PAIN SHAPE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ФОРМА БОЛИ"
+          }
+        }
+      }
+    },
+    "PAYDAY GUARD": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СТРАЖ ЗАРПЛАТЫ"
+          }
+        }
+      }
+    },
+    "PLAY 1,000 NIGHTS WITH HONEST DICE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СЫГРАТЬ 1 000 НОЧЕЙ ЧЕСТНЫМИ КОСТЯМИ"
+          }
+        }
+      }
+    },
+    "PLAY THE TAPE FORWARD": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПРОКРУТИ ПЛЁНКУ ВПЕРЁД"
+          }
+        }
+      }
+    },
+    "PLAYERS BROUGHT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ИГРОКИ ПРИНЕСЛИ"
+          }
+        }
+      }
+    },
+    "PLAYERS LEFT WITH": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ИГРОКИ УНЕСЛИ"
+          }
+        }
+      }
+    },
+    "PLAYERS LOSING, PER MONTH": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ИГРОКОВ ПРОИГРЫВАЕТ В МЕСЯЦ"
+          }
+        }
+      }
+    },
+    "PROFIT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПЛЮС"
+          }
+        }
+      }
+    },
+    "PUT THE SQUARE WHERE YOU LOOK": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПОСТАВЬ КВАДРАТ ТУДА, КУДА СМОТРИШЬ"
+          }
+        }
+      }
+    },
+    "Provably Fair": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Provably Fair"
+          }
+        }
+      }
+    },
+    "Provably fair,\nprovably priced.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Честность доказуема.\nЦена — тоже."
+          }
+        }
+      }
+    },
+    "QUIT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ВЫЙТИ"
+          }
+        }
+      }
+    },
+    "RETURN VERSION": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ВЕРСИЯ ВОЗВРАТА"
+          }
+        }
+      }
+    },
+    "REVEAL AND VERIFY EVERY ROLL": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "РАСКРЫТЬ И ПРОВЕРИТЬ КАЖДЫЙ БРОСОК"
+          }
+        }
+      }
+    },
+    "ROLLS HONEST": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "БРОСКИ ЧЕСТНЫ"
+          }
+        }
+      }
+    },
+    "ROLLS RECOMPUTED": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "БРОСКИ ПЕРЕСЧИТАНЫ"
+          }
+        }
+      }
+    },
+    "RTP VERSION": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ВЕРСИЯ RTP"
+          }
+        }
+      }
+    },
+    "RU · SPB HOTLINE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СПБ · ГОРЯЧАЯ ЛИНИЯ"
+          }
+        }
+      }
+    },
+    "RU · АНОНИМНЫЕ ИГРОКИ": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "РОССИЯ · АНОНИМНЫЕ ИГРОКИ"
+          }
+        }
+      }
+    },
+    "RUINED": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В НОЛЬ"
+          }
+        }
+      }
+    },
+    "RUINED — LEFT WITH NOTHING": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В НОЛЬ — БЕЗ КОПЕЙКИ"
+          }
+        }
+      }
+    },
+    "RUN 1,000 SESSIONS AGAIN": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПРОГНАТЬ 1000 СЕССИЙ ЕЩЁ РАЗ"
+          }
+        }
+      }
+    },
+    "RUNNING…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СЧИТАЮ…"
+          }
+        }
+      }
+    },
+    "Relapse as data": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Срыв как данные"
+          }
+        }
+      }
+    },
+    "Return versions": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Версии возврата"
+          }
+        }
+      }
+    },
+    "Revenue-share deals of 25–45% of player losses are the industry's standard paper; flat-fee contracts end up priced the same way — against the losses the audience is expected to bring. Two hundred dollars a month is a conservative active-player average. The numbers never leave your phone — there is nothing to send.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ревшара 25–45% с проигрышей игроков — стандартная бумага индустрии; фиксированные контракты в итоге оцениваются так же — по проигрышам, которые должна принести аудитория. Двести долларов в месяц — консервативный средний проигрыш активного игрока. Числа никогда не покидают твой телефон — тут нечего отправлять."
+          }
+        }
+      }
+    },
+    "Right — a coin would be too, half the time.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Угадал. Монетка угадывает — в половине случаев."
+          }
+        }
+      }
+    },
+    "SAFARI SWITCH OFF": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ВЫКЛЮЧЕНО В SAFARI"
+          }
+        }
+      }
+    },
+    "SAY IT BEFORE THE MACHINE SAYS ITS OWN": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СКАЖИ ЭТО РАНЬШЕ, ЧЕМ МАШИНА СКАЖЕТ СВОЁ"
+          }
+        }
+      }
+    },
+    "SEAL IT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЗАПЕЧАТАТЬ"
+          }
+        }
+      }
+    },
+    "SEAT 1,000 PLAYERS": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПОСАДИТЬ 1 000 ИГРОКОВ"
+          }
+        }
+      }
+    },
+    "SECOND KEY": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ВТОРОЙ КЛЮЧ"
+          }
+        }
+      }
+    },
+    "SERVER SEED — SEALED UNTIL YOU ASK": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СИД СЕРВЕРА — ЗАПЕЧАТАН, ПОКА НЕ ПОПРОСИШЬ"
+          }
+        }
+      }
+    },
+    "SHIELD · SINCE DAY 001": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЩИТ · С ПЕРВОГО ДНЯ"
+          }
+        }
+      }
+    },
+    "SITES IN SAFARI": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "САЙТЫ В SAFARI"
+          }
+        }
+      }
+    },
+    "SITES ON THIS MAC": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "САЙТЫ НА ЭТОМ МАКЕ"
+          }
+        }
+      }
+    },
+    "SPINS NOT MADE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "НЕКРУЧЕНЫХ СПИНОВ"
+          }
+        }
+      }
+    },
+    "SPOKEN FOR": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "УЖЕ НАЗНАЧЕН"
+          }
+        }
+      }
+    },
+    "STAY %lldS": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ДЕРЖИСЬ · %lld СЕК"
+          }
+        }
+      }
+    },
+    "STAYS YOURS, LIFETIME": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ОСТАЁТСЯ ТВОИМ, ЗА ВСЁ ВРЕМЯ"
+          }
+        }
+      }
+    },
+    "STEADY": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "РОВНАЯ"
+          }
+        }
+      }
+    },
+    "STILL OPEN": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЕЩЁ ОТКРЫТ"
+          }
+        }
+      }
+    },
+    "Same game,\nthree prices.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Одна игра.\nТри цены."
+          }
+        }
+      }
+    },
+    "Sit in the chair. Every lever below is legal, standard, ordinary industry practice — nothing you can pick is cheating. Build your machine and run it against a thousand players.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Садись в кресло. Каждый рычаг ниже легален, стандартен, обычная практика индустрии — ничто из того, что ты выберешь, не будет жульничеством. Собери свою машину и посади за неё тысячу игроков."
+          }
+        }
+      }
+    },
+    "Sit in the chair. Every lever is legal, standard industry practice — nothing you pick is cheating. Build the machine. Seat a thousand players.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Садись в кресло. Каждый рычаг легален, стандарт индустрии — ничто из выбранного не жульничество. Собери машину. Посади тысячу игроков."
+          }
+        }
+      }
+    },
+    "Speed": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скорость"
+          }
+        }
+      }
+    },
+    "Steady": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ровная"
+          }
+        }
+      }
+    },
+    "Switch 0bet on": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Включи 0bet"
+          }
+        }
+      }
+    },
+    "THE CONVERSATION CONTINUES": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "РАЗГОВОР ПРОДОЛЖАЕТСЯ"
+          }
+        }
+      }
+    },
+    "THE COURSE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "КУРС"
+          }
+        }
+      }
+    },
+    "THE DAY IS OPEN": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ДЕНЬ ОТКРЫТ"
+          }
+        }
+      }
+    },
+    "THE HONEST RESTART": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЧЕСТНЫЙ ПЕРЕЗАПУСК"
+          }
+        }
+      }
+    },
+    "THE HOUSE KEEPS": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "КАЗИНО ЗАБИРАЕТ"
+          }
+        }
+      }
+    },
+    "THE HOUSE KEEPS · PER MONTH": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "КАЗИНО ЗАБИРАЕТ · В МЕСЯЦ"
+          }
+        }
+      }
+    },
+    "THE INDUSTRY": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ИНДУСТРИЯ"
+          }
+        }
+      }
+    },
+    "THE LAB": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЛАБОРАТОРИЯ"
+          }
+        }
+      }
+    },
+    "THE LEDGER — YOUR NIGHT AS THE HOUSE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "КНИГА УЧЁТА — ТВОЯ НОЧЬ В РОЛИ КАЗИНО"
+          }
+        }
+      }
+    },
+    "THE MACHINE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "МАШИНА"
+          }
+        }
+      }
+    },
+    "THE MONTHLY CHECK — PAID IN LOSSES": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "МЕСЯЧНЫЙ ЧЕК — ОПЛАЧЕН ПРОИГРЫШАМИ"
+          }
+        }
+      }
+    },
+    "THE NIGHT ENDS": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "НОЧЬ КОНЧАЕТСЯ"
+          }
+        }
+      }
+    },
+    "THE POSTER WINNER": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ГЕРОЙ АФИШИ"
+          }
+        }
+      }
+    },
+    "THE PRICE IS THE ONE THING THE MACHINE NEVER HAS TO TELL YOU. IT'S ALSO THE ONE THING YOU CAN NEVER FEEL.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЦЕНА — ЕДИНСТВЕННОЕ, ЧТО МАШИНА НЕ ОБЯЗАНА ГОВОРИТЬ. И ЕДИНСТВЕННОЕ, ЧТО ТЫ НЕ МОЖЕШЬ ПОЧУВСТВОВАТЬ."
+          }
+        }
+      }
+    },
+    "THE PRICE OF THE MACHINE IS THE ONE THING THE MACHINE NEVER HAS TO TELL YOU — AND THE ONE THING YOU CAN NEVER FEEL.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЦЕНА МАШИНЫ — ЕДИНСТВЕННОЕ, ЧТО МАШИНА НЕ ОБЯЗАНА ТЕБЕ ГОВОРИТЬ. И ЕДИНСТВЕННОЕ, ЧТО ТЫ НИКОГДА НЕ ПОЧУВСТВУЕШЬ."
+          }
+        }
+      }
+    },
+    "THE SAME NIGHT, TWO BALANCE SHEETS": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ОДНА НОЧЬ, ДВЕ КНИГИ УЧЁТА"
+          }
+        }
+      }
+    },
+    "THE SHIELD": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЩИТ"
+          }
+        }
+      }
+    },
+    "THE SHIELD AT THE DOOR": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЩИТ У ДВЕРЕЙ"
+          }
+        }
+      }
+    },
+    "THE SQUARE STAYS EMPTY · %@ LEFT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "КВАДРАТ ОСТАЁТСЯ ПУСТЫМ · ОСТАЛОСЬ %@"
+          }
+        }
+      }
+    },
+    "THE SQUARE STAYS IN THE MENU BAR EITHER WAY": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "КВАДРАТ В ЛЮБОМ СЛУЧАЕ ОСТАЁТСЯ В СТРОКЕ МЕНЮ"
+          }
+        }
+      }
+    },
+    "THE STAKE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СТАВКА"
+          }
+        }
+      }
+    },
+    "THE STREAMER": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СТРИМЕР"
+          }
+        }
+      }
+    },
+    "THE STREAMER'S CUT OF YOUR LOSSES": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ДОЛЯ СТРИМЕРА С ТВОИХ ПРОИГРЫШЕЙ"
+          }
+        }
+      }
+    },
+    "THE STREAMER'S MONTHLY CHECK": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "МЕСЯЧНЫЙ ЧЕК СТРИМЕРА"
+          }
+        }
+      }
+    },
+    "THE URGE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ТЯГА"
+          }
+        }
+      }
+    },
+    "THE URGE IS HERE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ТЯГА ЗДЕСЬ"
+          }
+        }
+      }
+    },
+    "THE URGE →": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ТЯГА →"
+          }
+        }
+      }
+    },
+    "THE WAY OUT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ВЫХОД"
+          }
+        }
+      }
+    },
+    "THE WILD MACHINE MINTS THE WINNERS YOU WATCH — AND THE RUINS YOU NEVER SEE.\nTHE HOUSE TAKES THE SAME 4 CENTS EITHER WAY.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ДИКАЯ МАШИНА ЧЕКАНИТ ПОБЕДИТЕЛЕЙ, КОТОРЫХ ТЫ СМОТРИШЬ, — И РУИНЫ, КОТОРЫХ ТЫ НИКОГДА НЕ ВИДИШЬ.\nКАЗИНО БЕРЁТ ТЕ ЖЕ 4 ЦЕНТА В ЛЮБОМ СЛУЧАЕ."
+          }
+        }
+      }
+    },
+    "THEIR CUT OF THE LOSSES": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ИХ ДОЛЯ С ПРОИГРЫШЕЙ"
+          }
+        }
+      }
+    },
+    "THESE WORDS WILL MEET YOU AT THE DOOR OF EVERY CASINO. CHANGING THEM LATER TAKES %lld HOURS.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЭТИ СЛОВА БУДУТ ВСТРЕЧАТЬ ТЕБЯ У ДВЕРЕЙ КАЖДОГО КАЗИНО. ИЗМЕНИТЬ ИХ ПОТОМ СТОИТ %lld ЧАСОВ."
+          }
+        }
+      }
+    },
+    "THEY ARE NOT EVIL. THEY ARE A SPREADSHEET. THE SCRIPT WORKS BECAUSE IT WAS MEASURED AGAINST A MILLION EVENINGS LIKE YOURS.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ОНИ НЕ ЗЛО. ОНИ — ТАБЛИЦА. СКРИПТ РАБОТАЕТ, ПОТОМУ ЧТО ЕГО ЗАМЕРЯЛИ НА МИЛЛИОНЕ ТАКИХ ВЕЧЕРОВ, КАК ТВОЙ."
+          }
+        }
+      }
+    },
+    "TO CHANGE THIS · %lld HOURS OF WAITING · NOT HERE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ИЗМЕНИТЬ ЭТО · %lld ЧАСОВ ОЖИДАНИЯ · НЕ ЗДЕСЬ"
+          }
+        }
+      }
+    },
+    "TODAY": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СЕГОДНЯ"
+          }
+        }
+      }
+    },
+    "TODAY I DON'T BET": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СЕГОДНЯ Я НЕ СТАВЛЮ"
+          }
+        }
+      }
+    },
+    "TOP 5%": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ТОП 5%"
+          }
+        }
+      }
+    },
+    "Tap the button, save the file": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нажми кнопку, сохрани файл"
+          }
+        }
+      }
+    },
+    "The Operator": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Оператор"
+          }
+        }
+      }
+    },
+    "The Shield": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Щит"
+          }
+        }
+      }
+    },
+    "The VIP\nscript.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VIP-\nскрипт."
+          }
+        }
+      }
+    },
+    "The VIP script": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VIP-скрипт"
+          }
+        }
+      }
+    },
+    "The audit passed. The dice were never weighted — and they never are. Now watch what the audit never audits: the same verified rolls, playing the simplest game there is.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Аудит пройден. Кости не груженые — и не бывают. А теперь смотри, чего аудит никогда не проверяет: те же самые проверенные броски играют в простейшую игру на свете."
+          }
+        }
+      }
+    },
+    "The audit passed. The dice were never weighted — they never are. Now watch what the audit never audits.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Аудит пройден. Кости не груженые — и не бывают. А теперь смотри, чего аудит не проверяет никогда."
+          }
+        }
+      }
+    },
+    "The bonus conveyor": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Бонусный конвейер"
+          }
+        }
+      }
+    },
+    "The chase": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Погоня"
+          }
+        }
+      }
+    },
+    "The day count and what the machine did not get. One tap on the urge line opens help before the casino can open.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Счёт дней и то, чего не получила машина. Один тап на строке тяги открывает помощь раньше, чем успеет открыться казино."
+          }
+        }
+      }
+    },
+    "The day is open.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "День открыт."
+          }
+        }
+      }
+    },
+    "The empty square": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пустой квадрат"
+          }
+        }
+      }
+    },
+    "The fight is won\nin the morning.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Этот бой выигрывается\nпо утрам."
+          }
+        }
+      }
+    },
+    "The game: a hundred dollars, one dollar a roll, a win pays double — you win 48 of 100 on average. Honest dice, exactly as the industry runs them. The simulation never leaves your phone.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Игра: сто долларов, доллар за бросок, выигрыш платит двойное — в среднем ты выигрываешь 48 из 100. Честные кости, в точности как их гоняет индустрия. Симуляция никогда не покидает твой телефон."
+          }
+        }
+      }
+    },
+    "The last x-ray": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Последний рентген"
+          }
+        }
+      }
+    },
+    "The machine commits to its secret seed before you play — and afterwards you can recompute every roll. The scheme below is real. Run the audit the way they teach you.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Машина публикует отпечаток своего секретного сида до игры — а после ты пересчитываешь каждый бросок. Схема ниже настоящая. Проведи аудит так, как они учат."
+          }
+        }
+      }
+    },
+    "The machine is engineered by people who are very good at their job. Reaching for help is the correct move, not the weak one.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Машина спроектирована людьми, которые очень хорошо делают свою работу. Тянуться за помощью — правильный ход, а не слабый."
+          }
+        }
+      }
+    },
+    "The machine,\nx-rayed.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Машина\nв рентгене."
+          }
+        }
+      }
+    },
+    "The memory edit": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Монтаж памяти"
+          }
+        }
+      }
+    },
+    "The mirror business": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зеркальный бизнес"
+          }
+        }
+      }
+    },
+    "The money after": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Деньги после"
+          }
+        }
+      }
+    },
+    "The people who make it": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Те, кто выходит"
+          }
+        }
+      }
+    },
+    "The same game ships in all four versions above. They look identical. The operator picks one; you play blind.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Одна и та же игра выходит во всех четырёх версиях выше. Выглядят одинаково. Оператор выбирает одну; ты играешь вслепую."
+          }
+        }
+      }
+    },
+    "The same slot — same art, same sounds, same everything — ships in several return versions: 96%, 94%, 88%. The casino picks one per market. Nothing on the screen tells you which. Below are two single nights, honestly simulated on your phone. One machine returns 96, the other 88.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Один и тот же слот — тот же арт, те же звуки, всё то же — выходит в нескольких версиях возврата: 96%, 94%, 88%. Казино выбирает одну под рынок. Ничто на экране не говорит какую. Ниже — две одиночные ночи, честно сыгранные на твоём телефоне. Одна машина отдаёт 96, другая — 88."
+          }
+        }
+      }
+    },
+    "The shield\nis locked.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Щит\nна замке."
+          }
+        }
+      }
+    },
+    "The shield carries a compiled list of casinos and bookmakers — licensed, offshore, crypto. Apple does not let any app flip this switch for you. Your own hands, once:": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В щите — собранный список казино и букмекеров: лицензионные, офшорные, крипто. Apple не позволяет никакому приложению щёлкнуть этот выключатель за тебя. Твои собственные руки, один раз:"
+          }
+        }
+      }
+    },
+    "The shield is Apple's own Screen Time, turned by your one decision. 0bet cannot switch it off for you — and that is the strongest thing about it.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Щит — это собственный Screen Time от Apple, повёрнутый твоим одним решением. 0bet не может выключить его за тебя — и это самое сильное в нём."
+          }
+        }
+      }
+    },
+    "The streamer contract": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Контракт стримера"
+          }
+        }
+      }
+    },
+    "The streamer's\nmoney.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Деньги\nстримера."
+          }
+        }
+      }
+    },
+    "The streamer's money": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Деньги стримера"
+          }
+        }
+      }
+    },
+    "The targeting": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Таргетинг"
+          }
+        }
+      }
+    },
+    "The urge curve": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кривая тяги"
+          }
+        }
+      }
+    },
+    "The weighted reel": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Утяжелённая лента"
+          }
+        }
+      }
+    },
+    "The winner's curse": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проклятие победителя"
+          }
+        }
+      }
+    },
+    "The wins you watch are marketing. This is the revenue:": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выигрыши, которые ты смотришь, — маркетинг. А вот выручка:"
+          }
+        }
+      }
+    },
+    "The younger brothers": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Младшие братья"
+          }
+        }
+      }
+    },
+    "This is the room for the worst ninety seconds. Breathe with the square, read the tape forward, read your own words. The urge peaks and passes — it always has. You don't have to win the night, only these seconds.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Это комната для худших девяноста секунд. Дыши вместе с квадратом, прочти плёнку вперёд, прочти свои же слова. Тяга поднимается на пик и проходит — всегда проходила. Тебе не нужно выигрывать ночь — только эти секунды."
+          }
+        }
+      }
+    },
+    "This is your day without bets. The count runs from the day you sealed the pledge — and every morning you say the day open with one tap below the square. The money is what stayed yours: it never goes down, even if the count ever has to restart.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Это твой день без ставок. Счёт идёт со дня, когда ты скрепил слово, — и каждое утро ты открываешь день одним тапом под квадратом. Деньги — это то, что осталось твоим: эта цифра не уменьшается никогда, даже если счёту дней когда-нибудь придётся начаться заново."
+          }
+        }
+      }
+    },
+    "Three Nights": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Три ночи"
+          }
+        }
+      }
+    },
+    "Three nights,\nsame 96%.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Три ночи,\nодинаковые 96%."
+          }
+        }
+      }
+    },
+    "Tilt": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тильт"
+          }
+        }
+      }
+    },
+    "Turnover Trap": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ловушка оборота"
+          }
+        }
+      }
+    },
+    "Two hundred spins is noise — the price drowns in it. You can play a machine for years and never feel which one you're on.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Двести спинов — это шум, и цена в нём тонет. Можно играть годами и не почувствовать, на какой версии сидишь."
+          }
+        }
+      }
+    },
+    "Two hundred spins is noise — the price hides inside it completely. You can sit at a machine for years and never feel which version you are on. Your gut cannot tell. Your luck cannot tell. The machine warming up cannot tell, because machines do not warm up.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Двести спинов — это шум: цена прячется внутри него полностью. Ты можешь сидеть за машиной годами и никогда не почувствовать, на какой версии играешь. Твой нюх не различит. Твоя удача не различит. «Разогрев машины» не различит — машины не разогреваются."
+          }
+        }
+      }
+    },
+    "Two hundred spins, a dollar each, a hundred-dollar bankroll — the same night on both machines. The return version is printed nowhere on the game itself; at best it hides in a help file. What changes between versions is never what you see — only what it costs.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Двести спинов, доллар каждый, сотня на руках — одна и та же ночь на обеих машинах. Версия возврата не напечатана нигде на самой игре; максимум — спрятана в файле помощи. Между версиями меняется не то, что ты видишь, — только то, что ты платишь."
+          }
+        }
+      }
+    },
+    "UK · GAMCARE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "БРИТАНИЯ · GAMCARE"
+          }
+        }
+      }
+    },
+    "UNTIL ANY CHANGE IS EVEN POSSIBLE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ДО МОМЕНТА, КОГДА ИЗМЕНЕНИЕ ВООБЩЕ ВОЗМОЖНО"
+          }
+        }
+      }
+    },
+    "US · NCPG": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "США · NCPG"
+          }
+        }
+      }
+    },
+    "VERIFIED — EVERY ROLL INTACT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПРОВЕРЕНО — ВСЕ БРОСКИ ЦЕЛЫ"
+          }
+        }
+      }
+    },
+    "VIEWERS THROUGH THE LINK": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЗРИТЕЛИ ПО ССЫЛКЕ"
+          }
+        }
+      }
+    },
+    "VIEWERS WHO SIGNED UP THROUGH THE LINK": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЗРИТЕЛИ, ПРИШЕДШИЕ ПО ССЫЛКЕ"
+          }
+        }
+      }
+    },
+    "Variable ratio": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Переменное подкрепление"
+          }
+        }
+      }
+    },
+    "WHAT 0BET IS": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЧТО ТАКОЕ 0BET"
+          }
+        }
+      }
+    },
+    "WHAT NOBODY CAN BLOCK — SAID FIRST: ANOTHER PHONE · A VPN WE DON'T KNOW · A FULL RESET. THE LIST GROWS EVERY DAY — THE SHIELD RENEWS ITSELF WHEN IT DOES.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЧТО НЕ МОЖЕТ ЗАБЛОКИРОВАТЬ НИКТО — СКАЗАНО ПЕРВЫМ: ДРУГОЙ ТЕЛЕФОН · VPN, КОТОРОГО МЫ НЕ ЗНАЕМ · ПОЛНЫЙ СБРОС. СПИСОК РАСТЁТ КАЖДЫЙ ДЕНЬ — ЩИТ ОБНОВЛЯЕТСЯ ВМЕСТЕ С НИМ."
+          }
+        }
+      }
+    },
+    "WHAT WE CANNOT BLOCK — SAID FIRST": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЧТО МЫ НЕ МОЖЕМ ЗАБЛОКИРОВАТЬ — СКАЗАНО ПЕРВЫМ"
+          }
+        }
+      }
+    },
+    "WHY DAY NINE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПОЧЕМУ ДЕНЬ ДЕВЯТЬ"
+          }
+        }
+      }
+    },
+    "WHY FRIDAY": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПОЧЕМУ ПЯТНИЦА"
+          }
+        }
+      }
+    },
+    "WHY NIGHT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПОЧЕМУ НОЧЬ"
+          }
+        }
+      }
+    },
+    "WILD": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ДИКАЯ"
+          }
+        }
+      }
+    },
+    "Whales": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Киты"
+          }
+        }
+      }
+    },
+    "What stands\nbetween you and it.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Что стоит\nмежду тобой и ним."
+          }
+        }
+      }
+    },
+    "Which machine is the kind one?": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Которая из машин — добрая?"
+          }
+        }
+      }
+    },
+    "Which one is kind?": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Которая добрая?"
+          }
+        }
+      }
+    },
+    "Why are you\ndoing this?": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зачем ты\nэто делаешь?"
+          }
+        }
+      }
+    },
+    "Why willpower loses": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Почему сила воли проигрывает"
+          }
+        }
+      }
+    },
+    "Wild": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дикая"
+          }
+        }
+      }
+    },
+    "Winning it back": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отыграться"
+          }
+        }
+      }
+    },
+    "Wrong — and it was always a coin flip.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мимо — а шанс всегда был монеткой."
+          }
+        }
+      }
+    },
+    "Wrong — and it was always a coin.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мимо — а шанс всегда был монеткой."
+          }
+        }
+      }
+    },
+    "X-RAY 01 · THE MACHINE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "РЕНТГЕН 01 · МАШИНА"
+          }
+        }
+      }
+    },
+    "X-RAY 02 · THE MACHINE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "РЕНТГЕН 02 · МАШИНА"
+          }
+        }
+      }
+    },
+    "X-RAY 03 · THE MACHINE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "РЕНТГЕН 03 · МАШИНА"
+          }
+        }
+      }
+    },
+    "YES — REMIND ME AT 9:00": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ДА — НАПОМНИ В 9:00"
+          }
+        }
+      }
+    },
+    "YES, I BET — RESTART AT DAY ONE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ДА, Я СТАВИЛ — С ПЕРВОГО ДНЯ"
+          }
+        }
+      }
+    },
+    "YOU": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ТЫ"
+          }
+        }
+      }
+    },
+    "YOU CAN VERIFY EVERY ROLL EVER MADE. YOU CANNOT VERIFY THE PRICE — BECAUSE THE PRICE WAS NEVER HIDDEN. 4 CENTS OF EVERY DOLLAR, TAKEN HONESTLY.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ТЫ МОЖЕШЬ ПРОВЕРИТЬ КАЖДЫЙ БРОСОК, КОГДА-ЛИБО СДЕЛАННЫЙ. ТЫ НЕ МОЖЕШЬ ПРОВЕРИТЬ ЦЕНУ — ПОТОМУ ЧТО ЦЕНУ НИКТО НЕ ПРЯТАЛ. 4 ЦЕНТА С КАЖДОГО ДОЛЛАРА — ЧЕСТНО."
+          }
+        }
+      }
+    },
+    "YOU DECIDED THIS ON DAY 001.\nTHE DECISION IS STILL MADE.\n\nMONEY KEPT SO FAR · %@": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ТЫ РЕШИЛ ЭТО В ПЕРВЫЙ ДЕНЬ.\nРЕШЕНИЕ ВСЁ ЕЩЁ ПРИНЯТО.\n\nСОХРАНЕНО К ЭТОМУ ЧАСУ · %@"
+          }
+        }
+      }
+    },
+    "YOUR %@ GOES THROUGH THE MACHINE %@ A MONTH.\nTHE EDGE IS CHARGED EVERY SINGLE TIME. EVEN AT 99%.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ТВОИ %@ ПРОХОДЯТ ЧЕРЕЗ МАШИНУ %@ В МЕСЯЦ.\nКОМИССИЯ СНИМАЕТСЯ КАЖДЫЙ РАЗ. ДАЖЕ ПРИ 99%."
+          }
+        }
+      }
+    },
+    "You are\nthe house.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ты —\nказино."
+          }
+        }
+      }
+    },
+    "You are not\nthe problem.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проблема —\nне ты."
+          }
+        }
+      }
+    },
+    "You called it — a coin's chance.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Угадал — шанс монетки."
+          }
+        }
+      }
+    },
+    "You watched them win. Here is who pays for it.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ты смотрел, как они выигрывают. Вот кто за это платит."
+          }
+        }
+      }
+    },
+    "Your machine, audited": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Твоя машина под аудитом"
+          }
+        }
+      }
+    },
+    "build the machine yourself": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "собери машину сам"
+          }
+        }
+      }
+    },
+    "call or text · 24/7": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "звонок или смс · 24/7"
+          }
+        }
+      }
+    },
+    "call · 24/7": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "звонок · 24/7"
+          }
+        }
+      }
+    },
+    "clipped and sold": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "нарезано и продано"
+          }
+        }
+      }
+    },
+    "clipped, posted, monetized": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "нарезано, выложено, продано"
+          }
+        }
+      }
+    },
+    "day 7–14 of silence is the trigger window: the habit is still warm and the pain has faded. the message is not affection. it is a timer": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "день 7–14 молчания — окно-триггер: привычка ещё тёплая, а боль уже выветрилась. сообщение — не привязанность. это таймер"
+          }
+        }
+      }
+    },
+    "decision fatigue, measured": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "усталость решений, замерено"
+          }
+        }
+      }
+    },
+    "engineered almost · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "спроектированное «почти» · скоро"
+          }
+        }
+      }
+    },
+    "exclusive means every inactive player received it tonight. the expiry is not generosity in a hurry — it is urgency, engineered": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "эксклюзивное значит, что каждый молчащий игрок получил его этой ночью. срок — это не щедрость в спешке, это срочность, спроектированная"
+          }
+        }
+      }
+    },
+    "exclusive means everyone inactive got it tonight. the expiry is not generosity in a hurry — it is urgency, engineered": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "эксклюзивное — значит, его получили все молчащие этой ночью. срок — не щедрость в спешке, это срочность, спроектированная"
+          }
+        }
+      }
+    },
+    "gone": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ушли"
+          }
+        }
+      }
+    },
+    "hits often, pays little": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "бьёт часто, платит мало"
+          }
+        }
+      }
+    },
+    "hits often, pays small": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "бьёт часто, платит мало"
+          }
+        }
+      }
+    },
+    "hits rarely, pays hard": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "бьёт редко, платит крупно"
+          }
+        }
+      }
+    },
+    "house credits": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "кредиты казино"
+          }
+        }
+      }
+    },
+    "how ads find the vulnerable · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "как реклама находит уязвимых · скоро"
+          }
+        }
+      }
+    },
+    "how the machine prices desperation · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "как машина оценивает отчаяние · скоро"
+          }
+        }
+      }
+    },
+    "i quit, actually": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "я вообще-то завязал"
+          }
+        }
+      }
+    },
+    "info and meetings · free": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "информация и встречи · бесплатно"
+          }
+        }
+      }
+    },
+    "kept — and filmed": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "твой — и в кадре"
+          }
+        }
+      }
+    },
+    "kept — for now": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "твой — пока"
+          }
+        }
+      }
+    },
+    "long time no see — we miss you over here": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "давно не виделись — мы по тебе скучаем"
+          }
+        }
+      }
+    },
+    "loot boxes and the grey zone · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "лутбоксы и серая зона · скоро"
+          }
+        }
+      }
+    },
+    "meetings, online too": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "встречи, в том числе онлайн"
+          }
+        }
+      }
+    },
+    "night hours, fatigue, the engineered state · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ночь, усталость, спроектированное состояние · скоро"
+          }
+        }
+      }
+    },
+    "no sleep, and the money was for something": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "без сна, а деньги были на что-то"
+          }
+        }
+      }
+    },
+    "payday, measured": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "зарплата, замерено"
+          }
+        }
+      }
+    },
+    "rare hits, big swings": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "редко бьёт, качает сильно"
+          }
+        }
+      }
+    },
+    "refunded": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "вернут"
+          }
+        }
+      }
+    },
+    "refunded, or never theirs": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "вернут — или их и не было"
+          }
+        }
+      }
+    },
+    "respect — no pressure ever. your level 7 status expires friday though. you worked hard for it": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "уважаю — никакого давления. правда, твой статус 7 уровня сгорает в пятницу. ты же так за него работал"
+          }
+        }
+      }
+    },
+    "same game, three prices": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "одна игра, три цены"
+          }
+        }
+      }
+    },
+    "same price, different night — variance decides who pays quietly and who pays at once": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "цена та же — ночь разная: дисперсия решает, кто платит тихо, а кто сразу"
+          }
+        }
+      }
+    },
+    "same price, different night — variance picks who pays at once": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "цена та же — ночь разная: дисперсия выбирает, кто платит сразу"
+          }
+        }
+      }
+    },
+    "same rtp, different pain": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "одинаковый rtp, разная боль"
+          }
+        }
+      }
+    },
+    "something exclusive for you — 100 free spins, tonight only": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "кое-что эксклюзивное для тебя — 100 фриспинов, только сегодня"
+          }
+        }
+      }
+    },
+    "streamer's machine": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "машина стримера"
+          }
+        }
+      }
+    },
+    "telegram · whatsapp": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "telegram · whatsapp"
+          }
+        }
+      }
+    },
+    "the actual paper · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "настоящий документ · скоро"
+          }
+        }
+      }
+    },
+    "the bet doubles, the plan is gone": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ставка удваивается, план исчез"
+          }
+        }
+      }
+    },
+    "the blocking truth · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "правда о блокировках · скоро"
+          }
+        }
+      }
+    },
+    "the evidence · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "доказательства · скоро"
+          }
+        }
+      }
+    },
+    "the first one feels like nothing": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "первая ощущается как ничто"
+          }
+        }
+      }
+    },
+    "the free chip costs the house only if you win and leave. almost nobody leaves": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "фишка стоит казино, только если ты выиграешь и уйдёшь. почти никто не уходит"
+          }
+        }
+      }
+    },
+    "the free chip costs the house only if you win and leave. almost nobody leaves. it is the highest-yield spend in retention": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "бесплатная фишка стоит казино, только если ты выиграешь и уйдёшь. почти никто не уходит. это самая доходная трата в удержании"
+          }
+        }
+      }
+    },
+    "the habit is still warm, the pain has faded. this is not affection — it is a timer": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "привычка ещё тёплая, боль уже выветрилась. это не привязанность — это таймер"
+          }
+        }
+      }
+    },
+    "the identity shift · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "сдвиг идентичности · скоро"
+          }
+        }
+      }
+    },
+    "the levels were never a reward. they were built so this sentence could exist": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "уровни никогда не были наградой. они построены, чтобы эта фраза однажды прозвучала"
+          }
+        }
+      }
+    },
+    "the levels were never a reward. they were built so this sentence could exist one day": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "уровни никогда не были наградой. они были построены, чтобы однажды могла существовать эта фраза"
+          }
+        }
+      }
+    },
+    "the money is for the trip with my daughter": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "деньги — на поездку с дочерью"
+          }
+        }
+      }
+    },
+    "the money is gone": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "деньги ушли"
+          }
+        }
+      }
+    },
+    "the only bet the house can't take · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "единственная ставка, которую казино не примет · скоро"
+          }
+        }
+      }
+    },
+    "the same game, sold in three returns — the casino picks per market, and the player never knows which one they got": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "одна и та же игра продаётся в трёх возвратах — казино выбирает под рынок, а игрок никогда не знает, какая досталась ему"
+          }
+        }
+      }
+    },
+    "the same game, three returns — the casino picks, the player never knows": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "одна игра, три возврата — казино выбирает, игрок не знает"
+          }
+        }
+      }
+    },
+    "the streamer's machine": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "машина стримера"
+          }
+        }
+      }
+    },
+    "the strongest schedule ever measured · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "сильнейшее расписание из всех замеренных · скоро"
+          }
+        }
+      }
+    },
+    "the sunk-cost design · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "архитектура невозврата · скоро"
+          }
+        }
+      }
+    },
+    "the window, measured": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "окно, замерено"
+          }
+        }
+      }
+    },
+    "valued is a column in a spreadsheet, and it is accurate: they know exactly what you are worth. that is precisely the problem": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ценный — это колонка в таблице, и она точна: они знают, сколько ты стоишь, до цента. именно в этом проблема"
+          }
+        }
+      }
+    },
+    "valued is a spreadsheet column — an accurate one. they know your worth to the cent. that is the problem": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ценный — это колонка в таблице, и она точна: твою цену знают до цента. в этом и проблема"
+          }
+        }
+      }
+    },
+    "verified, not fair": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "проверено — не значит честно"
+          }
+        }
+      }
+    },
+    "what 96% really costs": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "сколько на самом деле стоят 96%"
+          }
+        }
+      }
+    },
+    "what meets you at the door": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "что встречает тебя у двери"
+          }
+        }
+      }
+    },
+    "what near-miss does to a brain · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "что «почти» делает с мозгом · скоро"
+          }
+        }
+      }
+    },
+    "what the data says · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "что говорят данные · скоро"
+          }
+        }
+      }
+    },
+    "what the machine reads in shame · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "что машина читает в стыде · скоро"
+          }
+        }
+      }
+    },
+    "what twenty minutes does · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "что делают двадцать минут · скоро"
+          }
+        }
+      }
+    },
+    "what wagering requirements are · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "что такое вейджер на самом деле · скоро"
+          }
+        }
+      }
+    },
+    "when the machine cheers your loss · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "когда машина празднует твой проигрыш · скоро"
+          }
+        }
+      }
+    },
+    "where it actually goes · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "куда они на самом деле идут · скоро"
+          }
+        }
+      }
+    },
+    "where the revenue really comes from · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "откуда на самом деле выручка · скоро"
+          }
+        }
+      }
+    },
+    "who pays for the wins you watch": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "кто платит за выигрыши, которые ты смотришь"
+          }
+        }
+      }
+    },
+    "why big wins cost most · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "почему крупный выигрыш дороже всех · скоро"
+          }
+        }
+      }
+    },
+    "why blocks breed mirrors · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "почему блокировки рождают зеркала · скоро"
+          }
+        }
+      }
+    },
+    "why licenses live where they live · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "почему лицензии живут там, где живут · скоро"
+          }
+        }
+      }
+    },
+    "why spins got faster every year · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "почему спины быстреют каждый год · скоро"
+          }
+        }
+      }
+    },
+    "why they write at night": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "почему пишут ночью"
+          }
+        }
+      }
+    },
+    "why you remember wins that never paid · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "почему ты помнишь выигрыши, которые не платили · скоро"
+          }
+        }
+      }
+    },
+    "you alone with it": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ты с ней один на один"
+          }
+        }
+      }
+    },
+    "you're one of our most valued players. it'd be a shame to lose you": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ты один из самых ценных наших игроков. будет жаль тебя потерять"
+          }
+        }
+      }
+    },
+    "your money": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "твои"
+          }
+        }
+      }
+    },
+    "your own annual cost · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "твоя цена за год · скоро"
+          }
+        }
+      }
+    },
+    "your own money": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "твои деньги"
+          }
+        }
+      }
+    },
+    "your price in their spreadsheet · soon": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "твоя цена в их таблице · скоро"
+          }
+        }
+      }
+    },
+    "zero bets a day.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ни одной ставки в день."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
