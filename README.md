@@ -43,13 +43,9 @@ is in these files. Audit it. If someone you love is inside this problem, fork it
 
 ## Supporting it
 
-0bet is free, all of it, forever. If it bought you a morning you didn't have to fix,
-you can support the work — pay what you can, from a dollar up:
-
-**[polar.sh/0bet](https://polar.sh/0bet)** — every cent goes to mirror intelligence,
-the daily hunt for new casino mirrors before they reach the people inside this problem.
-
-Or support it by building it for someone who needs it. That counts double.
+0bet is free, all of it, forever — there is nothing to buy and nothing to donate to.
+If it helped you, the only currency it accepts is passed along: fork it, build it,
+hand it to the person inside this problem. That counts double.
 
 ## Building it yourself
 
@@ -73,7 +69,7 @@ The lab's mathematics has a runnable check: `bash scripts/check-lab-math.sh`.
 настоящую математику машин на устройстве. Курс — тридцать дней рентгена индустрии изнутри.
 
 Никаких аккаунтов, аналитики, серверов. Защита не продаётся — никогда.
-Поддержать можно донатом — сколько можешь, от доллара: **[polar.sh/0bet](https://polar.sh/0bet)**.
+Поддержать можно одним способом: собрать его тому, кто в нём нуждается.
 
 ## License
 
