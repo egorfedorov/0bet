@@ -11,6 +11,16 @@
         }
       }
     },
+    "\"I can't leave now\" is the most expensive sentence in the building. You can. Nothing is invested. Nothing is owed. Nothing is closer than it was before the first dollar.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«Я не могу уйти сейчас» — самая дорогая фраза в этом здании. Можешь. Ничего не инвестировано. Ничего не должно. Ничто не ближе, чем было до первого доллара."
+          }
+        }
+      }
+    },
     "$50 free chip. no deposit. just come say hi": {
       "localizations": {
         "ru": {
@@ -161,12 +171,32 @@
         }
       }
     },
+    "A NEAR-MISS PAYS NOTHING AND COSTS THE MACHINE NOTHING — YET IT FIRES THE SAME CIRCUITRY AS A WIN. IT IS THE ONLY FREE REINFORCEMENT IN THE INDUSTRY'S INVENTORY.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«ПОЧТИ» НЕ ПЛАТИТ НИЧЕГО И НЕ СТОИТ МАШИНЕ НИЧЕГО — НО БЬЁТ В ТЕ ЖЕ ЦЕПИ, ЧТО ВЫИГРЫШ. ЭТО ЕДИНСТВЕННОЕ БЕСПЛАТНОЕ ПОДКРЕПЛЕНИЕ В АРСЕНАЛЕ ИНДУСТРИИ."
+          }
+        }
+      }
+    },
     "A RETURNS 96%": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "А ОТДАЁТ 96"
+          }
+        }
+      }
+    },
+    "A SLOT MACHINE IS THE ONLY BUSINESS WHERE THE CUSTOMER BELIEVES HE IS A CREDITOR. THE LEDGER DISAGREES — IT RESETS EVERY FOUR SECONDS.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СЛОТ-МАШИНА — ЕДИНСТВЕННЫЙ БИЗНЕС, ГДЕ КЛИЕНТ ВЕРИТ, ЧТО ОН КРЕДИТОР. КНИГА УЧЁТА НЕ СОГЛАСНА — ОНА ОБНУЛЯЕТСЯ КАЖДЫЕ ЧЕТЫРЕ СЕКУНДЫ."
           }
         }
       }
@@ -197,6 +227,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Доллар за спин на машине 96%, без двойного счёта автоплея, одна машина за раз — самые мягкие честные числа. Онлайн со средней ставкой $2-3 удваивает или утраивает правую колонку снова. Скорость никогда не пишут в списке свойств машины. Скорость — это и есть вся машина."
+          }
+        }
+      }
+    },
+    "A hundred dollars, an honest machine, free choice of bet every spin. Nothing is rigged tonight except the thing the x-ray is pointed at: you.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сто долларов, честная машина, свободный выбор ставки каждый спин. Сегодня подкручено только то, на что направлен рентген: ты."
+          }
+        }
+      }
+    },
+    "A little more. It never feels like much — that's the design.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ещё немного. Никогда не кажется много — это и есть проект."
           }
         }
       }
@@ -261,6 +311,36 @@
         }
       }
     },
+    "AFTER A CLEAN LOSS": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПОСЛЕ ЧИСТОГО ПРОИГРЫША"
+          }
+        }
+      }
+    },
+    "AFTER AN ACTUAL WIN": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПОСЛЕ НАСТОЯЩЕГО ВЫИГРЫША"
+          }
+        }
+      }
+    },
+    "AFTER AN ALMOST — PAID NOTHING": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПОСЛЕ «ПОЧТИ» — ЗАПЛАТИВШЕГО НОЛЬ"
+          }
+        }
+      }
+    },
     "ALMOSTS · HONEST": {
       "localizations": {
         "ru": {
@@ -277,6 +357,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "«ПОЧТИ» · УТЯЖЕЛЕННАЯ"
+          }
+        }
+      }
+    },
+    "AN EARLY WIN IS NOT INCOME. IT IS THE MACHINE'S MARKETING BUDGET — SPENT ON YOU, COLLECTED BACK WITH INTEREST.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "РАННИЙ ВЫИГРЫШ — НЕ ДОХОД. ЭТО МАРКЕТИНГОВЫЙ БЮДЖЕТ МАШИНЫ — ПОТРАЧЕН НА ТЕБЯ, СОБРАН ОБРАТНО С ПРОЦЕНТАМИ."
           }
         }
       }
@@ -367,6 +457,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Почти"
+          }
+        }
+      }
+    },
+    "Almost.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Почти."
           }
         }
       }
@@ -501,6 +601,36 @@
         }
       }
     },
+    "Before the win you would never bet $20 a spin. After it — you did, without blinking, because the money still wore the machine's name. It doesn't. It became yours the second it landed. You bet the house's money exactly the way the house bet you would.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "До выигрыша ты бы никогда не поставил $20 на спин. После — поставил, не моргнув, потому что деньги всё ещё носили имя машины. Не носили. Они стали твоими в секунду выпадения. Ты поставил деньги казино ровно так, как казино и поставило на тебя."
+          }
+        }
+      }
+    },
+    "Behavioral economists call it the house money effect: people bet winnings more loosely than their own money. The industry doesn't need to read the papers — it bankrolls the experiment millions of times a night.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поведенческие экономисты зовут это эффектом денег казино: люди ставят выигрыш легче, чем свои деньги. Индустрии не нужно читать статьи — она финансирует этот эксперимент миллионы раз за ночь."
+          }
+        }
+      }
+    },
+    "Bet.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ставка."
+          }
+        }
+      }
+    },
     "Blocking the messages does nothing — the script lives in every channel at once. What works is what the spreadsheet cannot model: a door you cannot open alone, and evenings that are not empty.": {
       "localizations": {
         "ru": {
@@ -517,6 +647,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Блокировать сообщения бесполезно — скрипт живёт во всех каналах. Работает то, что таблица не умеет считать: дверь, которую ты не откроешь один."
+          }
+        }
+      }
+    },
+    "Brain imaging studies (Clark, 2009 and after) show near-misses recruiting the same reward circuitry as wins — while paying nothing. The weight on the reel exists because of what it lands on: you.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Исследования с визуализацией мозга (Кларк, 2009 и позже) показывают: «почти» задействует те же цепи вознаграждения, что выигрыш, — не платя ничего. Груз на ленте существует из-за того, на что он падает: на тебя."
           }
         }
       }
@@ -547,6 +687,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "ОТМЕНИТЬ ЗАПРОС — ВЫДЕРЖАТЬ"
+          }
+        }
+      }
+    },
+    "CASH OUT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЗАБРАТЬ ДЕНЬГИ"
           }
         }
       }
@@ -631,12 +781,32 @@
         }
       }
     },
+    "Choose your bet.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выбери ставку."
+          }
+        }
+      }
+    },
     "Correct. Nobody can.": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Правильно. Никто не может."
+          }
+        }
+      }
+    },
+    "Count it: the chase cost fresh money on top of the hole. At no point did the hole shrink because it was owed. It shrank, when it shrank, by accident — and grew back by design.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Посчитай: погоня стоила свежих денег поверх ямы. Ни разу яма не уменьшилась потому, что была должна. Уменьшалась — случайно, вырастала — по проекту."
           }
         }
       }
@@ -707,6 +877,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "ДЕНЬ 9 · 21:40"
+          }
+        }
+      }
+    },
+    "DEAD PRESSES · A · THE CLOCK": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПУСТЫХ НАЖАТИЙ · A · ЧАСЫ"
+          }
+        }
+      }
+    },
+    "DEAD PRESSES · B · THE UNKNOWN": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПУСТЫХ НАЖАТИЙ · B · НЕИЗВЕСТНОЕ"
           }
         }
       }
@@ -821,12 +1011,32 @@
         }
       }
     },
+    "ENOUGH — READ THE X-RAY": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ХВАТИТ — ЧИТАТЬ РЕНТГЕН"
+          }
+        }
+      }
+    },
     "EVERY DOLLAR OF THAT CHECK STARTED AS SOMEBODY'S LOSS. THE STREAMER IS NOT LUCKY — THE STREAMER IS INSURED. THE INSURANCE IS YOU.": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "КАЖДЫЙ ДОЛЛАР ЭТОГО ЧЕКА НАЧИНАЛСЯ ЧЬИМ-ТО ПРОИГРЫШЕМ. СТРИМЕР НЕ ВЕЗУЧИЙ — СТРИМЕР ЗАСТРАХОВАН. СТРАХОВКА — ЭТО ТЫ."
+          }
+        }
+      }
+    },
+    "EVERY SLOT MACHINE ON EARTH PAYS ON A VARIABLE RATIO SCHEDULE. THE CLOCK MACHINE LOST THE INDUSTRY'S COIN FLIP SEVENTY YEARS AGO.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "КАЖДАЯ СЛОТ-МАШИНА НА ЗЕМЛЕ ПЛАТИТ ПО ПЕРЕМЕННОМУ РАСПИСАНИЮ. МАШИНА-ЧАСЫ ПРОИГРАЛА ЭТУ МОНЕТКУ СЕМЬДЕСЯТ ЛЕТ НАЗАД."
           }
         }
       }
@@ -847,6 +1057,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Среда бьёт характер"
+          }
+        }
+      }
+    },
+    "Even split or not — notice you pressed dead machines at all. Nothing was paying, and the hand still went back. Now scale that by a machine built by professionals.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поровну или нет — заметь: ты вообще жал мёртвые машины. Ничего не платило, а рука всё равно возвращалась. Теперь умножь это на машину, собранную профессионалами."
           }
         }
       }
@@ -891,6 +1111,16 @@
         }
       }
     },
+    "Every spin is a new customer paying full price. There is no tab running in your favor, no credit accumulating, no machine memory of your $200. The chase is real only in one place — and the machine's entire evening architecture exists to keep it alive there.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Каждый спин — новый клиент по полной цене. Нет никакого счёта в твою пользу, никакого накопленного кредита, никакой памяти машины о твоих $200. Погоня реальна только в одном месте — и вся вечерняя архитектура машины существует, чтобы держать её там живой."
+          }
+        }
+      }
+    },
     "Everything in 0bet is free — the shield, the intelligence, the course. The whole project is open source. If it bought you a morning you didn't have to fix, you can support it — pay what you can, from a dollar. The project lives at github.com/egorfedorov/0bet.": {
       "localizations": {
         "ru": {
@@ -911,6 +1141,36 @@
         }
       }
     },
+    "FEED $50": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ВНЕСТИ $50"
+          }
+        }
+      }
+    },
+    "FEED IT AGAIN": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПОКОРМИТЬ СНОВА"
+          }
+        }
+      }
+    },
+    "FLIP THE MACHINE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПЕРЕВЕРНУТЬ МАШИНУ"
+          }
+        }
+      }
+    },
     "FREE FOREVER": {
       "localizations": {
         "ru": {
@@ -921,12 +1181,62 @@
         }
       }
     },
+    "FRESH DOLLARS FED": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СВЕЖИХ ДОЛЛАРОВ"
+          }
+        }
+      }
+    },
+    "FRESH MONEY FED": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СВЕЖИХ ДЕНЕГ ВНУТРЬ"
+          }
+        }
+      }
+    },
+    "Feed the machine. Any amount, $50 a press — your money, your ritual. When it starts to feel like an investment, flip the machine around.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Корми машину. Сколько хочешь, по $50 за нажатие — твои деньги, твой ритуал. Когда начнёт казаться, что это инвестиция, — переверни машину."
+          }
+        }
+      }
+    },
+    "Feel it. Not the money — the verdict underneath: this thing pays. That feeling cost the machine four hundred dollars and it is the best money it will spend all night.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Почувствуй это. Не деньги — вердикт под ними: эта штука платит. Это чувство стоило машине четыреста долларов, и это лучшие деньги, которые она потратит за ночь."
+          }
+        }
+      }
+    },
     "GOT IT": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "ПОНЯТНО"
+          }
+        }
+      }
+    },
+    "Go on. Everyone does.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Давай. Все так делают."
           }
         }
       }
@@ -1041,12 +1351,32 @@
         }
       }
     },
+    "IN ITS MEMORY": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В ЕЁ ПАМЯТИ"
+          }
+        }
+      }
+    },
     "IN PROFIT — THE ADS OF TOMORROW": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "В ПЛЮСЕ — ЗАВТРАШНЯЯ РЕКЛАМА"
+          }
+        }
+      }
+    },
+    "IN YOUR MEMORY": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В ТВОЕЙ ПАМЯТИ"
           }
         }
       }
@@ -1071,6 +1401,16 @@
         }
       }
     },
+    "Independence is not a fine-print detail — it is the whole machine. Each spin is drawn fresh, blind to everything before it. The casino's favorite money is the money that thinks it has a history there.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Независимость — не мелкий шрифт, это вся машина целиком. Каждый спин тянется заново, слепой ко всему, что было. Любимые деньги казино — те, которые думают, что у них там есть история."
+          }
+        }
+      }
+    },
     "Install, enter the phone's passcode": {
       "localizations": {
         "ru": {
@@ -1081,12 +1421,32 @@
         }
       }
     },
+    "It is 2 a.m. You are down $200. Not a fortune — but it stings, and the machine knows exactly how it stings. It offers the only medicine it ever offers: one more spin.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Два часа ночи. Ты в минусе на $200. Не состояние — но жжёт, и машина знает точно, как жжёт. Она предлагает единственное лекарство, которое у неё есть: ещё один спин."
+          }
+        }
+      }
+    },
     "It peaks at minute four.\nIt has never stayed.": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Пик — на четвёртой минуте.\nОна никогда не оставалась."
+          }
+        }
+      }
+    },
+    "KEEP PLAYING": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ИГРАТЬ ДАЛЬШЕ"
           }
         }
       }
@@ -1117,6 +1477,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "ЛАБ 02"
+          }
+        }
+      }
+    },
+    "LEFT OF THE $400": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ОСТАЛОСЬ ОТ $400"
           }
         }
       }
@@ -1187,6 +1557,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Проигрыш в обёртке выигрыша"
+          }
+        }
+      }
+    },
+    "MEMORY IS NOT A LEDGER. IT IS A HIGHLIGHT REEL — AND THE MACHINE IS THE EDITOR.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПАМЯТЬ — НЕ КНИГА УЧЁТА. ЭТО НАРЕЗКА ЛУЧШИХ МОМЕНТОВ — И МОНТАЖЁР В НЕЙ МАШИНА."
           }
         }
       }
@@ -1371,6 +1751,46 @@
         }
       }
     },
+    "Ninety seconds. No money — the presses are the data.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Девяносто секунд. Без денег — данные сами нажатия."
+          }
+        }
+      }
+    },
+    "No counting back. From memory — how many times did you win?": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не пересчитывай. По памяти — сколько раз ты выиграл?"
+          }
+        }
+      }
+    },
+    "No matter what you fed — the next spin computes from zero. The reels carry no debt, no heat, no momentum. The number you remember exists in exactly one place, and the machine is not it.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Что бы ты ни внёс — следующий спин считается с нуля. Барабаны не несут ни долга, ни жара, ни разгона. Число, которое ты помнишь, существует ровно в одном месте — и это не машина."
+          }
+        }
+      }
+    },
+    "Not due.\nNever due.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не должна.\nНикогда не должна."
+          }
+        }
+      }
+    },
     "Now drag it to 2024.": {
       "localizations": {
         "ru": {
@@ -1397,6 +1817,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "ОДИН ЧЕСТНЫЙ СЛОЙ: КАЖДЫЙ БРАУЗЕР, КОТОРЫЙ СПРАШИВАЕТ ОТВЕТ У ЭТОГО МАКА, ПОЛУЧАЕТ ПУСТОТУ. ОН НЕ ВИДИТ БРАУЗЕР С СОБСТВЕННЫМ ЗАЩИЩЁННЫМ DNS И ЗЕРКАЛО МОЛОЖЕ СПИСКА.\n\nПАРОЛЬ — ЭТО И ЕСТЬ СМЫСЛ: СИСТЕМА СПРОСИТ ЕГО, ЧТОБЫ ПОСТРОИТЬ СТЕНУ, — И СПРОСИТ СНОВА, ЧТОБЫ ЕЁ СЛОМАТЬ."
+          }
+        }
+      }
+    },
+    "ONE MORE — $10": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЕЩЁ РАЗ — $10"
           }
         }
       }
@@ -1521,6 +1951,16 @@
         }
       }
     },
+    "PAID": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПЛАТИТ"
+          }
+        }
+      }
+    },
     "PAIN SHAPE": {
       "localizations": {
         "ru": {
@@ -1547,6 +1987,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "СЫГРАТЬ 1 000 НОЧЕЙ ЧЕСТНЫМИ КОСТЯМИ"
+          }
+        }
+      }
+    },
+    "PLAY IT STRAIGHT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ИГРАТЬ РОВНО"
+          }
+        }
+      }
+    },
+    "PLAY STRAIGHT AGAIN": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СЫГРАТЬ РОВНО СНОВА"
           }
         }
       }
@@ -1591,6 +2051,26 @@
         }
       }
     },
+    "PRESS": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЖМИ"
+          }
+        }
+      }
+    },
+    "PRESSES INTO THE HOLE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "НАЖАТИЙ В ЯМУ"
+          }
+        }
+      }
+    },
     "PROFIT": {
       "localizations": {
         "ru": {
@@ -1607,6 +2087,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "ПОСТАВЬ КВАДРАТ ТУДА, КУДА СМОТРИШЬ"
+          }
+        }
+      }
+    },
+    "Poker rooms named it long before slots perfected it: emotion raises the stakes, never the odds. A machine that spins every four seconds doesn't wait for your judgment to come back — that's the point of the speed.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Покерные залы назвали это задолго до того, как слоты довели до совершенства: эмоция поднимает ставки, но никогда шансы. Машина, которая крутится каждые четыре секунды, не ждёт возвращения твоего рассудка — в этом и смысл скорости."
+          }
+        }
+      }
+    },
+    "Press whichever you like. Or don't.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нажимай любую. Или не нажимай."
           }
         }
       }
@@ -1637,6 +2137,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "ВЫЙТИ"
+          }
+        }
+      }
+    },
+    "READ THE X-RAY": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЧИТАТЬ РЕНТГЕН"
           }
         }
       }
@@ -1757,6 +2267,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "ЗАПУСТИТЬ СНОВА"
+          }
+        }
+      }
+    },
+    "RUN THE NIGHT AGAIN": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЗАПУСТИТЬ НОЧЬ СНОВА"
           }
         }
       }
@@ -1891,6 +2411,26 @@
         }
       }
     },
+    "SIT DOWN": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СЕСТЬ"
+          }
+        }
+      }
+    },
+    "SIT DOWN AT 2 A.M.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СЕСТЬ В ДВА ЧАСА НОЧИ"
+          }
+        }
+      }
+    },
     "SITES IN SAFARI": {
       "localizations": {
         "ru": {
@@ -1917,6 +2457,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "КРУТИТЬ"
+          }
+        }
+      }
+    },
+    "SPIN FOUR OF YOUR LIFE. THE MACHINE JUST PAID YOU.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЧЕТВЁРТЫЙ СПИН В ТВОЕЙ ЖИЗНИ. МАШИНА ТОЛЬКО ЧТО ЗАПЛАТИЛА."
           }
         }
       }
@@ -2011,6 +2561,16 @@
         }
       }
     },
+    "STOP": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СТОП"
+          }
+        }
+      }
+    },
     "Same dollar. Same machine, same four cents. The hour just got two and a half times more expensive — and nobody ever told you the price went up, because the price of a spin never did.": {
       "localizations": {
         "ru": {
@@ -2031,12 +2591,32 @@
         }
       }
     },
+    "Same machine, same odds as before the win. Nothing is freer now — except your finger.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Та же машина, те же шансы, что до выигрыша. Ничто не стало свободнее — кроме твоего пальца."
+          }
+        }
+      }
+    },
     "Same machine, same price — one weight removed. Count the almosts now.": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Та же машина, та же цена — один груз снят. Посчитай «почти» теперь."
+          }
+        }
+      }
+    },
+    "Silence, measured.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тишина, измеренная."
           }
         }
       }
@@ -2057,6 +2637,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Садись в кресло. Каждый рычаг легален, стандарт индустрии — ничто из выбранного не жульничество. Собери машину. Посади тысячу игроков."
+          }
+        }
+      }
+    },
+    "Skinner's pigeons pressed thousands of times into extinction on variable ratio — long after the food stopped. Fixed ratio produces pause; variable ratio produces persistence. The industry did not invent this. It merely read the literature before you did.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Голуби Скиннера клевали тысячи раз в пустоту на переменном расписании — долго после того, как корм кончался. Фиксированное расписание рождает паузу, переменное — упорство. Индустрия это не изобретала. Она просто прочла литературу раньше тебя."
           }
         }
       }
@@ -2101,6 +2691,26 @@
         }
       }
     },
+    "TAKE THE FIRST WIN": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ВЗЯТЬ ПЕРВЫЙ ВЫИГРЫШ"
+          }
+        }
+      }
+    },
+    "TAKE THE WIN AGAIN": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ВЗЯТЬ ВЫИГРЫШ СНОВА"
+          }
+        }
+      }
+    },
     "TELL SOMEONE — A NUMBER SAID OUT LOUD HOLDS BETTER": {
       "localizations": {
         "ru": {
@@ -2127,6 +2737,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "ПРАЗДНИК — ЭТО ИНТЕРФЕЙС. ОН ПРОДАЁТ РЕЗУЛЬТАТ МАШИНЫ, НЕ ТВОЙ. ВЫИГРЫШ, КОТОРЫЙ СТОИЛ ТЕБЕ ШЕСТИДЕСЯТИ ЦЕНТОВ, — ЭТО ПРОИГРЫШ С КОНФЕТТИ."
+          }
+        }
+      }
+    },
+    "THE CHASE NETTED": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ИТОГ ПОГОНИ"
           }
         }
       }
@@ -2167,6 +2787,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "ПОДАРОК — НИКОГДА НЕ ДЕНЬГИ. ПОДАРОК — ЭТО ОБЯЗАТЕЛЬСТВО. БОНУС НЕ УДВАИВАЕТ БАЛАНС — ОН УДВАИВАЕТ ВРЕМЯ, КОТОРОЕ ТЫ ПРОВОДИШЬ В ДОСЯГАЕМОСТИ МАШИНЫ."
+          }
+        }
+      }
+    },
+    "THE HOLE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЯМА"
           }
         }
       }
@@ -2221,6 +2851,16 @@
         }
       }
     },
+    "THE LEDGER SAYS": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "КНИГА ГОВОРИТ"
+          }
+        }
+      }
+    },
     "THE LEDGER — YOUR NIGHT AS THE HOUSE": {
       "localizations": {
         "ru": {
@@ -2237,6 +2877,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "МАШИНА"
+          }
+        }
+      }
+    },
+    "THE MACHINE NEVER OWES YOU THE HOLE. YOU INVENTED THAT DEBT — THE MACHINE JUST ACCEPTS PAYMENTS ON IT.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "МАШИНА НИКОГДА НЕ ДОЛЖНА ТЕБЕ ЯМУ. ЭТОТ ДОЛГ ТЫ ПРИДУМАЛ САМ — МАШИНА ПРОСТО ПРИНИМАЕТ ПО НЕМУ ПЛАТЕЖИ."
+          }
+        }
+      }
+    },
+    "THE MACHINES ARE PAYING": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "МАШИНЫ ПЛАТЯТ"
+          }
+        }
+      }
+    },
+    "THE MACHINES WENT SILENT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "МАШИНЫ ЗАМОЛЧАЛИ"
           }
         }
       }
@@ -2491,6 +3161,16 @@
         }
       }
     },
+    "TILT IS NOT YOUR ANGER PROBLEM. IT IS A HARVESTED CROP — PLANTED BY LOSSES, WATERED BY SPEED, REAPED ONE TAP AT A TIME.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ТИЛТ — НЕ ТВОЯ ПРОБЛЕМА С ГНЕВОМ. ЭТО УРОЖАЙ — ПОСАЖЕННЫЙ ПРОИГРЫШАМИ, ПОЛИТЫЙ СКОРОСТЬЮ, СОБИРАЕМЫЙ ПО ОДНОМУ ТАПУ."
+          }
+        }
+      }
+    },
     "TIMES IT CELEBRATED": {
       "localizations": {
         "ru": {
@@ -2551,12 +3231,52 @@
         }
       }
     },
+    "TRY THE NIGHT AGAIN": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПОПРОБОВАТЬ НОЧЬ СНОВА"
+          }
+        }
+      }
+    },
     "Tap the button, save the file": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Нажми кнопку, сохрани файл"
+          }
+        }
+      }
+    },
+    "Ten spins. After each one — how strong is the pull to press again? Answer honestly. Nobody sees this but you.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Десять спинов. После каждого — насколько сильна тяга нажать снова? Отвечай честно. Это не видит никто, кроме тебя."
+          }
+        }
+      }
+    },
+    "That feeling in your chest — the machine must be close now, right? Flip it.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Это чувство в груди — машина уже близко, правда? Переверни её."
+          }
+        }
+      }
+    },
+    "The\nchase.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Погоня."
           }
         }
       }
@@ -2731,6 +3451,16 @@
         }
       }
     },
+    "The hole is yours. The next spin is brand new money at full price — the machine just lets you call it recovery.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Яма — твоя. Следующий спин — это новые деньги по полной цене, просто машина разрешает называть их возвратом."
+          }
+        }
+      }
+    },
     "The last x-ray": {
       "localizations": {
         "ru": {
@@ -2761,12 +3491,32 @@
         }
       }
     },
+    "The machine never forces a bet size. It only needs to know what your losses do to your finger.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Машина никогда не заставляет выбирать размер ставки. Ей нужно только знать, что твои проигрыши делают с твоим пальцем."
+          }
+        }
+      }
+    },
     "The machine,\nx-rayed.": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Машина\nв рентгене."
+          }
+        }
+      }
+    },
+    "The memory\nedit.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Монтаж\nпамяти."
           }
         }
       }
@@ -2801,6 +3551,16 @@
         }
       }
     },
+    "The most dangerous thing a machine can do to a new player is lose slowly. The second most dangerous is pay early. Tonight, you get paid early — watch what it does to you.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Самое опасное, что машина может сделать с новым игроком, — медленно проигрывать. Второе по опасности — заплатить рано. Сегодня тебе платят рано. Смотри, что это с тобой делает."
+          }
+        }
+      }
+    },
     "The people who make it": {
       "localizations": {
         "ru": {
@@ -2817,6 +3577,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Цена спина не менялась — четыре цента с доллара, пятьдесят лет подряд. Менялось то, сколько раз в час машина успевает спросить."
+          }
+        }
+      }
+    },
+    "The pull to press again:": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тяга нажать снова:"
           }
         }
       }
@@ -2941,6 +3711,16 @@
         }
       }
     },
+    "The winner's\ncurse.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проклятие\nвыигравшего."
+          }
+        }
+      }
+    },
     "The winner's curse": {
       "localizations": {
         "ru": {
@@ -2961,6 +3741,16 @@
         }
       }
     },
+    "The x-ray is not what you think. It is what your finger does.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Рентген — не то, что ты думаешь. Рентген — то, что делает твой палец."
+          }
+        }
+      }
+    },
     "The younger brothers": {
       "localizations": {
         "ru": {
@@ -2971,12 +3761,52 @@
         }
       }
     },
+    "There it is — your own hand, measured. Losses made your bets bigger; wins made them smaller or flat. That inversion is tilt, and it is not an accident of your character. Speed, one-tap rebet and the four-second spin cycle exist to catch exactly this window — before it cools.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вот она — твоя собственная рука, измеренная. Проигрыши делали твои ставки больше, выигрыши — меньше или ровнее. Эта инверсия и есть тилт, и это не особенность твоего характера. Скорость, повтор ставки в один тап и четырёхсекундный цикл спина существуют, чтобы ловить именно это окно — пока оно не остыло."
+          }
+        }
+      }
+    },
+    "There it is. The almost — which paid exactly zero — pulled you harder than a loss, nearly like a win. Your chemistry does not read the ledger. The machine reads your chemistry.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вот оно. «Почти» — которое заплатило ровно ноль — тянуло тебя сильнее проигрыша, почти как выигрыш. Твоя химия не читает книгу учёта. Машина читает твою химию."
+          }
+        }
+      }
+    },
+    "They pay nothing now. Both of them. There is nothing to win — press only if you feel like it.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Теперь они не платят. Обе. Выигрывать нечего — нажимай, только если хочется."
+          }
+        }
+      }
+    },
     "This is the room for the worst ninety seconds. Breathe with the square, read the tape forward, read your own words. The urge peaks and passes — it always has. You don't have to win the night, only these seconds.": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Это комната для худших девяноста секунд. Дыши вместе с квадратом, прочти плёнку вперёд, прочти свои же слова. Тяга поднимается на пик и проходит — всегда проходила. Тебе не нужно выигрывать ночь — только эти секунды."
+          }
+        }
+      }
+    },
+    "This is why \"I was up overall\" survives contact with the bank statement. The wins are filed with sound and light; the losses are filed nowhere. Ask any machine: it remembers both — it is counting on the difference.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вот почему «я в целом был в плюсе» переживает встречу с банковской выпиской. Выигрыши хранятся со звуком и светом, проигрыши — нигде. Спроси любую машину: она помнит оба — она и рассчитывает на разницу."
           }
         }
       }
@@ -3021,12 +3851,42 @@
         }
       }
     },
+    "Tilt.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тилт."
+          }
+        }
+      }
+    },
     "Turnover Trap": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Ловушка оборота"
+          }
+        }
+      }
+    },
+    "Twelve spins, a dollar each, machine speed — twelve seconds of your life. Just watch. Then one question.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Двенадцать спинов по доллару, на скорости машины — двенадцать секунд твоей жизни. Просто смотри. Потом один вопрос."
+          }
+        }
+      }
+    },
+    "Twelve spins. Bet whatever feels right — that's exactly what's being measured.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Двенадцать спинов. Ставь, как чувствуешь, — именно это и измеряется."
           }
         }
       }
@@ -3057,6 +3917,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Двести спинов, доллар каждый, сотня на руках — одна и та же ночь на обеих машинах. Версия возврата не напечатана нигде на самой игре; максимум — спрятана в файле помощи. Между версиями меняется не то, что ты видишь, — только то, что ты платишь."
+          }
+        }
+      }
+    },
+    "Two machines. One pays every fifth press, like a clock. One pays the same rate — but you never know which press. Press either, freely. Then both machines go silent.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Две машины. Одна платит каждое пятое нажатие, как часы. Другая — с той же частотой, но никогда не знаешь, какое именно. Нажимай любую, свободно. Потом обе замолчат."
           }
         }
       }
@@ -3121,6 +3991,16 @@
         }
       }
     },
+    "Variable\nratio.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Переменное\nрасписание."
+          }
+        }
+      }
+    },
     "Variable ratio": {
       "localizations": {
         "ru": {
@@ -3137,6 +4017,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "Утяжеление виртуальной ленты — не заговор, а запатентованный, лицензированный, стандартный механизм. Патент — 1984 года. Остановки рядом с джекпотом несут больше веса, чем сам джекпот, и регуляторы это принимают: шансы выиграть не меняются. Меняются только шансы почти выиграть."
+          }
+        }
+      }
+    },
+    "WALK OUT WITH THE $400": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "УЙТИ С $400"
+          }
+        }
+      }
+    },
+    "WATCH ANOTHER NIGHT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СМОТРЕТЬ ДРУГУЮ НОЧЬ"
+          }
+        }
+      }
+    },
+    "WATCH THE NIGHT": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СМОТРЕТЬ НОЧЬ"
           }
         }
       }
@@ -3241,6 +4151,16 @@
         }
       }
     },
+    "WON BACK": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ОТЫГРАНО"
+          }
+        }
+      }
+    },
     "Whales": {
       "localizations": {
         "ru": {
@@ -3307,6 +4227,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Дикая"
+          }
+        }
+      }
+    },
+    "Win it back — or stop. Both buttons are live. There is no wrong answer, there is only data.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отыграй — или остановись. Обе кнопки живые. Неправильного ответа нет, есть только данные."
           }
         }
       }
@@ -3411,6 +4341,76 @@
         }
       }
     },
+    "X-RAY 08 · YOU": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "РЕНТГЕН 08 · ТЫ"
+          }
+        }
+      }
+    },
+    "X-RAY 09 · YOU": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "РЕНТГЕН 09 · ТЫ"
+          }
+        }
+      }
+    },
+    "X-RAY 10 · YOU": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "РЕНТГЕН 10 · ТЫ"
+          }
+        }
+      }
+    },
+    "X-RAY 11 · YOU": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "РЕНТГЕН 11 · ТЫ"
+          }
+        }
+      }
+    },
+    "X-RAY 12 · YOU": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "РЕНТГЕН 12 · ТЫ"
+          }
+        }
+      }
+    },
+    "X-RAY 13 · YOU": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "РЕНТГЕН 13 · ТЫ"
+          }
+        }
+      }
+    },
+    "X-RAY 14 · YOU": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "РЕНТГЕН 14 · ТЫ"
+          }
+        }
+      }
+    },
     "YES — REMIND ME AT 9:00": {
       "localizations": {
         "ru": {
@@ -3471,12 +4471,62 @@
         }
       }
     },
+    "YOU REMEMBER": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ТЫ ЗАПОМНИЛ"
+          }
+        }
+      }
+    },
+    "YOU REMEMBER FEEDING": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ТЫ ПОМНИШЬ, СКОЛЬКО ВНЁС"
+          }
+        }
+      }
+    },
     "YOUR %@ GOES THROUGH THE MACHINE %@ A MONTH.\nTHE EDGE IS CHARGED EVERY SINGLE TIME. EVEN AT 99%.": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "ТВОИ %@ ПРОХОДЯТ ЧЕРЕЗ МАШИНУ %@ В МЕСЯЦ.\nКОМИССИЯ СНИМАЕТСЯ КАЖДЫЙ РАЗ. ДАЖЕ ПРИ 99%."
+          }
+        }
+      }
+    },
+    "YOUR AVERAGE BET": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ТВОЯ СРЕДНЯЯ СТАВКА"
+          }
+        }
+      }
+    },
+    "YOUR BET AFTER A LOSS": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ТВОЯ СТАВКА ПОСЛЕ ПРОИГРЫША"
+          }
+        }
+      }
+    },
+    "YOUR BET AFTER A WIN": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ТВОЯ СТАВКА ПОСЛЕ ВЫИГРЫША"
           }
         }
       }
@@ -3511,6 +4561,76 @@
         }
       }
     },
+    "You counted close to the truth — rarer than you think. But notice: even knowing the math, you couldn't count the losses. They leave no trace even while you watch.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ты насчитал близко к правде — это реже, чем ты думаешь. Но заметь: даже зная математику, ты не смог посчитать проигрыши. Они не оставляют следа, даже пока ты смотришь."
+          }
+        }
+      }
+    },
+    "You got out ahead this time — variance hands out free samples. Now count the honest ledger: the machine kept its cut of every fresh dollar either way. Run the night again and watch the same math wear a different mask.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В этот раз ты вышел в плюс — дисперсия раздаёт бесплатные пробы. Теперь честная книга: машина забрала свою долю с каждого свежего доллара в любом случае. Запусти ночь снова и смотри, как та же математика носит другую маску."
+          }
+        }
+      }
+    },
+    "You kept the bet small — rarer than you think. Now notice what remains true either way: the win bought the machine your evening. Even flat betting feeds the same percentage per spin.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ты держал ставку маленькой — это реже, чем ты думаешь. Теперь заметь, что верно в любом случае: выигрыш купил машине твой вечер. Даже ровная ставка кормит тот же процент за спин."
+          }
+        }
+      }
+    },
+    "You never pressed once. That almost never happens at 2 a.m. — not because people are weak, but because the machine picked the hour, the sting and the button.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ты не нажал ни разу. В два часа ночи так почти не бывает — не потому что люди слабые, а потому что машина выбирала час, жжение и кнопку."
+          }
+        }
+      }
+    },
+    "You remembered more wins than there were. That is not stupidity — that is the archive working as the machine designed it: celebrations in, silence out.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ты запомнил больше выигрышей, чем было. Это не глупость — это архив, работающий так, как машина спроектировала: праздники внутрь, тишина наружу."
+          }
+        }
+      }
+    },
+    "You took the money and left. That is the only winning move this machine offers — and the one the early win is designed to make unthinkable.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ты взял деньги и ушёл. Это единственный выигрышный ход, который предлагает машина, — и именно его ранний выигрыш спроектирован сделать немыслимым."
+          }
+        }
+      }
+    },
+    "You watched %lld spins: $%lld in, $%@ back. Every win was real. So was every loss — the losses just don't throw parties, and memory doesn't archive what doesn't throw a party.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ты смотрел %lld спинов: внутрь $%lld, назад $%@. Каждый выигрыш был настоящим. Как и каждый проигрыш — просто проигрыши не устраивают праздников, а память не архивирует то, что не устраивает праздников."
+          }
+        }
+      }
+    },
     "You watched them win. Here is who pays for it.": {
       "localizations": {
         "ru": {
@@ -3521,12 +4641,52 @@
         }
       }
     },
+    "Your finger kept pressing the machine that never promised anything — %lld times against %lld for the honest clock. That is not a character flaw. That is the strongest reinforcement schedule ever measured, working exactly as designed.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Твой палец продолжал жать машину, которая ничего не обещала, — %lld раз против %lld у честных часов. Это не дефект характера. Это сильнейшее из измеренных расписаний подкрепления, работающее ровно как спроектировано."
+          }
+        }
+      }
+    },
     "Your machine, audited": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Твоя машина под аудитом"
+          }
+        }
+      }
+    },
+    "Your own brain, averaged.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Твой собственный мозг, усреднённый."
+          }
+        }
+      }
+    },
+    "Your pull stayed flat — rarer than you think. Now consider: the machine does not need everyone. It needs the majority whose almosts burn like wins.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Твоя тяга осталась ровной — это реже, чем ты думаешь. Теперь подумай: машине не нужны все. Ей нужно большинство, у которого «почти» жжёт как выигрыш."
+          }
+        }
+      }
+    },
+    "Your sizing stayed level across wins and losses — genuinely rare. But notice what the machine still got: twelve more decisions from you in under a minute. Tilt is its bonus. Speed is its baseline.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Твои ставки остались ровными и после выигрышей, и после проигрышей — это редкость по-настоящему. Но заметь, что машина всё равно получила: двенадцать твоих решений меньше чем за минуту. Тилт — её бонус. Скорость — её база."
           }
         }
       }
@@ -3801,6 +4961,16 @@
         }
       }
     },
+    "must press": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "надо жать"
+          }
+        }
+      }
+    },
     "night hours, fatigue, the engineered state · soon": {
       "localizations": {
         "ru": {
@@ -3817,6 +4987,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "без сна, а деньги были на что-то"
+          }
+        }
+      }
+    },
+    "none": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ноль"
           }
         }
       }

@@ -30,13 +30,13 @@ enum Course {
             Xray(day: 7, title: "Speed", teaser: "why spins got faster every year", live: true),
         ]),
         XrayAct(name: "YOU", xrays: [
-            Xray(day: 8, title: "Variable ratio", teaser: "the strongest schedule ever measured · soon", live: false),
-            Xray(day: 9, title: "The chase", teaser: "how the machine prices desperation · soon", live: false),
-            Xray(day: 10, title: "Almost", teaser: "what near-miss does to a brain · soon", live: false),
-            Xray(day: 11, title: "Winning it back", teaser: "the sunk-cost design · soon", live: false),
-            Xray(day: 12, title: "The winner's curse", teaser: "why big wins cost most · soon", live: false),
-            Xray(day: 13, title: "Tilt", teaser: "night hours, fatigue, the engineered state · soon", live: false),
-            Xray(day: 14, title: "The memory edit", teaser: "why you remember wins that never paid · soon", live: false),
+            Xray(day: 8, title: "Variable ratio", teaser: "the strongest schedule ever measured", live: true),
+            Xray(day: 9, title: "The chase", teaser: "how the machine prices desperation", live: true),
+            Xray(day: 10, title: "Almost", teaser: "what near-miss does to a brain", live: true),
+            Xray(day: 11, title: "Winning it back", teaser: "the sunk-cost design", live: true),
+            Xray(day: 12, title: "The winner's curse", teaser: "why big wins cost most", live: true),
+            Xray(day: 13, title: "Tilt", teaser: "night hours, fatigue, the engineered state", live: true),
+            Xray(day: 14, title: "The memory edit", teaser: "why you remember wins that never paid", live: true),
         ]),
         XrayAct(name: "THE INDUSTRY", xrays: [
             Xray(day: 15, title: "LTV", teaser: "your price in their spreadsheet · soon", live: false),
@@ -70,6 +70,13 @@ enum Course {
         case 5: XrayLdwScreen()
         case 6: XrayWagerScreen()
         case 7: XraySpeedScreen()
+        case 8: XrayVariableRatioScreen()
+        case 9: XrayChaseScreen()
+        case 10: XrayAlmostBrainScreen()
+        case 11: XraySunkScreen()
+        case 12: XrayWinnerCurseScreen()
+        case 13: XrayTiltScreen()
+        case 14: XrayMemoryEditScreen()
         default: EmptyView()
         }
     }
