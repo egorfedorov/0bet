@@ -18,6 +18,14 @@ struct RootView: View {
         case urge, lock
     }
 
+    private var debugShareCard: Bool {
+        #if DEBUG
+        ProcessInfo.processInfo.arguments.contains("-debug-sharecard")
+        #else
+        false
+        #endif
+    }
+
     init(shieldHookup: (() -> Void)? = nil) {
         self.shieldHookup = shieldHookup
         if DebugSeed.scene == "lab" { _scene = State(initialValue: .lab) }
@@ -38,7 +46,10 @@ struct RootView: View {
         ZStack {
             Ink.black.ignoresSafeArea()
 
-            if !launched {
+            if debugShareCard {
+                ShareCardView(days: 12, moneyKept: "$450.77", spinsNotMade: "4,507")
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+            } else if !launched {
                 LaunchOverlay(done: $launched)
             } else if !store.sealed {
                 OnboardingScreen(onSealed: {

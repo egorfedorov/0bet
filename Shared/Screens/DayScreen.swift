@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 /// The day: the empty square, the morning ritual, the count of what the machine did not get.
 /// Nothing pulses, nothing sparkles. The absence is the reward.
@@ -8,6 +9,10 @@ struct DayScreen: View {
     var onCommitment: () -> Void
 
     @State private var relapseAsked = false
+    @State private var shareImage: UIImage?
+    private var shareShown: Binding<Bool> {
+        Binding(get: { shareImage != nil }, set: { if !$0 { shareImage = nil } })
+    }
     @State private var shieldDetail = false
     @AppStorage("teaching.widgethint") private var widgetHintShown = false
 
@@ -118,6 +123,18 @@ struct DayScreen: View {
                 }
                 .padding(.top, 14)
 
+                if store.isTodayPledged {
+                    Button {
+                        shareImage = ShareCard.render(days: store.dayIndex, moneyKept: DayStore.money(store.moneyKept), spinsNotMade: thousands(store.spinsNotMade))
+                    } label: {
+                        InkLabel("TELL SOMEONE — A NUMBER SAID OUT LOUD HOLDS BETTER", size: 9)
+                            .frame(maxWidth: .infinity)
+                            .padding(.vertical, 10)
+                            .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                }
+
                 Button { relapseAsked = true } label: {
                     Text("I BET TODAY — RESTART THE COUNT")
                         .font(InkFont.mono(8, weight: .medium))
@@ -135,6 +152,12 @@ struct DayScreen: View {
         }
         }
         .background(Ink.black)
+        .sheet(isPresented: shareShown, onDismiss: { shareImage = nil }) {
+            if let shareImage {
+                ShareSheet(items: [shareImage])
+                    .presentationDetents([.medium, .large])
+            }
+        }
     }
 
     private var widgetHint: some View {

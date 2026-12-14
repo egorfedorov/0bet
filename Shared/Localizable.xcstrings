@@ -31,6 +31,16 @@
         }
       }
     },
+    "%@ SPINS NOT MADE": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ СПИНОВ НЕ СДЕЛАНО"
+          }
+        }
+      }
+    },
     "%lld DOMAINS ANSWER NOTHING": {
       "localizations": {
         "ru": {
@@ -1321,6 +1331,16 @@
         }
       }
     },
+    "NOTHING BET": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "НИ ОДНОЙ СТАВКИ"
+          }
+        }
+      }
+    },
     "NOTHING BET TODAY": {
       "localizations": {
         "ru": {
@@ -2077,6 +2097,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Включи 0bet"
+          }
+        }
+      }
+    },
+    "TELL SOMEONE — A NUMBER SAID OUT LOUD HOLDS BETTER": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СКАЖИ КОМУ-НИБУДЬ — ЧИСЛО, СКАЗАННОЕ ВСЛУХ, ДЕРЖИТ КРЕПЧЕ"
           }
         }
       }

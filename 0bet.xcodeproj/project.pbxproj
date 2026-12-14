@@ -36,6 +36,7 @@
 		41BFEF381BFBB0B7DE9F4B09 /* XrayLdwScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBFD3E2CBFA763F968884F00 /* XrayLdwScreen.swift */; };
 		42BFED778979AA9FF2B6279C /* DayStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4819F858F7FE357C62050BF /* DayStore.swift */; };
 		4315ACD05A420E3BD5B60716 /* MonteCarlo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CA6F62B14F22C3A7C17B677 /* MonteCarlo.swift */; };
+		446EF8BD623BACA0B1CCAE7C /* ShareCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 764F6C11316A1282EC5FC767 /* ShareCard.swift */; };
 		4979203E58AF74151D9315D0 /* XraySpeedScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3452F93B15B2E2C21086D56D /* XraySpeedScreen.swift */; };
 		4B79B5841D34D03778965386 /* JetBrainsMono-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EE403B8E4F254A39A533DFBD /* JetBrainsMono-Bold.ttf */; };
 		4C66E9D2C64DCE700F066F57 /* InkFont.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75C2004F025A3D9DEBB15918 /* InkFont.swift */; };
@@ -93,6 +94,7 @@
 		C569745BD95BD01C95E840FC /* XrayNearMissScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB8D33E965D6CEE5D34B0546 /* XrayNearMissScreen.swift */; };
 		C65B65659E8B9F7D0F17BAD4 /* XrayWagerScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D1D67DFB13EBC2DD9D4EB41 /* XrayWagerScreen.swift */; };
 		CCB0B3010850EBDE5AD0EC33 /* XrayWagerScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D1D67DFB13EBC2DD9D4EB41 /* XrayWagerScreen.swift */; };
+		D19107FBB84BB8E57359A5D4 /* ShareCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 764F6C11316A1282EC5FC767 /* ShareCard.swift */; };
 		D92DFE207E6FAB06CABA2C65 /* DebugSeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = F52BFB84B08E812D78A8656B /* DebugSeed.swift */; };
 		DAAF6EE597AE98EC8557B089 /* XrayVipScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B751C282D85B9C57DB2D0BF2 /* XrayVipScreen.swift */; };
 		DB2C2583D4B8C0BD56D56451 /* ZerobetMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70497D2AB5BC76BD8C0BD07C /* ZerobetMacApp.swift */; };
@@ -177,6 +179,7 @@
 		70497D2AB5BC76BD8C0BD07C /* ZerobetMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZerobetMacApp.swift; sourceTree = "<group>"; };
 		732A26A8B9B58A7084FB6648 /* OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = OFL.txt; sourceTree = "<group>"; };
 		75C2004F025A3D9DEBB15918 /* InkFont.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InkFont.swift; sourceTree = "<group>"; };
+		764F6C11316A1282EC5FC767 /* ShareCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareCard.swift; sourceTree = "<group>"; };
 		7B9D9A8D4A628EF688163C31 /* HelpScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelpScreen.swift; sourceTree = "<group>"; };
 		8ED118065FB9B0E9E5C75B7D /* InkType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InkType.swift; sourceTree = "<group>"; };
 		9001C9B120074E0CE1E2D0BC /* UrgeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UrgeScreen.swift; sourceTree = "<group>"; };
@@ -214,6 +217,7 @@
 				F4819F858F7FE357C62050BF /* DayStore.swift */,
 				F52BFB84B08E812D78A8656B /* DebugSeed.swift */,
 				FD24C08464F8BE5DF262DFFD /* Notify.swift */,
+				764F6C11316A1282EC5FC767 /* ShareCard.swift */,
 			);
 			path = Support;
 			sourceTree = "<group>";
@@ -589,6 +593,7 @@
 				23ABA2D6D04C36BB017D66CE /* OperatorScreen.swift in Sources */,
 				5721CDE04959D45B6658E41C /* ProvablyFairScreen.swift in Sources */,
 				7182ABE1B2737C1DDB2B30B4 /* RootView.swift in Sources */,
+				446EF8BD623BACA0B1CCAE7C /* ShareCard.swift in Sources */,
 				68999989439B896AD1CD2C6C /* ShieldManager.swift in Sources */,
 				B2E158A277C55120E6395CA8 /* ShieldPreviewScreen.swift in Sources */,
 				961C1217D764EC48890310BA /* TeachingStrip.swift in Sources */,
@@ -642,6 +647,7 @@
 				E21F5E6A338E493DD66F3C0C /* OperatorScreen.swift in Sources */,
 				537452E25EED99145F25DB34 /* ProvablyFairScreen.swift in Sources */,
 				E423BB972F781B5B8A29B4D6 /* RootView.swift in Sources */,
+				D19107FBB84BB8E57359A5D4 /* ShareCard.swift in Sources */,
 				FFE408C0F4CB7532F323A78D /* ShieldPreviewScreen.swift in Sources */,
 				5FC6B4B5F90C7C7C3691720C /* TeachingStrip.swift in Sources */,
 				E9D5001DF59174F7DD51FEA5 /* ThreeNightsScreen.swift in Sources */,
