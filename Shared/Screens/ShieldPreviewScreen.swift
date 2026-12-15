@@ -30,7 +30,7 @@ struct ShieldPreviewScreen: View {
 
             Text("YOU DECIDED THIS ON DAY 001.\nTHE DECISION IS STILL MADE.\n\nMONEY KEPT SO FAR · \(DayStore.money(store.moneyKept))")
                 .font(InkFont.mono(9, weight: .medium))
-                .tracking(0.9)
+                .inkTracking(0.9)
                 .foregroundStyle(Ink.grey)
                 .lineSpacing(4)
                 .multilineTextAlignment(.center)

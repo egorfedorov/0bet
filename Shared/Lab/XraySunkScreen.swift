@@ -94,7 +94,7 @@ struct XraySunkScreen: View {
 
             Text("A SLOT MACHINE IS THE ONLY BUSINESS WHERE THE CUSTOMER BELIEVES HE IS A CREDITOR. THE LEDGER DISAGREES — IT RESETS EVERY FOUR SECONDS.")
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                 .foregroundStyle(Ink.white)
                 .lineSpacing(5)
                 .padding(.top, 16)

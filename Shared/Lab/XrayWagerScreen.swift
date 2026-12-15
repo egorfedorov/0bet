@@ -177,7 +177,7 @@ struct XrayWagerScreen: View {
         VStack(alignment: .leading, spacing: 0) {
             Text("THE GIFT IS NEVER THE MONEY. THE GIFT IS THE OBLIGATION. THE BONUS DOESN'T DOUBLE YOUR BALANCE — IT DOUBLES THE TIME YOU SPEND INSIDE THE MACHINE'S REACH.")
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                 .foregroundStyle(Ink.white)
                 .lineSpacing(5)
                 .padding(.top, 18)

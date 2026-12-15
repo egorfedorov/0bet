@@ -106,7 +106,7 @@ struct XrayLtvScreen: View {
 
             Text("YOU WERE NEVER THE CUSTOMER OF THE MACHINE. YOU WERE THE INVENTORY — SOLD TO IT BY THE AD AUCTION, PRICED BY THE SPREADSHEET.")
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                 .foregroundStyle(Ink.white)
                 .lineSpacing(5)
                 .padding(.top, 16)

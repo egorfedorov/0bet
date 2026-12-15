@@ -146,7 +146,7 @@ struct XrayAlmostBrainScreen: View {
 
             Text("A NEAR-MISS PAYS NOTHING AND COSTS THE MACHINE NOTHING — YET IT FIRES THE SAME CIRCUITRY AS A WIN. IT IS THE ONLY FREE REINFORCEMENT IN THE INDUSTRY'S INVENTORY.")
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                 .foregroundStyle(Ink.white)
                 .lineSpacing(5)
                 .padding(.top, 16)

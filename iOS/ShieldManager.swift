@@ -84,7 +84,7 @@ struct ShieldPickerSheet: View {
                     } label: {
                         Text("DONE")
                             .font(InkFont.mono(11, weight: .bold))
-                            .tracking(1)
+                            .inkTracking(1)
                             .foregroundStyle(Ink.black)
                             .padding(.horizontal, 16)
                             .padding(.vertical, 8)

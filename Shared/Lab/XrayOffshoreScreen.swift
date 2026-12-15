@@ -115,7 +115,7 @@ struct XrayOffshoreScreen: View {
 
             Text("A LICENSE TELLS YOU WHO THE CASINO PAYS FOR PAPERWORK. IT DOES NOT CHANGE WHAT THE MACHINE PAYS YOU. THE FLAG IS A COST LINE — THE EDGE IS THE PRODUCT.")
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                 .foregroundStyle(Ink.white)
                 .lineSpacing(5)
                 .padding(.top, 16)

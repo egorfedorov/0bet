@@ -56,7 +56,7 @@ struct XrayTargetingScreen: View {
             HStack {
                 Text(label)
                     .font(InkFont.mono(11, weight: .medium))
-                    .tracking(0.8)
+                    .inkTracking(0.8)
                     .foregroundStyle(Ink.white)
                     .multilineTextAlignment(.leading)
                 Spacer()
@@ -105,7 +105,7 @@ struct XrayTargetingScreen: View {
 
                 Text("THE MACHINE NEVER FINDS YOU. YOU ARE SOLD TO IT — BY THE AUCTION, AT THE MOMENT YOU ARE LEAST YOURSELF.")
                     .font(InkFont.mono(11, weight: .medium))
-                    .tracking(1.1)
+                    .inkTracking(1.1)
                     .foregroundStyle(Ink.white)
                     .lineSpacing(5)
                     .padding(.top, 16)

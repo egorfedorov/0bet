@@ -158,7 +158,7 @@ struct XrayMemoryEditScreen: View {
 
             Text("MEMORY IS NOT A LEDGER. IT IS A HIGHLIGHT REEL — AND THE MACHINE IS THE EDITOR.")
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                 .foregroundStyle(Ink.white)
                 .lineSpacing(5)
                 .padding(.top, 16)

@@ -48,7 +48,7 @@ struct TurnoverTrapScreen: View {
 
                 Text("YOUR \(plainMoney(deposit)) GOES THROUGH THE MACHINE \(String(format: "%.1f", turnover / deposit))× A MONTH.\nTHE EDGE IS CHARGED EVERY SINGLE TIME. EVEN AT 99%.")
                     .font(InkFont.mono(11, weight: .medium))
-                    .tracking(1.1)
+                    .inkTracking(1.1)
                     .foregroundStyle(Ink.white)
                     .lineSpacing(5)
                     .padding(.top, 10)

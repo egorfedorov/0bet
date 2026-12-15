@@ -5460,7 +5460,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عدّاد يكذب⏎أسوأ من عدمه."
+            "value": "عدّاد يكذب\nأسوأ من عدمه."
           }
         },
         "ca": {
@@ -5490,7 +5490,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ένας μετρητής που λέει ψέματα⏎χειρότερος από το να μην τον έχεις."
+            "value": "Ένας μετρητής που λέει ψέματα\nχειρότερος από το να μην τον έχεις."
           }
         },
         "es": {
@@ -5514,13 +5514,13 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "מונה שמשקר⏎גרוע מלהיות בלעדיו."
+            "value": "מונה שמשקר\nגרוע מלהיות בלעדיו."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "झूठ बोलने वाला काउंटर⏎न होने से बदतर है।"
+            "value": "झूठ बोलने वाला काउंटर\nन होने से बदतर है।"
           }
         },
         "hr": {
@@ -5550,13 +5550,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "嘘をつくカウンターは⏎ないより悪い。"
+            "value": "嘘をつくカウンターは\nないより悪い。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "거짓말하는 카운터는⏎없는 것보다 나쁘다."
+            "value": "거짓말하는 카운터는\n없는 것보다 나쁘다."
           }
         },
         "ms": {
@@ -5622,7 +5622,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ตัวนับที่โกหก⏎แย่กว่าไม่มีเลย"
+            "value": "ตัวนับที่โกหก\nแย่กว่าไม่มีเลย"
           }
         },
         "tr": {
@@ -5634,7 +5634,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Лічильник, що бреше,⏎гірший за відсутність."
+            "value": "Лічильник, що бреше,\nгірший за відсутність."
           }
         },
         "vi": {
@@ -5646,13 +5646,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "会说谎的计数器⏎比没有更糟。"
+            "value": "会说谎的计数器\n比没有更糟。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "會說謊的計數器⏎比沒有更糟。"
+            "value": "會說謊的計數器\n比沒有更糟。"
           }
         }
       }
@@ -9500,7 +9500,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "هاتف آخر · VPN لا نعرفه⏎إعادة ضبط كاملة · %lld ساعة من وقتك⏎⏎لا يستطيع أي تطبيق ذلك. ومن يعد بأكثر يكذب."
+            "value": "هاتف آخر · VPN لا نعرفه\nإعادة ضبط كاملة · %lld ساعة من وقتك\n\nلا يستطيع أي تطبيق ذلك. ومن يعد بأكثر يكذب."
           }
         },
         "ca": {
@@ -9530,7 +9530,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ένα άλλο τηλέφωνο · ένα VPN που δεν ξέρουμε⏎πλήρες reset · %lld ώρες δικές σου⏎⏎Καμία εφαρμογή δεν μπορεί. Όποιος υπόσχεται παραπάνω, λέει ψέματα."
+            "value": "Ένα άλλο τηλέφωνο · ένα VPN που δεν ξέρουμε\nπλήρες reset · %lld ώρες δικές σου\n\nΚαμία εφαρμογή δεν μπορεί. Όποιος υπόσχεται παραπάνω, λέει ψέματα."
           }
         },
         "es": {
@@ -9554,13 +9554,13 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "טלפון אחר · VPN שאנחנו לא מכירים⏎איפוס מלא · %lld שעות שלך⏎⏎שום אפליקציה לא יכולה. כל מי שמבטיח יותר משקר."
+            "value": "טלפון אחר · VPN שאנחנו לא מכירים\nאיפוס מלא · %lld שעות שלך\n\nשום אפליקציה לא יכולה. כל מי שמבטיח יותר משקר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "दूसरा फोन · VPN जिसे हम नहीं जानते⏎पूरा रीसेट · आपके अपने %lld घंटे⏎⏎कोई भी ऐप नहीं कर सकता। जो इससे ज़्यादा का वादा करे वह झूठ बोल रहा है।"
+            "value": "दूसरा फोन · VPN जिसे हम नहीं जानते\nपूरा रीसेट · आपके अपने %lld घंटे\n\nकोई भी ऐप नहीं कर सकता। जो इससे ज़्यादा का वादा करे वह झूठ बोल रहा है।"
           }
         },
         "hr": {
@@ -9662,7 +9662,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "โทรศัพท์เครื่องอื่น · VPN ที่เราไม่รู้จัก⏎รีเซ็ตเต็มรูปแบบ · %lld ชั่วโมงของคุณเอง⏎⏎ไม่มีแอปไหนทำได้ ใครก็ตามที่สัญญามากกว่านี้กำลังโกหก"
+            "value": "โทรศัพท์เครื่องอื่น · VPN ที่เราไม่รู้จัก\nรีเซ็ตเต็มรูปแบบ · %lld ชั่วโมงของคุณเอง\n\nไม่มีแอปไหนทำได้ ใครก็ตามที่สัญญามากกว่านี้กำลังโกหก"
           }
         },
         "tr": {
@@ -12732,13 +12732,13 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "التطبيقات ← سفاري ← الإضافات"
+            "value": "التطبيقات → سفاري → الإضافات"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplicacions ← Safari ← Extensions"
+            "value": "Aplicacions → Safari → Extensions"
           }
         },
         "cs": {
@@ -12762,7 +12762,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Εφαρμογές ← Safari ← Επεκτάσεις"
+            "value": "Εφαρμογές → Safari → Επεκτάσεις"
           }
         },
         "es": {
@@ -12786,7 +12786,7 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "אפליקציות ← ספארי ← הרחבות"
+            "value": "אפליקציות → ספארי → הרחבות"
           }
         },
         "hi": {
@@ -12882,7 +12882,7 @@
         "sl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikacije ← Safari ← Razširitve"
+            "value": "Aplikacije → Safari → Razširitve"
           }
         },
         "sv": {
@@ -27074,7 +27074,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "البيئة⏎تغلب الطبع."
+            "value": "البيئة\nتغلب الطبع."
           }
         },
         "ca": {
@@ -27128,13 +27128,13 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "הסביבה מנצחת⏎את האופי."
+            "value": "הסביבה מנצחת\nאת האופי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "माहौल⏎चरित्र को हराता है।"
+            "value": "माहौल\nचरित्र को हराता है।"
           }
         },
         "hr": {
@@ -27164,13 +27164,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "環境は⏎性格に勝る。"
+            "value": "環境は\n性格に勝る。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "환경은⏎성격을 이긴다."
+            "value": "환경은\n성격을 이긴다."
           }
         },
         "ms": {
@@ -27224,7 +27224,7 @@
         "sl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Okolje premaga⏎značaj."
+            "value": "Okolje premaga\nznačaj."
           }
         },
         "sv": {
@@ -27236,7 +27236,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "สภาพแวดล้อม⏎ชนะนิสัย"
+            "value": "สภาพแวดล้อม\nชนะนิสัย"
           }
         },
         "tr": {
@@ -27248,7 +27248,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Середовище б’є⏎характер."
+            "value": "Середовище б’є\nхарактер."
           }
         },
         "vi": {
@@ -27260,13 +27260,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "环境胜过⏎性格。"
+            "value": "环境胜过\n性格。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "環境勝過⏎性格。"
+            "value": "環境勝過\n性格。"
           }
         }
       }
@@ -35154,7 +35154,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "لا أفعل⏎مقابل لا أستطيع."
+            "value": "لا أفعل\nمقابل لا أستطيع."
           }
         },
         "ca": {
@@ -35208,25 +35208,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "אני לא עושה⏎מול אני לא יכול."
+            "value": "אני לא עושה\nמול אני לא יכול."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "नहीं करता⏎बनाम नहीं कर सकता।"
+            "value": "नहीं करता\nबनाम नहीं कर सकता।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ne igram⏎vs ne mogu."
+            "value": "Ne igram\nvs ne mogu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nem játszom⏎vs nem tudok."
+            "value": "Nem játszom\nvs nem tudok."
           }
         },
         "id": {
@@ -35244,13 +35244,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "やらない⏎対 できない。"
+            "value": "やらない\n対 できない。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "안 해⏎대 못 해."
+            "value": "안 해\n대 못 해."
           }
         },
         "ms": {
@@ -35286,7 +35286,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nu joc⏎vs nu pot."
+            "value": "Nu joc\nvs nu pot."
           }
         },
         "ru": {
@@ -35298,7 +35298,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nehrám⏎vs nemôžem."
+            "value": "Nehrám\nvs nemôžem."
           }
         },
         "sl": {
@@ -35316,7 +35316,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ไม่ทำ⏎เทียบ ทำไม่ได้"
+            "value": "ไม่ทำ\nเทียบ ทำไม่ได้"
           }
         },
         "tr": {
@@ -35328,7 +35328,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не граю⏎vs не можу."
+            "value": "Не граю\nvs не можу."
           }
         },
         "vi": {
@@ -35340,13 +35340,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "我不赌⏎对我不能。"
+            "value": "我不赌\n对我不能。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "我不賭⏎對我不能。"
+            "value": "我不賭\n對我不能。"
           }
         }
       }
@@ -38588,7 +38588,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "الذروة عند الدقيقة الرابعة.⏎لم تمكث قط."
+            "value": "الذروة عند الدقيقة الرابعة.\nلم تمكث قط."
           }
         },
         "ca": {
@@ -38642,25 +38642,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "הוא מגיע לשיא בדקה הרביעית.⏎הוא אף פעם לא נשאר."
+            "value": "הוא מגיע לשיא בדקה הרביעית.\nהוא אף פעם לא נשאר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "शिखर चौथे मिनट पर है।⏎कभी ठहरा नहीं।"
+            "value": "शिखर चौथे मिनट पर है।\nकभी ठहरा नहीं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vrhunač je u četvrtoj minuti.⏎Nikad nije ostao."
+            "value": "Vrhunač je u četvrtoj minuti.\nNikad nije ostao."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A negyedik percben csúcsozik.⏎Soha nem maradt."
+            "value": "A negyedik percben csúcsozik.\nSoha nem maradt."
           }
         },
         "id": {
@@ -38678,13 +38678,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "ピークは4分目。⏎居残ったことは一度もない。"
+            "value": "ピークは4分目。\n居残ったことは一度もない。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "정점은 4분째.⏎머문 적은 한 번도 없다."
+            "value": "정점은 4분째.\n머문 적은 한 번도 없다."
           }
         },
         "ms": {
@@ -38720,7 +38720,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Culminează în minutul patru.⏎N-a rămas niciodată."
+            "value": "Culminează în minutul patru.\nN-a rămas niciodată."
           }
         },
         "ru": {
@@ -38732,7 +38732,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vrcholí vo štvrtej minúte.⏎Nikdy nezostala."
+            "value": "Vrcholí vo štvrtej minúte.\nNikdy nezostala."
           }
         },
         "sl": {
@@ -38750,7 +38750,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "จุดสูงสุดอยู่ที่นาทีที่สี่⏎มันไม่เคยอยู่เลย"
+            "value": "จุดสูงสุดอยู่ที่นาทีที่สี่\nมันไม่เคยอยู่เลย"
           }
         },
         "tr": {
@@ -38762,7 +38762,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Пік на четвертій хвилині.⏎Вона ніколи не лишалась."
+            "value": "Пік на четвертій хвилині.\nВона ніколи не лишалась."
           }
         },
         "vi": {
@@ -38774,13 +38774,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "它在第四分钟达到峰值。⏎它从未停留过。"
+            "value": "它在第四分钟达到峰值。\n它从未停留过。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "它在第四分鐘達到峯值。⏎它從未停留過。"
+            "value": "它在第四分鐘達到峯值。\n它從未停留過。"
           }
         }
       }
@@ -41820,7 +41820,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "خسائر⏎متنكرة كانتصارات."
+            "value": "خسائر\nمتنكرة كانتصارات."
           }
         },
         "ca": {
@@ -41880,19 +41880,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "हारें⏎जीत के भेस में।"
+            "value": "हारें\nजीत के भेस में।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gubitak prerušen⏎u dobitak."
+            "value": "Gubitak prerušen\nu dobitak."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Veszteség⏎nyereménynek álcázva."
+            "value": "Veszteség\nnyereménynek álcázva."
           }
         },
         "id": {
@@ -41910,13 +41910,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "負けの変装⏎勝ちとして。"
+            "value": "負けの変装\n勝ちとして。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "승리로⏎위장한 패배."
+            "value": "승리로\n위장한 패배."
           }
         },
         "ms": {
@@ -41952,7 +41952,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pierdere deghizată⏎în câștig."
+            "value": "Pierdere deghizată\nîn câștig."
           }
         },
         "ru": {
@@ -41964,7 +41964,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prehra prezlečená⏎za výhru."
+            "value": "Prehra prezlečená\nza výhru."
           }
         },
         "sl": {
@@ -41982,7 +41982,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ความพ่ายแพ้⏎ปลอมเป็นชัยชนะ"
+            "value": "ความพ่ายแพ้\nปลอมเป็นชัยชนะ"
           }
         },
         "tr": {
@@ -41994,7 +41994,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Програш, замаскований⏎під виграш."
+            "value": "Програш, замаскований\nпід виграш."
           }
         },
         "vi": {
@@ -42006,13 +42006,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "伪装成⏎赢的输。"
+            "value": "伪装成\n赢的输。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "僞裝成⏎贏的輸。"
+            "value": "僞裝成\n贏的輸。"
           }
         }
       }
@@ -48890,7 +48890,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "لا شيء للمطالبة به.⏎لا شيء أبدًا."
+            "value": "لا شيء للمطالبة به.\nلا شيء أبدًا."
           }
         },
         "ca": {
@@ -48950,19 +48950,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "लेने को कुछ नहीं।⏎कभी नहीं।"
+            "value": "लेने को कुछ नहीं।\nकभी नहीं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nije dospjelo.⏎Nikad dospjelo."
+            "value": "Nije dospjelo.\nNikad dospjelo."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nem esedékes.⏎Soha nem esedékes."
+            "value": "Nem esedékes.\nSoha nem esedékes."
           }
         },
         "id": {
@@ -48980,13 +48980,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "来ない。⏎決して来ない。"
+            "value": "来ない。\n決して来ない。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "받을 게 없다.⏎결코 없다."
+            "value": "받을 게 없다.\n결코 없다."
           }
         },
         "ms": {
@@ -49022,7 +49022,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nu scadent.⏎Niciodată scadent."
+            "value": "Nu scadent.\nNiciodată scadent."
           }
         },
         "ru": {
@@ -49034,7 +49034,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie splatná.⏎Nikdy splatná."
+            "value": "Nie splatná.\nNikdy splatná."
           }
         },
         "sl": {
@@ -49052,7 +49052,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ไม่มีอะไรให้รับ⏎ไม่เคยมี"
+            "value": "ไม่มีอะไรให้รับ\nไม่เคยมี"
           }
         },
         "tr": {
@@ -49064,7 +49064,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не винна.⏎Ніколи не винна."
+            "value": "Не винна.\nНіколи не винна."
           }
         },
         "vi": {
@@ -49076,13 +49076,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "不欠。⏎永远不欠。"
+            "value": "不欠。\n永远不欠。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "不欠。⏎永遠不欠。"
+            "value": "不欠。\n永遠不欠。"
           }
         }
       }
@@ -53132,7 +53132,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "قرار واحد،⏎يُتخذ مرة."
+            "value": "قرار واحد،\nيُتخذ مرة."
           }
         },
         "ca": {
@@ -53192,19 +53192,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "एक फैसला,⏎एक बार लिया गया।"
+            "value": "एक फैसला,\nएक बार लिया गया।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jedna odluka,⏎donijeta jednom."
+            "value": "Jedna odluka,\ndonijeta jednom."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Egy döntés,⏎egyszer meghozva."
+            "value": "Egy döntés,\negyszer meghozva."
           }
         },
         "id": {
@@ -53222,13 +53222,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "一度の決断、⏎一度だけ。"
+            "value": "一度の決断、\n一度だけ。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "하나의 결정,⏎한 번 내린."
+            "value": "하나의 결정,\n한 번 내린."
           }
         },
         "ms": {
@@ -53264,7 +53264,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "O decizie,⏎luată o dată."
+            "value": "O decizie,\nluată o dată."
           }
         },
         "ru": {
@@ -53276,7 +53276,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jedno rozhodnutie,⏎urobené raz."
+            "value": "Jedno rozhodnutie,\nurobené raz."
           }
         },
         "sl": {
@@ -53294,7 +53294,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "หนึ่งการตัดสินใจ⏎ตัดสินครั้งเดียว"
+            "value": "หนึ่งการตัดสินใจ\nตัดสินครั้งเดียว"
           }
         },
         "tr": {
@@ -53306,7 +53306,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Одне рішення,⏎ухвалене раз."
+            "value": "Одне рішення,\nухвалене раз."
           }
         },
         "vi": {
@@ -53318,13 +53318,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "一个决定,⏎只做一次。"
+            "value": "一个决定,\n只做一次。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "一個決定,⏎只做一次。"
+            "value": "一個決定,\n只做一次。"
           }
         }
       }
@@ -59192,7 +59192,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عادل بإثبات،⏎مُسعّر بإثبات."
+            "value": "عادل بإثبات،\nمُسعّر بإثبات."
           }
         },
         "ca": {
@@ -59252,19 +59252,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "प्रमाणित रूप से निष्पक्ष,⏎प्रमाणित रूप से कीमत वाला।"
+            "value": "प्रमाणित रूप से निष्पक्ष,\nप्रमाणित रूप से कीमत वाला।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dokazivo pošteno,⏎dokazivo otcijenjeno."
+            "value": "Dokazivo pošteno,\ndokazivo otcijenjeno."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Igazolhatóan tisztességes,⏎igazolhatóan árazott."
+            "value": "Igazolhatóan tisztességes,\nigazolhatóan árazott."
           }
         },
         "id": {
@@ -59282,13 +59282,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "証明可能に公正、⏎証明可能に値付け。"
+            "value": "証明可能に公正、\n証明可能に値付け。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "입증 가능하게 공정,⏎입증 가능하게 가격."
+            "value": "입증 가능하게 공정,\n입증 가능하게 가격."
           }
         },
         "ms": {
@@ -59324,7 +59324,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dovedit cinstit,⏎dovedit prețuit."
+            "value": "Dovedit cinstit,\ndovedit prețuit."
           }
         },
         "ru": {
@@ -59336,7 +59336,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preukázateľne fér,⏎preukázateľne nacenené."
+            "value": "Preukázateľne fér,\npreukázateľne nacenené."
           }
         },
         "sl": {
@@ -59354,7 +59354,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "พิสูจน์ได้ว่ายุติธรรม⏎พิสูจน์ได้ว่าตีราคา"
+            "value": "พิสูจน์ได้ว่ายุติธรรม\nพิสูจน์ได้ว่าตีราคา"
           }
         },
         "tr": {
@@ -59366,7 +59366,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Доведено чесно,⏎доведено оцінено."
+            "value": "Доведено чесно,\nдоведено оцінено."
           }
         },
         "vi": {
@@ -59378,13 +59378,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "可证明公平,⏎可证明定价。"
+            "value": "可证明公平,\n可证明定价。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "可證明公平,⏎可證明定價。"
+            "value": "可證明公平,\n可證明定價。"
           }
         }
       }
@@ -64848,7 +64848,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "الزلّة⏎كبيانات."
+            "value": "الزلّة\nكبيانات."
           }
         },
         "ca": {
@@ -64908,19 +64908,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "चूक⏎डेटा के रूप में।"
+            "value": "चूक\nडेटा के रूप में।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pad⏎kao podatak."
+            "value": "Pad\nkao podatak."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zuhanás⏎adatként."
+            "value": "Zuhanás\nadatként."
           }
         },
         "id": {
@@ -64938,13 +64938,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "つまずき⏎データとして。"
+            "value": "つまずき\nデータとして。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "실수⏎데이터로서."
+            "value": "실수\n데이터로서."
           }
         },
         "ms": {
@@ -64980,7 +64980,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Căderea⏎ca date."
+            "value": "Căderea\nca date."
           }
         },
         "ru": {
@@ -64992,7 +64992,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pád⏎ako dáta."
+            "value": "Pád\nako dáta."
           }
         },
         "sl": {
@@ -65010,7 +65010,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "การพลั้ง⏎เป็นข้อมูล"
+            "value": "การพลั้ง\nเป็นข้อมูล"
           }
         },
         "tr": {
@@ -65022,7 +65022,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Зрив⏎як дані."
+            "value": "Зрив\nяк дані."
           }
         },
         "vi": {
@@ -65034,13 +65034,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "失足⏎作为数据。"
+            "value": "失足\n作为数据。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "失足⏎作爲數據。"
+            "value": "失足\n作爲數據。"
           }
         }
       }
@@ -72120,7 +72120,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "اللعبة نفسها،⏎ثلاثة أسعار."
+            "value": "اللعبة نفسها،\nثلاثة أسعار."
           }
         },
         "ca": {
@@ -72180,19 +72180,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "वही गेम,⏎तीन कीमतें।"
+            "value": "वही गेम,\nतीन कीमतें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ista igra,⏎tri cijene."
+            "value": "Ista igra,\ntri cijene."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ugyanaz a játék,⏎három ár."
+            "value": "Ugyanaz a játék,\nhárom ár."
           }
         },
         "id": {
@@ -72210,13 +72210,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "同じゲーム、⏎三つの値段。"
+            "value": "同じゲーム、\n三つの値段。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "같은 게임,⏎세 가지 가격."
+            "value": "같은 게임,\n세 가지 가격."
           }
         },
         "ms": {
@@ -72252,7 +72252,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Același joc,⏎trei prețuri."
+            "value": "Același joc,\ntrei prețuri."
           }
         },
         "ru": {
@@ -72264,7 +72264,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rovnaká hra,⏎tri ceny."
+            "value": "Rovnaká hra,\ntri ceny."
           }
         },
         "sl": {
@@ -72282,7 +72282,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "เกมเดียวกัน⏎สามราคา"
+            "value": "เกมเดียวกัน\nสามราคา"
           }
         },
         "tr": {
@@ -72294,7 +72294,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Та сама гра,⏎три ціни."
+            "value": "Та сама гра,\nтри ціни."
           }
         },
         "vi": {
@@ -72306,13 +72306,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "同一个游戏,⏎三个价格。"
+            "value": "同一个游戏,\n三个价格。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "同一個遊戲,⏎三個價格。"
+            "value": "同一個遊戲,\n三個價格。"
           }
         }
       }
@@ -86058,7 +86058,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "الرغبة ←"
+            "value": "الرغبة →"
           }
         },
         "ca": {
@@ -86112,7 +86112,7 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "הדחף ←"
+            "value": "הדחף →"
           }
         },
         "hi": {
@@ -92320,7 +92320,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "سيناريو⏎كبار الشخصيات."
+            "value": "سيناريو\nكبار الشخصيات."
           }
         },
         "ca": {
@@ -92380,19 +92380,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "VIP⏎स्क्रिप्ट।"
+            "value": "VIP\nस्क्रिप्ट।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "VIP⏎scenarij."
+            "value": "VIP\nscenarij."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A VIP⏎forgatókönyv."
+            "value": "A VIP\nforgatókönyv."
           }
         },
         "id": {
@@ -92410,13 +92410,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "VIP⏎脚本。"
+            "value": "VIP\n脚本。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "VIP⏎각본."
+            "value": "VIP\n각본."
           }
         },
         "ms": {
@@ -92452,7 +92452,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scenariul⏎VIP."
+            "value": "Scenariul\nVIP."
           }
         },
         "ru": {
@@ -92464,7 +92464,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "VIP⏎scenár."
+            "value": "VIP\nscenár."
           }
         },
         "sl": {
@@ -92482,7 +92482,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "บท⏎VIP"
+            "value": "บท\nVIP"
           }
         },
         "tr": {
@@ -92494,7 +92494,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "VIP⏎сценарій."
+            "value": "VIP\nсценарій."
           }
         },
         "vi": {
@@ -92506,13 +92506,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "VIP⏎话术。"
+            "value": "VIP\n话术。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "VIP⏎話術。"
+            "value": "VIP\n話術。"
           }
         }
       }
@@ -93532,7 +93532,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "سير⏎المكافأة."
+            "value": "سير\nالمكافأة."
           }
         },
         "ca": {
@@ -93592,19 +93592,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "बोनस⏎कन्वेयर।"
+            "value": "बोनस\nकन्वेयर।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bonusni⏎transporter."
+            "value": "Bonusni\ntransporter."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A bónusz⏎szalag."
+            "value": "A bónusz\nszalag."
           }
         },
         "id": {
@@ -93622,13 +93622,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "ボーナス⏎コンベア。"
+            "value": "ボーナス\nコンベア。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "보너스⏎컨베이어."
+            "value": "보너스\n컨베이어."
           }
         },
         "ms": {
@@ -93664,7 +93664,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transportorul⏎de bonusuri."
+            "value": "Transportorul\nde bonusuri."
           }
         },
         "ru": {
@@ -93676,7 +93676,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bonusový⏎dopravník."
+            "value": "Bonusový\ndopravník."
           }
         },
         "sl": {
@@ -93694,7 +93694,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "สายพาน⏎โบนัส"
+            "value": "สายพาน\nโบนัส"
           }
         },
         "tr": {
@@ -93706,7 +93706,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Бонусний⏎конвеєр."
+            "value": "Бонусний\nконвеєр."
           }
         },
         "vi": {
@@ -93718,13 +93718,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "奖金⏎传送带。"
+            "value": "奖金\n传送带。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "獎金⏎傳送帶。"
+            "value": "獎金\n傳送帶。"
           }
         }
       }
@@ -95350,7 +95350,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "تُربح المعركة⏎في الصباح."
+            "value": "تُربح المعركة\nفي الصباح."
           }
         },
         "ca": {
@@ -95410,19 +95410,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "लड़ाई⏎सुबह जीती जाती है।"
+            "value": "लड़ाई\nसुबह जीती जाती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bitka se dobiva⏎ujutro."
+            "value": "Bitka se dobiva\nujutro."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A csata reggel⏎dől el."
+            "value": "A csata reggel\ndől el."
           }
         },
         "id": {
@@ -95440,13 +95440,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "戦いは⏎朝に勝たれる。"
+            "value": "戦いは\n朝に勝たれる。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "싸움은⏎아침에 이긴다."
+            "value": "싸움은\n아침에 이긴다."
           }
         },
         "ms": {
@@ -95482,7 +95482,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lupta se câștigă⏎dimineața."
+            "value": "Lupta se câștigă\ndimineața."
           }
         },
         "ru": {
@@ -95494,7 +95494,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Boj sa vyhráva⏎ráno."
+            "value": "Boj sa vyhráva\nráno."
           }
         },
         "sl": {
@@ -95512,7 +95512,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "การต่อสู้ชนะ⏎ตอนเช้า"
+            "value": "การต่อสู้ชนะ\nตอนเช้า"
           }
         },
         "tr": {
@@ -95524,7 +95524,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Битву виграється⏎вранці."
+            "value": "Битву виграється\nвранці."
           }
         },
         "vi": {
@@ -95536,13 +95536,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "战斗在⏎早晨获胜。"
+            "value": "战斗在\n早晨获胜。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "戰鬥在⏎早晨獲勝。"
+            "value": "戰鬥在\n早晨獲勝。"
           }
         }
       }
@@ -96562,7 +96562,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "كشاف⏎الأشعة الأخير."
+            "value": "كشاف\nالأشعة الأخير."
           }
         },
         "ca": {
@@ -96622,19 +96622,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "आखिरी⏎एक्स-रे।"
+            "value": "आखिरी\nएक्स-रे।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Posljednji⏎rendgen."
+            "value": "Posljednji\nrendgen."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Az utolsó⏎röntgen."
+            "value": "Az utolsó\nröntgen."
           }
         },
         "id": {
@@ -96652,13 +96652,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "最後の⏎レントゲン。"
+            "value": "最後の\nレントゲン。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "마지막⏎엑스레이."
+            "value": "마지막\n엑스레이."
           }
         },
         "ms": {
@@ -96694,7 +96694,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ultimul⏎röntgen."
+            "value": "Ultimul\nröntgen."
           }
         },
         "ru": {
@@ -96706,7 +96706,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Posledný⏎röntgen."
+            "value": "Posledný\nröntgen."
           }
         },
         "sl": {
@@ -96724,7 +96724,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "เอกซเรย์⏎สุดท้าย"
+            "value": "เอกซเรย์\nสุดท้าย"
           }
         },
         "tr": {
@@ -96736,7 +96736,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Останній⏎рентген."
+            "value": "Останній\nрентген."
           }
         },
         "vi": {
@@ -96748,13 +96748,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "最后一张⏎X光。"
+            "value": "最后一张\nX光。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "最後一張⏎X光。"
+            "value": "最後一張\nX光。"
           }
         }
       }
@@ -97572,7 +97572,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "الآلة،⏎مكشوفة."
+            "value": "الآلة،\nمكشوفة."
           }
         },
         "ca": {
@@ -97632,19 +97632,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "मशीन,⏎एक्स-रे की गई।"
+            "value": "मशीन,\nएक्स-रे की गई।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stroj,⏎rendgeniran."
+            "value": "Stroj,\nrendgeniran."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A gép,⏎röntgenezve."
+            "value": "A gép,\nröntgenezve."
           }
         },
         "id": {
@@ -97662,13 +97662,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "機械、⏎レントゲン。"
+            "value": "機械、\nレントゲン。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "기계,⏎엑스레이."
+            "value": "기계,\n엑스레이."
           }
         },
         "ms": {
@@ -97704,7 +97704,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mașina,⏎radiografiată."
+            "value": "Mașina,\nradiografiată."
           }
         },
         "ru": {
@@ -97716,7 +97716,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stroj,⏎zröntgenovaný."
+            "value": "Stroj,\nzröntgenovaný."
           }
         },
         "sl": {
@@ -97734,7 +97734,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "เครื่อง⏎เอกซเรย์"
+            "value": "เครื่อง\nเอกซเรย์"
           }
         },
         "tr": {
@@ -97746,7 +97746,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Машина,⏎просвічена."
+            "value": "Машина,\nпросвічена."
           }
         },
         "vi": {
@@ -97758,13 +97758,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "机器,⏎X光透视。"
+            "value": "机器,\nX光透视。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "機器,⏎X光透視。"
+            "value": "機器,\nX光透視。"
           }
         }
       }
@@ -97774,7 +97774,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "مونتاج⏎الذاكرة."
+            "value": "مونتاج\nالذاكرة."
           }
         },
         "ca": {
@@ -97834,19 +97834,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "याददाश्त का⏎संपादन।"
+            "value": "याददाश्त का\nसंपादन।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Montaža⏎pamćenja."
+            "value": "Montaža\npamćenja."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A memória⏎vágása."
+            "value": "A memória\nvágása."
           }
         },
         "id": {
@@ -97864,13 +97864,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "記憶の⏎編集。"
+            "value": "記憶の\n編集。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "기억의⏎편집."
+            "value": "기억의\n편집."
           }
         },
         "ms": {
@@ -97906,7 +97906,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Montajul⏎memoriei."
+            "value": "Montajul\nmemoriei."
           }
         },
         "ru": {
@@ -97918,7 +97918,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Strih⏎pamäte."
+            "value": "Strih\npamäte."
           }
         },
         "sl": {
@@ -97936,7 +97936,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "การตัดต่อ⏎ความจำ"
+            "value": "การตัดต่อ\nความจำ"
           }
         },
         "tr": {
@@ -97948,7 +97948,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Монтаж⏎пам’яті."
+            "value": "Монтаж\nпам’яті."
           }
         },
         "vi": {
@@ -97960,13 +97960,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "记忆的⏎剪辑。"
+            "value": "记忆的\n剪辑。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "記憶的⏎剪輯。"
+            "value": "記憶的\n剪輯。"
           }
         }
       }
@@ -98178,7 +98178,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عمل⏎المرايا."
+            "value": "عمل\nالمرايا."
           }
         },
         "ca": {
@@ -98238,19 +98238,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "मिरर⏎बिज़नेस।"
+            "value": "मिरर\nबिज़नेस।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zrcalni⏎biznis."
+            "value": "Zrcalni\nbiznis."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A tükör⏎biznisz."
+            "value": "A tükör\nbiznisz."
           }
         },
         "id": {
@@ -98268,13 +98268,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "ミラー⏎ビジネス。"
+            "value": "ミラー\nビジネス。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "미러⏎비즈니스."
+            "value": "미러\n비즈니스."
           }
         },
         "ms": {
@@ -98310,7 +98310,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Afacerea⏎oglinzilor."
+            "value": "Afacerea\noglinzilor."
           }
         },
         "ru": {
@@ -98322,7 +98322,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zrkadlový⏎biznis."
+            "value": "Zrkadlový\nbiznis."
           }
         },
         "sl": {
@@ -98340,7 +98340,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ธุรกิจ⏎มิเรอร์"
+            "value": "ธุรกิจ\nมิเรอร์"
           }
         },
         "tr": {
@@ -98352,7 +98352,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Дзеркальний⏎бізнес."
+            "value": "Дзеркальний\nбізнес."
           }
         },
         "vi": {
@@ -98364,13 +98364,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "镜像⏎生意。"
+            "value": "镜像\n生意。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "鏡像⏎生意。"
+            "value": "鏡像\n生意。"
           }
         }
       }
@@ -98582,7 +98582,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "المال⏎بعدئذ."
+            "value": "المال\nبعدئذ."
           }
         },
         "ca": {
@@ -98642,19 +98642,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "बाद का⏎पैसा।"
+            "value": "बाद का\nपैसा।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Novac⏎poslije."
+            "value": "Novac\nposlije."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A pénz⏎utána."
+            "value": "A pénz\nutána."
           }
         },
         "id": {
@@ -98672,13 +98672,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "あとの⏎金。"
+            "value": "あとの\n金。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이후의⏎돈."
+            "value": "이후의\n돈."
           }
         },
         "ms": {
@@ -98714,7 +98714,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banii⏎de după."
+            "value": "Banii\nde după."
           }
         },
         "ru": {
@@ -98726,7 +98726,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Peniaze⏎potom."
+            "value": "Peniaze\npotom."
           }
         },
         "sl": {
@@ -98744,7 +98744,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "เงิน⏎หลังจากนั้น"
+            "value": "เงิน\nหลังจากนั้น"
           }
         },
         "tr": {
@@ -98756,7 +98756,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Гроші⏎після."
+            "value": "Гроші\nпісля."
           }
         },
         "vi": {
@@ -98768,13 +98768,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "之后的⏎钱。"
+            "value": "之后的\n钱。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "之後的⏎錢。"
+            "value": "之後的\n錢。"
           }
         }
       }
@@ -99794,7 +99794,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "الذين⏎ينجون."
+            "value": "الذين\nينجون."
           }
         },
         "ca": {
@@ -99854,19 +99854,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "जो लोग⏎निकलते हैं।"
+            "value": "जो लोग\nनिकलते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ljudi⏎koji uspiju."
+            "value": "Ljudi\nkoji uspiju."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Az emberek,⏎akiknek sikerül."
+            "value": "Az emberek,\nakiknek sikerül."
           }
         },
         "id": {
@@ -99884,13 +99884,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "抜け出す⏎人々。"
+            "value": "抜け出す\n人々。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "빠져나가는⏎사람들."
+            "value": "빠져나가는\n사람들."
           }
         },
         "ms": {
@@ -99926,7 +99926,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oamenii⏎care reușesc."
+            "value": "Oamenii\ncare reușesc."
           }
         },
         "ru": {
@@ -99938,7 +99938,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ľudia,⏎ktorí to zvládnu."
+            "value": "Ľudia,\nktorí to zvládnu."
           }
         },
         "sl": {
@@ -99956,7 +99956,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "คนที่⏎รอด"
+            "value": "คนที่\nรอด"
           }
         },
         "tr": {
@@ -99968,7 +99968,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Люди,⏎які вибираються."
+            "value": "Люди,\nякі вибираються."
           }
         },
         "vi": {
@@ -99980,13 +99980,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "走出来的⏎人。"
+            "value": "走出来的\n人。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "走出來的⏎人。"
+            "value": "走出來的\n人。"
           }
         }
       }
@@ -101814,7 +101814,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "الدرع⏎مقفل."
+            "value": "الدرع\nمقفل."
           }
         },
         "ca": {
@@ -101874,19 +101874,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "ढाल⏎बंद है।"
+            "value": "ढाल\nबंद है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Štit⏎je zaključan."
+            "value": "Štit\nje zaključan."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A pajzs⏎zárva van."
+            "value": "A pajzs\nzárva van."
           }
         },
         "id": {
@@ -101904,13 +101904,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "シールドは⏎ロックされている。"
+            "value": "シールドは\nロックされている。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "방패는⏎잠겨 있다."
+            "value": "방패는\n잠겨 있다."
           }
         },
         "ms": {
@@ -101946,7 +101946,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scutul⏎e blocat."
+            "value": "Scutul\ne blocat."
           }
         },
         "ru": {
@@ -101958,7 +101958,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Štít⏎je zamknutý."
+            "value": "Štít\nje zamknutý."
           }
         },
         "sl": {
@@ -101976,7 +101976,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "โล่⏎ถูกล็อก"
+            "value": "โล่\nถูกล็อก"
           }
         },
         "tr": {
@@ -101988,7 +101988,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Щит⏎замкнено."
+            "value": "Щит\nзамкнено."
           }
         },
         "vi": {
@@ -102000,13 +102000,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "盾牌⏎已锁定。"
+            "value": "盾牌\n已锁定。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "盾牌⏎已鎖定。"
+            "value": "盾牌\n已鎖定。"
           }
         }
       }
@@ -102420,7 +102420,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عقد⏎الستريمر."
+            "value": "عقد\nالستريمر."
           }
         },
         "ca": {
@@ -102480,19 +102480,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "स्ट्रीमर⏎कॉन्ट्रैक्ट।"
+            "value": "स्ट्रीमर\nकॉन्ट्रैक्ट।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streamerov⏎ugovor."
+            "value": "Streamerov\nugovor."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A streamer⏎szerződése."
+            "value": "A streamer\nszerződése."
           }
         },
         "id": {
@@ -102510,13 +102510,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "ストリーマー⏎契約。"
+            "value": "ストリーマー\n契約。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "스트리머⏎계약."
+            "value": "스트리머\n계약."
           }
         },
         "ms": {
@@ -102552,7 +102552,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contractul⏎streamerului."
+            "value": "Contractul\nstreamerului."
           }
         },
         "ru": {
@@ -102564,7 +102564,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streamerova⏎zmluva."
+            "value": "Streamerova\nzmluva."
           }
         },
         "sl": {
@@ -102582,7 +102582,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "สัญญา⏎สตรีมเมอร์"
+            "value": "สัญญา\nสตรีมเมอร์"
           }
         },
         "tr": {
@@ -102594,7 +102594,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Контракт⏎стрімера."
+            "value": "Контракт\nстрімера."
           }
         },
         "vi": {
@@ -102606,13 +102606,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "主播⏎合同。"
+            "value": "主播\n合同。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "主播⏎合同。"
+            "value": "主播\n合同。"
           }
         }
       }
@@ -102824,7 +102824,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "مال⏎الستريمر."
+            "value": "مال\nالستريمر."
           }
         },
         "ca": {
@@ -102884,19 +102884,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "स्ट्रीमर का⏎पैसा।"
+            "value": "स्ट्रीमर का\nपैसा।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streamerov⏎novac."
+            "value": "Streamerov\nnovac."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A streamer⏎pénze."
+            "value": "A streamer\npénze."
           }
         },
         "id": {
@@ -102914,13 +102914,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "ストリーマーの⏎金。"
+            "value": "ストリーマーの\n金。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "스트리머의⏎돈."
+            "value": "스트리머의\n돈."
           }
         },
         "ms": {
@@ -102956,7 +102956,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Banii⏎streamerului."
+            "value": "Banii\nstreamerului."
           }
         },
         "ru": {
@@ -102968,7 +102968,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streamerove⏎peniaze."
+            "value": "Streamerove\npeniaze."
           }
         },
         "sl": {
@@ -102986,7 +102986,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "เงินของ⏎สตรีมเมอร์"
+            "value": "เงินของ\nสตรีมเมอร์"
           }
         },
         "tr": {
@@ -102998,7 +102998,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Гроші⏎стрімера."
+            "value": "Гроші\nстрімера."
           }
         },
         "vi": {
@@ -103010,13 +103010,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "主播的⏎钱。"
+            "value": "主播的\n钱。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "主播的⏎錢。"
+            "value": "主播的\n錢。"
           }
         }
       }
@@ -103632,7 +103632,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "منحنى⏎الرغبة."
+            "value": "منحنى\nالرغبة."
           }
         },
         "ca": {
@@ -103692,19 +103692,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "ललक⏎वक्र।"
+            "value": "ललक\nवक्र।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Krivulja⏎nagona."
+            "value": "Krivulja\nnagona."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A késztetés⏎görbéje."
+            "value": "A késztetés\ngörbéje."
           }
         },
         "id": {
@@ -103722,13 +103722,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "衝動の⏎曲線。"
+            "value": "衝動の\n曲線。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "충동⏎곡선."
+            "value": "충동\n곡선."
           }
         },
         "ms": {
@@ -103764,7 +103764,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Curba⏎impulsului."
+            "value": "Curba\nimpulsului."
           }
         },
         "ru": {
@@ -103776,7 +103776,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Krivka⏎nutkania."
+            "value": "Krivka\nnutkania."
           }
         },
         "sl": {
@@ -103794,7 +103794,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "เส้นโค้ง⏎ความอยาก"
+            "value": "เส้นโค้ง\nความอยาก"
           }
         },
         "tr": {
@@ -103806,7 +103806,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Крива⏎тяги."
+            "value": "Крива\nтяги."
           }
         },
         "vi": {
@@ -103818,13 +103818,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "冲动⏎曲线。"
+            "value": "冲动\n曲线。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "衝動⏎曲線。"
+            "value": "衝動\n曲線。"
           }
         }
       }
@@ -104036,7 +104036,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "البكرة⏎الموزونة."
+            "value": "البكرة\nالموزونة."
           }
         },
         "ca": {
@@ -104096,19 +104096,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "भारित⏎रील।"
+            "value": "भारित\nरील।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otežani⏎bubanj."
+            "value": "Otežani\nbubanj."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A súlyozott⏎tárcsa."
+            "value": "A súlyozott\ntárcsa."
           }
         },
         "id": {
@@ -104126,13 +104126,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "加重⏎リール。"
+            "value": "加重\nリール。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "가중⏎릴."
+            "value": "가중\n릴."
           }
         },
         "ms": {
@@ -104168,7 +104168,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rola⏎ponderată."
+            "value": "Rola\nponderată."
           }
         },
         "ru": {
@@ -104180,7 +104180,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Závažený⏎valec."
+            "value": "Závažený\nvalec."
           }
         },
         "sl": {
@@ -104198,7 +104198,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "วงล้อที่ถูก⏎ถ่วงน้ำหนัก"
+            "value": "วงล้อที่ถูก\nถ่วงน้ำหนัก"
           }
         },
         "tr": {
@@ -104210,7 +104210,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Зважений⏎барабан."
+            "value": "Зважений\nбарабан."
           }
         },
         "vi": {
@@ -104222,13 +104222,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "加权⏎转轮。"
+            "value": "加权\n转轮。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "加權⏎轉輪。"
+            "value": "加權\n轉輪。"
           }
         }
       }
@@ -104440,7 +104440,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "لعنة⏎الفائز."
+            "value": "لعنة\nالفائز."
           }
         },
         "ca": {
@@ -104500,19 +104500,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "विजेता का⏎श्राप।"
+            "value": "विजेता का\nश्राप।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pobjednikova⏎kletva."
+            "value": "Pobjednikova\nkletva."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A nyertes⏎átka."
+            "value": "A nyertes\nátka."
           }
         },
         "id": {
@@ -104530,13 +104530,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "勝者の⏎呪い。"
+            "value": "勝者の\n呪い。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "승자의⏎저주."
+            "value": "승자의\n저주."
           }
         },
         "ms": {
@@ -104572,7 +104572,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blestemul⏎câștigătorului."
+            "value": "Blestemul\ncâștigătorului."
           }
         },
         "ru": {
@@ -104584,7 +104584,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Víťazova⏎kliatba."
+            "value": "Víťazova\nkliatba."
           }
         },
         "sl": {
@@ -104602,7 +104602,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "คำสาป⏎ของผู้ชนะ"
+            "value": "คำสาป\nของผู้ชนะ"
           }
         },
         "tr": {
@@ -104614,7 +104614,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Прокляття⏎переможця."
+            "value": "Прокляття\nпереможця."
           }
         },
         "vi": {
@@ -104626,13 +104626,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "赢家的⏎诅咒。"
+            "value": "赢家的\n诅咒。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "贏家的⏎詛咒。"
+            "value": "贏家的\n詛咒。"
           }
         }
       }
@@ -105248,7 +105248,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "الإخوة⏎الأصغر."
+            "value": "الإخوة\nالأصغر."
           }
         },
         "ca": {
@@ -105308,19 +105308,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "छोटे⏎भाई।"
+            "value": "छोटे\nभाई।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mlađa⏎braća."
+            "value": "Mlađa\nbraća."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A kisebb⏎testvérek."
+            "value": "A kisebb\ntestvérek."
           }
         },
         "id": {
@@ -105344,7 +105344,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "남동생⏎들."
+            "value": "남동생\n들."
           }
         },
         "ms": {
@@ -105380,7 +105380,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Frații⏎mai mici."
+            "value": "Frații\nmai mici."
           }
         },
         "ru": {
@@ -105392,7 +105392,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mladší⏎bratia."
+            "value": "Mladší\nbratia."
           }
         },
         "sl": {
@@ -105410,7 +105410,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "น้องชาย⏎คนเล็ก"
+            "value": "น้องชาย\nคนเล็ก"
           }
         },
         "tr": {
@@ -105422,7 +105422,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Молодші⏎брати."
+            "value": "Молодші\nбрати."
           }
         },
         "vi": {
@@ -105434,13 +105434,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "弟弟⏎们。"
+            "value": "弟弟\n们。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "弟弟⏎們。"
+            "value": "弟弟\n們。"
           }
         }
       }
@@ -108278,7 +108278,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "ثلاث ليالٍ،⏎96٪ نفسها."
+            "value": "ثلاث ليالٍ،\n96٪ نفسها."
           }
         },
         "ca": {
@@ -108338,19 +108338,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "तीन रातें,⏎वही 96%।"
+            "value": "तीन रातें,\nवही 96%।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tri noći,⏎istih 96 %."
+            "value": "Tri noći,\nistih 96 %."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Három éjszaka,⏎ugyanaz a 96%."
+            "value": "Három éjszaka,\nugyanaz a 96%."
           }
         },
         "id": {
@@ -108368,13 +108368,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "三夜、⏎同じ96%。"
+            "value": "三夜、\n同じ96%。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "세 번의 밤,⏎같은 96%."
+            "value": "세 번의 밤,\n같은 96%."
           }
         },
         "ms": {
@@ -108410,7 +108410,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trei nopți,⏎același 96%."
+            "value": "Trei nopți,\nacelași 96%."
           }
         },
         "ru": {
@@ -108422,7 +108422,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tri noci,⏎rovnakých 96 %."
+            "value": "Tri noci,\nrovnakých 96 %."
           }
         },
         "sl": {
@@ -108440,7 +108440,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "สามคืน⏎96% เดียวกัน"
+            "value": "สามคืน\n96% เดียวกัน"
           }
         },
         "tr": {
@@ -108452,7 +108452,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Три ночі,⏎ті ж 96%."
+            "value": "Три ночі,\nті ж 96%."
           }
         },
         "vi": {
@@ -108464,13 +108464,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "三夜,⏎同样的96%。"
+            "value": "三夜,\n同样的96%。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "三夜,⏎同樣的96%。"
+            "value": "三夜,\n同樣的96%。"
           }
         }
       }
@@ -112318,7 +112318,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "نسبة⏎متغيرة."
+            "value": "نسبة\nمتغيرة."
           }
         },
         "ca": {
@@ -112378,19 +112378,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "वेरिएबल⏎रेशियो।"
+            "value": "वेरिएबल\nरेशियो।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Varijabilni⏎omjer."
+            "value": "Varijabilni\nomjer."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Változó⏎arány."
+            "value": "Változó\narány."
           }
         },
         "id": {
@@ -112408,13 +112408,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "変動⏎比率。"
+            "value": "変動\n比率。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "변동⏎비율."
+            "value": "변동\n비율."
           }
         },
         "ms": {
@@ -112450,7 +112450,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Raportul⏎variabil."
+            "value": "Raportul\nvariabil."
           }
         },
         "ru": {
@@ -112462,7 +112462,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Variabilný⏎pomer."
+            "value": "Variabilný\npomer."
           }
         },
         "sl": {
@@ -112480,7 +112480,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "อัตรา⏎ผันแปร"
+            "value": "อัตรา\nผันแปร"
           }
         },
         "tr": {
@@ -112492,7 +112492,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Змінне⏎співвідношення."
+            "value": "Змінне\nспіввідношення."
           }
         },
         "vi": {
@@ -117570,7 +117570,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "ما يقف⏎بينك وبينها."
+            "value": "ما يقف\nبينك وبينها."
           }
         },
         "ca": {
@@ -117630,19 +117630,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "जो आपके और उसके⏎बीच खड़ा है।"
+            "value": "जो आपके और उसके\nबीच खड़ा है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Što stoji⏎između tebe i njega."
+            "value": "Što stoji\nizmeđu tebe i njega."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mi áll⏎közted és közte."
+            "value": "Mi áll\nközted és közte."
           }
         },
         "id": {
@@ -117660,13 +117660,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "あなたとそれの間に⏎立っているもの。"
+            "value": "あなたとそれの間に\n立っているもの。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "당신과 그것 사이에⏎서 있는 것."
+            "value": "당신과 그것 사이에\n서 있는 것."
           }
         },
         "ms": {
@@ -117702,7 +117702,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ce stă⏎între tine și ea."
+            "value": "Ce stă\nîntre tine și ea."
           }
         },
         "ru": {
@@ -117714,7 +117714,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Čo stojí⏎medzi tebou a ním."
+            "value": "Čo stojí\nmedzi tebou a ním."
           }
         },
         "sl": {
@@ -117732,7 +117732,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "สิ่งที่ยืนอยู่⏎ระหว่างคุณกับมัน"
+            "value": "สิ่งที่ยืนอยู่\nระหว่างคุณกับมัน"
           }
         },
         "tr": {
@@ -117744,7 +117744,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Що стоїть⏎між тобою та нею."
+            "value": "Що стоїть\nміж тобою та нею."
           }
         },
         "vi": {
@@ -117756,13 +117756,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "站在⏎你和它之间的。"
+            "value": "站在\n你和它之间的。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "站在⏎你和它之間的。"
+            "value": "站在\n你和它之間的。"
           }
         }
       }
@@ -118176,7 +118176,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "لماذا⏎تفعل هذا؟"
+            "value": "لماذا\nتفعل هذا؟"
           }
         },
         "ca": {
@@ -118236,19 +118236,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "आप यह⏎क्यों कर रहे हो?"
+            "value": "आप यह\nक्यों कर रहे हो?"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zašto to⏎radiš?"
+            "value": "Zašto to\nradiš?"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Miért⏎csinálod?"
+            "value": "Miért\ncsinálod?"
           }
         },
         "id": {
@@ -118266,13 +118266,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "なぜあなたは⏎これをやっている?"
+            "value": "なぜあなたは\nこれをやっている?"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "왜 이것을⏎하는가?"
+            "value": "왜 이것을\n하는가?"
           }
         },
         "ms": {
@@ -118308,7 +118308,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "De ce⏎faci asta?"
+            "value": "De ce\nfaci asta?"
           }
         },
         "ru": {
@@ -118320,7 +118320,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prečo to⏎robíš?"
+            "value": "Prečo to\nrobíš?"
           }
         },
         "sl": {
@@ -118338,7 +118338,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ทำไมคุณ⏎ทำสิ่งนี้?"
+            "value": "ทำไมคุณ\nทำสิ่งนี้?"
           }
         },
         "tr": {
@@ -118350,7 +118350,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Навіщо ти⏎це робиш?"
+            "value": "Навіщо ти\nце робиш?"
           }
         },
         "vi": {
@@ -118362,13 +118362,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "你为什么⏎做这个?"
+            "value": "你为什么\n做这个?"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "你爲什麼⏎做這個?"
+            "value": "你爲什麼\n做這個?"
           }
         }
       }
@@ -118378,7 +118378,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "لماذا قوة الإرادة⏎تخسر."
+            "value": "لماذا قوة الإرادة\nتخسر."
           }
         },
         "ca": {
@@ -118438,19 +118438,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "इच्छाशक्ति क्यों⏎हारती है।"
+            "value": "इच्छाशक्ति क्यों\nहारती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zašto snaga volje⏎gubi."
+            "value": "Zašto snaga volje\ngubi."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Miért veszít⏎az akaraterő."
+            "value": "Miért veszít\naz akaraterő."
           }
         },
         "id": {
@@ -118468,13 +118468,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "なぜ意志力は⏎負けるのか。"
+            "value": "なぜ意志力は\n負けるのか。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "왜 의지력은⏎지는가."
+            "value": "왜 의지력은\n지는가."
           }
         },
         "ms": {
@@ -118510,7 +118510,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "De ce pierde⏎voința."
+            "value": "De ce pierde\nvoința."
           }
         },
         "ru": {
@@ -118522,7 +118522,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prečo silná vôľa⏎prehráva."
+            "value": "Prečo silná vôľa\nprehráva."
           }
         },
         "sl": {
@@ -118540,7 +118540,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ทำไมความตั้งใจ⏎แพ้"
+            "value": "ทำไมความตั้งใจ\nแพ้"
           }
         },
         "tr": {
@@ -118552,7 +118552,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Чому програє⏎сила волі."
+            "value": "Чому програє\nсила волі."
           }
         },
         "vi": {
@@ -118564,13 +118564,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "为什么意志力⏎会输。"
+            "value": "为什么意志力\n会输。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "爲什麼意志力⏎會輸。"
+            "value": "爲什麼意志力\n會輸。"
           }
         }
       }
@@ -129892,7 +129892,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "أنت⏎البيت."
+            "value": "أنت\nالبيت."
           }
         },
         "ca": {
@@ -129952,19 +129952,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "आप ही⏎हाउस हो।"
+            "value": "आप ही\nहाउस हो।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ti si⏎kuća."
+            "value": "Ti si\nkuća."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Te vagy⏎a ház."
+            "value": "Te vagy\na ház."
           }
         },
         "id": {
@@ -129982,13 +129982,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "あなたは⏎ハウスだ。"
+            "value": "あなたは\nハウスだ。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "당신이⏎하우스다."
+            "value": "당신이\n하우스다."
           }
         },
         "ms": {
@@ -130024,7 +130024,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tu ești⏎casa."
+            "value": "Tu ești\ncasa."
           }
         },
         "ru": {
@@ -130036,7 +130036,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ty si⏎dom."
+            "value": "Ty si\ndom."
           }
         },
         "sl": {
@@ -130054,7 +130054,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "คุณคือ⏎เจ้ามือ"
+            "value": "คุณคือ\nเจ้ามือ"
           }
         },
         "tr": {
@@ -130066,7 +130066,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ти —⏎дім."
+            "value": "Ти —\nдім."
           }
         },
         "vi": {
@@ -130078,13 +130078,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "你是⏎庄家。"
+            "value": "你是\n庄家。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "你是⏎莊家。"
+            "value": "你是\n莊家。"
           }
         }
       }
@@ -130094,7 +130094,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "أنت لست⏎المشكلة."
+            "value": "أنت لست\nالمشكلة."
           }
         },
         "ca": {
@@ -130154,19 +130154,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "आप⏎समस्या नहीं हो।"
+            "value": "आप\nसमस्या नहीं हो।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ti nisi⏎problem."
+            "value": "Ti nisi\nproblem."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nem te vagy⏎a probléma."
+            "value": "Nem te vagy\na probléma."
           }
         },
         "id": {
@@ -130184,13 +130184,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "問題は⏎あなたではない。"
+            "value": "問題は\nあなたではない。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "당신은⏎문제가 아니다."
+            "value": "당신은\n문제가 아니다."
           }
         },
         "ms": {
@@ -130226,7 +130226,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nu tu ești⏎problema."
+            "value": "Nu tu ești\nproblema."
           }
         },
         "ru": {
@@ -130238,7 +130238,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ty nie si⏎problém."
+            "value": "Ty nie si\nproblém."
           }
         },
         "sl": {
@@ -130256,7 +130256,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "คุณไม่ใช่⏎ปัญหา"
+            "value": "คุณไม่ใช่\nปัญหา"
           }
         },
         "tr": {
@@ -130268,7 +130268,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проблема —⏎не ти."
+            "value": "Проблема —\nне ти."
           }
         },
         "vi": {
@@ -130280,13 +130280,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "问题不在⏎你。"
+            "value": "问题不在\n你。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "問題不在⏎你。"
+            "value": "問題不在\n你。"
           }
         }
       }
@@ -133124,7 +133124,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "آلتك،⏎مدققة."
+            "value": "آلتك،\nمدققة."
           }
         },
         "ca": {
@@ -133184,19 +133184,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "आपकी मशीन,⏎ऑडिट की गई।"
+            "value": "आपकी मशीन,\nऑडिट की गई।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tvoj stroj,⏎auditiran."
+            "value": "Tvoj stroj,\nauditiran."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A géped,⏎auditálva."
+            "value": "A géped,\nauditálva."
           }
         },
         "id": {
@@ -133214,13 +133214,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "あなたの機械、⏎監査済み。"
+            "value": "あなたの機械、\n監査済み。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "당신의 기계,⏎감사됨."
+            "value": "당신의 기계,\n감사됨."
           }
         },
         "ms": {
@@ -133256,7 +133256,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mașina ta,⏎auditată."
+            "value": "Mașina ta,\nauditată."
           }
         },
         "ru": {
@@ -133268,7 +133268,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tvoj stroj,⏎auditovaný."
+            "value": "Tvoj stroj,\nauditovaný."
           }
         },
         "sl": {
@@ -133286,7 +133286,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "เครื่องของคุณ⏎ตรวจสอบแล้ว"
+            "value": "เครื่องของคุณ\nตรวจสอบแล้ว"
           }
         },
         "tr": {
@@ -133298,7 +133298,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Твоя машина,⏎аудирована."
+            "value": "Твоя машина,\nаудирована."
           }
         },
         "vi": {
@@ -133310,13 +133310,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "你的机器,⏎已审计。"
+            "value": "你的机器,\n已审计。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "你的機器,⏎已審計。"
+            "value": "你的機器,\n已審計。"
           }
         }
       }
@@ -133730,7 +133730,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "سعرك في⏎جدولهم."
+            "value": "سعرك في\nجدولهم."
           }
         },
         "ca": {
@@ -133790,19 +133790,19 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "उनकी स्प्रेडशीट में⏎आपकी कीमत।"
+            "value": "उनकी स्प्रेडशीट में\nआपकी कीमत।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tvoja cijena u⏎njihovoj tablici."
+            "value": "Tvoja cijena u\nnjihovoj tablici."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Az árad⏎a táblázatukban."
+            "value": "Az árad\na táblázatukban."
           }
         },
         "id": {
@@ -133820,13 +133820,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "彼らのスプレッドシートでの⏎あなたの値段。"
+            "value": "彼らのスプレッドシートでの\nあなたの値段。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "그들의 스프레드시트 속⏎당신의 가격."
+            "value": "그들의 스프레드시트 속\n당신의 가격."
           }
         },
         "ms": {
@@ -133862,7 +133862,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prețul tău în⏎foaia lor de calcul."
+            "value": "Prețul tău în\nfoaia lor de calcul."
           }
         },
         "ru": {
@@ -133874,7 +133874,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tvoja cena v⏎ich tabuľke."
+            "value": "Tvoja cena v\nich tabuľke."
           }
         },
         "sl": {
@@ -133892,7 +133892,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ราคาของคุณใน⏎สเปรดชีตของพวกเขา"
+            "value": "ราคาของคุณใน\nสเปรดชีตของพวกเขา"
           }
         },
         "tr": {
@@ -133904,7 +133904,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Твоя ціна в⏎їхній таблиці."
+            "value": "Твоя ціна в\nїхній таблиці."
           }
         },
         "vi": {
@@ -133916,13 +133916,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "你在他们电子表格里的⏎价格。"
+            "value": "你在他们电子表格里的\n价格。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "你在他們電子表格裏的⏎價格。"
+            "value": "你在他們電子表格裏的\n價格。"
           }
         }
       }

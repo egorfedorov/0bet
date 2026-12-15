@@ -180,7 +180,7 @@ struct XrayWinnerCurseScreen: View {
 
             Text("AN EARLY WIN IS NOT INCOME. IT IS THE MACHINE'S MARKETING BUDGET — SPENT ON YOU, COLLECTED BACK WITH INTEREST.")
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                 .foregroundStyle(Ink.white)
                 .lineSpacing(5)
                 .padding(.top, 16)

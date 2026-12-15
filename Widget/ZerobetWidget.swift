@@ -141,12 +141,12 @@ struct DayWidgetView: View {
                 .frame(width: 44, height: 44)
             Text("DAY \(String(format: "%d", entry.snap.dayIndex))")
                 .font(InkFont.mono(11, weight: .bold))
-                .tracking(1.5)
+                .inkTracking(1.5)
                 .foregroundStyle(.white)
                 .padding(.top, 12)
             Text("\(entry.snap.moneyShort) KEPT")
                 .font(InkFont.mono(8, weight: .medium))
-                .tracking(1)
+                .inkTracking(1)
                 .foregroundStyle(Color(white: 0.55))
                 .padding(.top, 4)
         }
@@ -164,7 +164,7 @@ struct DayWidgetView: View {
                         .frame(width: 52, height: 52)
                     Text("DAY \(String(format: "%d", entry.snap.dayIndex))")
                         .font(InkFont.mono(12, weight: .bold))
-                        .tracking(1.5)
+                        .inkTracking(1.5)
                         .foregroundStyle(.white)
                         .padding(.top, 10)
                 }
@@ -178,7 +178,7 @@ struct DayWidgetView: View {
                 Link(destination: URL(string: "zerobet://urge")!) {
                     Text("THE URGE →")
                         .font(InkFont.mono(9, weight: .bold))
-                        .tracking(1.2)
+                        .inkTracking(1.2)
                         .foregroundStyle(.black)
                         .frame(maxWidth: .infinity)
                         .padding(.vertical, 7)
@@ -198,12 +198,12 @@ struct DayWidgetView: View {
         HStack {
             Text(key)
                 .font(InkFont.mono(8, weight: .medium))
-                .tracking(1)
+                .inkTracking(1)
                 .foregroundStyle(Color(white: 0.55))
             Spacer()
             Text(value)
                 .font(InkFont.mono(8, weight: .bold))
-                .tracking(1)
+                .inkTracking(1)
                 .foregroundStyle(.white)
         }
         .padding(.vertical, 3)

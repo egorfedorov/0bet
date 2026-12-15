@@ -90,7 +90,7 @@ struct UrgeScreen: View {
         VStack(alignment: .leading, spacing: 3) {
             Text(head)
                 .font(InkFont.mono(10, weight: .bold))
-                .tracking(0.8)
+                .inkTracking(0.8)
                 .foregroundStyle(Ink.white)
             Text(note)
                 .font(InkFont.mono(9))

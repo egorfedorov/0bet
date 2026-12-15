@@ -29,7 +29,7 @@ struct ThreeNightsScreen: View {
 
                 Text("THE WILD MACHINE MINTS THE WINNERS YOU WATCH — AND THE RUINS YOU NEVER SEE.\nTHE HOUSE TAKES THE SAME 4 CENTS EITHER WAY.")
                     .font(InkFont.mono(11, weight: .medium))
-                    .tracking(1.1)
+                    .inkTracking(1.1)
                     .foregroundStyle(Ink.white)
                     .lineSpacing(5)
                     .padding(.top, 12)

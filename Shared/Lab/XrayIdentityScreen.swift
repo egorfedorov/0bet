@@ -81,7 +81,7 @@ struct XrayIdentityScreen: View {
 
             Text("\"I CAN'T\" ASKS THE MACHINE FOR PERMISSION EVERY NIGHT. \"I DON'T\" NEVER OPENS THE CONVERSATION.")
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                 .foregroundStyle(Ink.white)
                 .lineSpacing(5)
                 .padding(.top, 16)

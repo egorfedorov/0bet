@@ -86,7 +86,7 @@ struct OnboardingScreen: View {
 
                 Text("THESE WORDS WILL MEET YOU AT THE DOOR OF EVERY CASINO. CHANGING THEM LATER TAKES \(store.commitmentHours) HOURS.")
                     .font(InkFont.mono(9, weight: .medium))
-                    .tracking(0.9)
+                    .inkTracking(0.9)
                     .foregroundStyle(Ink.grey)
                     .lineSpacing(4)
                     .padding(.top, 12)

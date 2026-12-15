@@ -17,7 +17,7 @@ struct InkButton: View {
         Button(action: action) {
             Text(title)
                 .font(InkFont.mono(13, weight: .bold))
-                .tracking(1.6)
+                .inkTracking(1.6)
                 .textCase(.uppercase)
                 .frame(height: height)
                 .frame(maxWidth: .infinity)
@@ -78,7 +78,7 @@ struct InkRail: View {
         } label: {
             Text(title)
                 .font(InkFont.mono(10, weight: .medium))
-                .tracking(1.2)
+                .inkTracking(1.2)
                 .foregroundStyle(current == dest ? Ink.white : Ink.grey)
                 .frame(width: 60, height: 34)
                 .contentShape(Rectangle())

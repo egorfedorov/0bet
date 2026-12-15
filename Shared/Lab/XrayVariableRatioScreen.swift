@@ -104,7 +104,7 @@ struct XrayVariableRatioScreen: View {
                     .foregroundStyle(paying ? Ink.white : Ink.white.opacity(0.85))
                 Text(paying ? "PAID" : "PRESS")
                     .font(InkFont.mono(10, weight: .medium))
-                    .tracking(1.2)
+                    .inkTracking(1.2)
                     .foregroundStyle(Ink.grey)
             }
             .frame(maxWidth: .infinity)
@@ -149,7 +149,7 @@ struct XrayVariableRatioScreen: View {
 
             Text("EVERY SLOT MACHINE ON EARTH PAYS ON A VARIABLE RATIO SCHEDULE. THE CLOCK MACHINE LOST THE INDUSTRY'S COIN FLIP SEVENTY YEARS AGO.")
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                 .foregroundStyle(Ink.white)
                 .lineSpacing(5)
                 .padding(.top, 16)

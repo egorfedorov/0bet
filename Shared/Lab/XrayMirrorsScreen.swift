@@ -123,7 +123,7 @@ struct XrayMirrorsScreen: View {
 
             Text("THE REGULATOR FIGHTS THE MACHINE ON ITS HOME FIELD — THE INTERNET. THE SHIELD FIGHTS IT ON YOURS: THE LAST CENTIMETER BEFORE YOUR EYES.")
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                 .foregroundStyle(Ink.white)
                 .lineSpacing(5)
                 .padding(.top, 16)

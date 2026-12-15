@@ -77,7 +77,7 @@ struct XrayWillpowerScreen: View {
                     VStack(spacing: 4) {
                         Text("DON'T")
                             .font(InkFont.mono(28, weight: .bold))
-                            .tracking(2)
+                            .inkTracking(2)
                             .foregroundStyle(Ink.white)
                         if secondsLeft < 45 {
                             Text(secondsLeft < 25 ? "one press costs nothing. nothing at all." : "you're not even curious what's inside?")
@@ -122,7 +122,7 @@ struct XrayWillpowerScreen: View {
 
             Text("WILLPOWER IS NOT A WALL. IT IS A SHIFT WORKER — AND IT IS NEVER ON SHIFT WHEN THE MACHINE IS LOUDEST.")
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                 .foregroundStyle(Ink.white)
                 .lineSpacing(5)
                 .padding(.top, 16)

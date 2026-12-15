@@ -54,7 +54,7 @@ struct XrayRelapseScreen: View {
 
             Text("THIS IS THE MACHINE'S SECOND BUSINESS MODEL: NOT YOUR WEAKNESS — YOUR VERDICT ABOUT YOUR WEAKNESS. A LAPSE COSTS ONE NIGHT. SHAME SELLS THE WHOLE SEASON.")
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                 .foregroundStyle(Ink.white)
                 .lineSpacing(5)
                 .padding(.top, 16)
@@ -81,7 +81,7 @@ struct XrayRelapseScreen: View {
 
             Text("THE MACHINE CANNOT USE YOUR LAPSE. IT CAN ONLY USE YOUR SHAME — AND ONLY IF YOU HAND IT OVER.")
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                 .foregroundStyle(Ink.white)
                 .lineSpacing(5)
                 .padding(.top, 16)

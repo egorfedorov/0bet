@@ -101,7 +101,7 @@ struct XrayWhalesScreen: View {
 
             Text("THE INDUSTRY DOES NOT PROFIT FROM GAMBLING. IT PROFITS FROM PEOPLE WHO CANNOT STOP GAMBLING. EVERYONE ELSE IS THE SHOWROOM.")
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                 .foregroundStyle(Ink.white)
                 .lineSpacing(5)
                 .padding(.top, 16)

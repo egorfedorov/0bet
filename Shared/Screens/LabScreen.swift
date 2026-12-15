@@ -123,7 +123,7 @@ struct LabScreen: View {
                 Spacer()
                 Text(xray.teaser)
                     .font(InkFont.mono(9.5, weight: .medium))
-                    .tracking(1)
+                    .inkTracking(1)
                     .textCase(.uppercase)
                     .foregroundStyle(Ink.grey)
                     .multilineTextAlignment(.trailing)

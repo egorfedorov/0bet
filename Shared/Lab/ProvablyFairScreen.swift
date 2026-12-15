@@ -87,7 +87,7 @@ struct ProvablyFairScreen: View {
 
                 Text("YOU CAN VERIFY EVERY ROLL EVER MADE. YOU CANNOT VERIFY THE PRICE — BECAUSE THE PRICE WAS NEVER HIDDEN. 4 CENTS OF EVERY DOLLAR, TAKEN HONESTLY.")
                     .font(InkFont.mono(11, weight: .medium))
-                    .tracking(1.1)
+                    .inkTracking(1.1)
                     .foregroundStyle(Ink.white)
                     .lineSpacing(5)
                     .padding(.top, 14)

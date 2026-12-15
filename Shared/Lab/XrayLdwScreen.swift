@@ -126,7 +126,7 @@ struct XrayLdwScreen: View {
 
                 Text("THE CELEBRATION IS AN INTERFACE. IT MARKETS THE MACHINE'S OUTPUT, NOT YOUR OUTCOME. A WIN THAT COSTS YOU SIXTY CENTS IS A LOSS WITH CONFETTI ON IT.")
                     .font(InkFont.mono(11, weight: .medium))
-                    .tracking(1.1)
+                    .inkTracking(1.1)
                     .foregroundStyle(Ink.white)
                     .lineSpacing(5)
                     .padding(.top, 16)

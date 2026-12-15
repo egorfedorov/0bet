@@ -31,7 +31,7 @@ struct TeachingStrip: View {
                     } label: {
                         Text("GOT IT")
                             .font(InkFont.mono(10, weight: .bold))
-                            .tracking(1.2)
+                            .inkTracking(1.2)
                             .foregroundStyle(Ink.black)
                             .padding(.horizontal, 14)
                             .padding(.vertical, 7)

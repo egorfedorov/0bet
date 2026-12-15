@@ -60,7 +60,7 @@ struct XrayRtpScreen: View {
 
                 Text("THE PRICE IS THE ONE THING THE MACHINE NEVER HAS TO TELL YOU. IT'S ALSO THE ONE THING YOU CAN NEVER FEEL.")
                     .font(InkFont.mono(11, weight: .medium))
-                    .tracking(1.1)
+                    .inkTracking(1.1)
                     .foregroundStyle(Ink.white)
                     .lineSpacing(5)
                     .padding(.top, 14)

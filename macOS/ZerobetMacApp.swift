@@ -93,7 +93,7 @@ struct MenuContent: View {
                 HStack {
                     Text("HIDE FROM THE DOCK")
                         .font(InkFont.mono(9, weight: .medium))
-                        .tracking(1)
+                        .inkTracking(1)
                         .foregroundStyle(Ink.grey)
                     Spacer()
                     Rectangle()
@@ -119,7 +119,7 @@ struct MenuContent: View {
             } label: {
                 Text("QUIT")
                     .font(InkFont.mono(10))
-                    .tracking(1)
+                    .inkTracking(1)
                     .foregroundStyle(Ink.grey)
                     .frame(maxWidth: .infinity)
                     .padding(.vertical, 6)
@@ -137,7 +137,7 @@ struct MenuContent: View {
         Button(action: action) {
             Text(title)
                 .font(InkFont.mono(10, weight: .bold))
-                .tracking(1)
+                .inkTracking(1)
                 .foregroundStyle(Ink.white)
                 .frame(maxWidth: .infinity)
                 .padding(.vertical, 8)

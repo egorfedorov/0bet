@@ -64,7 +64,7 @@ struct CommitmentScreen: View {
                     .padding(.top, 22)
                 Text("ANOTHER PHONE · A VPN WE DON'T KNOW\nA FULL RESET · YOUR OWN \(store.commitmentHours) HOURS\n\nNO APP CAN. ANYONE PROMISING MORE IS LYING.")
                     .font(InkFont.mono(9, weight: .medium))
-                    .tracking(0.9)
+                    .inkTracking(0.9)
                     .foregroundStyle(Ink.grey)
                     .lineSpacing(4)
                     .padding(.top, 8)

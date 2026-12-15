@@ -109,7 +109,7 @@ struct XrayEnvironmentScreen: View {
 
             Text("YOU DON'T NEED TO BECOME STRONGER THAN THE MACHINE. YOU NEED ONE DOOR THE MACHINE CANNOT OPEN — AND THE HONESTY TO CLOSE IT WHILE YOU'RE STRONG.")
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                 .foregroundStyle(Ink.white)
                 .lineSpacing(5)
                 .padding(.top, 16)

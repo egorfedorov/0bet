@@ -123,7 +123,7 @@ struct XrayLootScreen: View {
 
             Text("THE MACHINE HAS YOUNGER BROTHERS, AND THEY BABYSIT. THE CHILD LEARNS THE RITUAL FIRST — THE CASINO ONLY COLLECTS THE GRADUATE.")
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                 .foregroundStyle(Ink.white)
                 .lineSpacing(5)
                 .padding(.top, 16)

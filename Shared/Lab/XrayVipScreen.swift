@@ -77,7 +77,7 @@ struct XrayVipScreen: View {
 
                     Text("THEY ARE NOT EVIL. THEY ARE A SPREADSHEET. THE SCRIPT WORKS BECAUSE IT WAS MEASURED AGAINST A MILLION EVENINGS LIKE YOURS.")
                         .font(InkFont.mono(9, weight: .medium))
-                        .tracking(0.9)
+                        .inkTracking(0.9)
                         .foregroundStyle(Ink.grey)
                         .lineSpacing(4)
                         .padding(.top, 14)

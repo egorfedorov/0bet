@@ -87,7 +87,7 @@ struct OperatorScreen: View {
 
                 Text("NOTICE WHAT THE LEVERS NEVER OFFERED: A SETTING WHERE THE PLAYER WINS. IT DOES NOT EXIST — NOT IN THIS MACHINE, NOT IN ANY MACHINE YOU EVER PLAYED. FLIP EVERY LEVER AND RUN IT AGAIN. THE LEDGER NEVER CHANGES SIDES.")
                     .font(InkFont.mono(11, weight: .medium))
-                    .tracking(1.1)
+                    .inkTracking(1.1)
                     .foregroundStyle(Ink.white)
                     .lineSpacing(5)
                     .padding(.top, 14)
@@ -120,7 +120,7 @@ struct OperatorScreen: View {
         Button(action: action) {
             Text(title)
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(0.9)
+                .inkTracking(0.9)
                 .textCase(.uppercase)
                 .foregroundStyle(selected ? Ink.white : Ink.grey)
                 .frame(maxWidth: .infinity)

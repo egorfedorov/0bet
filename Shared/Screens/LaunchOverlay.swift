@@ -24,7 +24,7 @@ struct LaunchOverlay: View {
                 HStack(spacing: 0) {
                     Text(typed)
                         .font(InkFont.mono(11, weight: .medium))
-                        .tracking(1.1)
+                        .inkTracking(1.1)
                         .foregroundStyle(Ink.white)
                     Rectangle()
                         .fill(Ink.white)

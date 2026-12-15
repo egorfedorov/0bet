@@ -175,7 +175,7 @@ struct XrayChaseScreen: View {
 
             Text("THE MACHINE NEVER OWES YOU THE HOLE. YOU INVENTED THAT DEBT — THE MACHINE JUST ACCEPTS PAYMENTS ON IT.")
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                 .foregroundStyle(Ink.white)
                 .lineSpacing(5)
                 .padding(.top, 16)

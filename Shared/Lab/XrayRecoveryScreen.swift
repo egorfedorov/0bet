@@ -73,7 +73,7 @@ struct XrayRecoveryScreen: View {
 
                 Text("NOT ONE OF THE FOUR ASKS YOU TO BECOME A DIFFERENT PERSON. THAT IS THE GOOD NEWS THE MACHINE HOPES YOU NEVER HEAR.")
                     .font(InkFont.mono(11, weight: .medium))
-                    .tracking(1.1)
+                    .inkTracking(1.1)
                     .foregroundStyle(Ink.white)
                     .lineSpacing(5)
                     .padding(.top, 16)

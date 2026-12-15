@@ -96,7 +96,7 @@ struct XrayContractScreen: View {
 
             Text("THE STREAMER IS NOT PRETENDING TO GAMBLE. HE IS GAMBLING WITH HOUSE MONEY, INSURED, ON CAMERA — AND HIS SALARY IS A PERCENTAGE OF YOUR UNDISGUISED LOSSES.")
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                 .foregroundStyle(Ink.white)
                 .lineSpacing(5)
                 .padding(.top, 16)

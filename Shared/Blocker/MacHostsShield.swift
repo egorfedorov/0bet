@@ -117,7 +117,7 @@ struct MacHostsShieldSection: View {
 
             Text("ONE HONEST LAYER: EVERY BROWSER THAT ASKS THIS MAC FOR AN ANSWER GETS NOTHING BACK. IT DOES NOT SEE A BROWSER RUNNING ITS OWN SECURE DNS, NOR A MIRROR YOUNGER THAN THE LIST.\n\nTHE PASSWORD IS THE POINT: THE SYSTEM ASKS FOR IT TO BUILD THE WALL — AND WILL ASK AGAIN TO BREAK IT.")
                 .font(InkFont.mono(9, weight: .medium))
-                .tracking(0.9)
+                .inkTracking(0.9)
                 .foregroundStyle(Ink.grey)
                 .lineSpacing(4)
                 .padding(.top, 4)

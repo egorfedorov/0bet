@@ -70,7 +70,7 @@ struct XrayMoneyAfterScreen: View {
 
                 Text("EVERY GAMBLING HABIT IS TWO FORTUNES: THE MONEY THAT LEAVES, AND THE FUTURE THAT MONEY WOULD HAVE BUILT. THE MACHINE INVOICES BOTH.")
                     .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                     .foregroundStyle(Ink.white)
                     .lineSpacing(5)
                     .padding(.top, 16)

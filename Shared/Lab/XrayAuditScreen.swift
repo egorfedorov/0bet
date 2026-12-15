@@ -93,7 +93,7 @@ struct XrayAuditScreen: View {
 
             Text("YOU NEVER OWED THE MACHINE A NIGHT. EVERY NIGHT YOU GAVE IT WAS A GIFT — WRAPPED IN THE LIE THAT IT WAS PAYMENT.")
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                 .foregroundStyle(Ink.white)
                 .lineSpacing(5)
                 .padding(.top, 16)

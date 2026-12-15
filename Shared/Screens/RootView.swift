@@ -177,7 +177,7 @@ struct RootView: View {
                 }
                 Text(title)
                     .font(InkFont.mono(10, weight: .medium))
-                    .tracking(1.2)
+                    .inkTracking(1.2)
                     .foregroundStyle(scene == dest && macOverlay == nil ? Ink.white : Ink.grey)
             }
             .frame(maxWidth: .infinity, alignment: .leading)

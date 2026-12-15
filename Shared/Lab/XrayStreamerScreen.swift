@@ -112,7 +112,7 @@ struct XrayStreamerScreen: View {
         Button(action: action) {
             Text(verbatim: title)
                 .font(InkType.cell)
-                .tracking(0.9)
+                .inkTracking(0.9)
                 .foregroundStyle(selected ? Ink.white : Ink.grey)
                 .frame(maxWidth: .infinity)
                 .frame(height: 40)

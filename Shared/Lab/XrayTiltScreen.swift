@@ -150,7 +150,7 @@ struct XrayTiltScreen: View {
 
             Text("TILT IS NOT YOUR ANGER PROBLEM. IT IS A HARVESTED CROP — PLANTED BY LOSSES, WATERED BY SPEED, REAPED ONE TAP AT A TIME.")
                 .font(InkFont.mono(11, weight: .medium))
-                .tracking(1.1)
+                .inkTracking(1.1)
                 .foregroundStyle(Ink.white)
                 .lineSpacing(5)
                 .padding(.top, 16)

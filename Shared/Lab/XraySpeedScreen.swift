@@ -111,7 +111,7 @@ struct XraySpeedScreen: View {
 
                 Text("YOU DIDN'T GET WORSE AT THE MACHINE. THE MACHINE GOT FASTER AT YOU.")
                     .font(InkFont.mono(11, weight: .medium))
-                    .tracking(1.1)
+                    .inkTracking(1.1)
                     .foregroundStyle(Ink.white)
                     .lineSpacing(5)
                     .padding(.top, 16)
