@@ -73,7 +73,11 @@ Editing the .entitlements files by hand is a lie: the next `xcodegen generate` w
 to `<dict/>`, and then every build signs gutted — no Family Controls, no App Group — while the
 profiles stay perfectly fine and nothing anywhere errors. The tell: the `.xcent` request itself
 contains only get-task-allow. The entitlements now live in project.yml `properties:` — never
-edit the generated files; always edit project.yml. (2026-12-14: this exact trap ate a day —
+edit the generated files; always edit project.yml. **The same trap eats Info.plist**: xcodegen
+rewrites the plist at `info: path:` from the `properties:` block — a hand-written plist with
+NSExtension gets silently replaced by a generated one without it, and the app then fails to
+install with "Failed to create app extension placeholder" while the build stays green.
+(2026-12-15: cost a debugging round on the pulse extension.) (2026-12-14: this exact trap ate a day —
 the device build was "verified" one evening, then silently gutted the next morning by one
 innocent xcodegen re-run for the DNS shield.)
 
@@ -195,6 +199,29 @@ of CrossedSquareMark fights them. Source PNG master: the generator lives in the 
 made it — redraw with PIL, JetBrains Mono not needed (pure bezier + ellipse work), stroke ~24px
 at 1024, slash width 40. The catalog `Shared/Assets.xcassets` serves both platforms: iOS wears
 the single universal 1024, macOS the ten classic slots.
+
+## The Witness (2026-12-15)
+
+The first thing in the product that leaves the device: a pseudonymous heartbeat for one chosen
+person. Architecture facts that are not obvious from the code:
+- Backend: Cloudflare Worker + D1, `witness/worker.js`, deployed at `0bet.mom` (custom domain)
+  AND `zerobet-witness.egorfdrv.workers.dev` — the app tries both, remembers which answered.
+  `/beat` POSTs, `/w/<token>` is the witness page, silence > 36h is the signal. Deploy through
+  the cloudflare-api MCP: gzip+base64 the source, DecompressionStream in the sandbox — plain
+  atob double-encodes UTF-8 and mojibakes the page.
+- DeviceActivityMonitor extension (`WitnessPulse/`, bundle `app.zerobet.ios.pulse`) does the
+  background beats — networking from this extension works (6MB memory budget, blocking POST
+  with a semaphore). Schedules: 4 staggered 15-min windows at 7/13/19/1h, registered in
+  `PulseSchedule.ensureRegistered()`.
+- Facts are mirrored flat into the App Group by `WitnessStore.refreshFacts()` — the extension
+  never computes beyond the day count. `witness.lastBeatAt` only moves on server-confirmed 200.
+- The URLSession must be a static — a locally-created session is deallocated with its tasks.
+- iOS Simulator DNS can be dead while the host resolves fine (inherited broken resolver):
+  `-debug-probe` writes per-host verdicts into the group container for truth-telling.
+- Debug flags: `-debug-witness` seeds the fixed test token `testtoken_abc123456789_XYZ`,
+  `-debug-witnessopen` opens the witness screen straight away (over the lock).
+- Entry point: the lock screen's SECOND KEY row. Copy hook: «Mom will know.» — the domain
+  0bet.mom carries the joke, the screen plays it straight.
 
 ## Typography (the floor)
 

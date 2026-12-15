@@ -2425,8 +2425,410 @@
         }
       }
     },
-    "%lld h ago": {},
-    "%lld min ago": {},
+    "%lld h ago": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منذ %lld س"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "fa %lld h"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "před %lld h"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "for %lld t siden"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "vor %lld Std."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "πριν %lld ώρες"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hace %lld h"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld h sitten"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "il y a %lld h"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לפני %lld שע׳"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld घंटे पहले"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "prije %lld h"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld órája"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld jam lalu"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld h fa"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld時間前"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld시간 전"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld jam lalu"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld t siden"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld u geleden"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld godz. temu"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "há %lld h"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "acum %lld h"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld ч назад"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pred %lld h"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pred %lld h"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld tim sedan"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld ชม.ที่แล้ว"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld sa önce"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld год тому"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld giờ trước"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld小时前"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld小時前"
+          }
+        }
+      }
+    },
+    "%lld min ago": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منذ %lld د"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "fa %lld min"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "před %lld min"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "for %lld min siden"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "vor %lld Min."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "πριν %lld λεπτά"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hace %lld min"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld min sitten"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "il y a %lld min"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לפני %lld דק׳"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld मिनट पहले"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "prije %lld min"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld perce"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld mnt lalu"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld min fa"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld分前"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld분 전"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld min lalu"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld min siden"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld min geleden"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld min temu"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "há %lld min"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "acum %lld min"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld мин назад"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pred %lld min"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pred %lld min"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld min sedan"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld นาทีที่แล้ว"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld dk önce"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld хв тому"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld phút trước"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld分钟前"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld分鐘前"
+          }
+        }
+      }
+    },
     "%lld spins in: wagered $%lld, back $%@. The parties were real. The money math didn't attend any of them.": {
       "localizations": {
         "ar": {
@@ -16165,7 +16567,208 @@
         }
       }
     },
-    "Be my witness — this page shows whether my protection is still alive: ": {},
+    "Be my witness — this page shows whether my protection is still alive: ": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كن شاهدي — هذه الصفحة تُظهر ما إذا كانت حمايتي ما زالت حيّة: "
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sigues el meu testimoni — aquesta pàgina mostra si la meva protecció encara és viva: "
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buď mým svědkem — tahle stránka ukazuje, jestli má ochrana stále žije: "
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vær mit vidne — denne side viser, om min beskyttelse stadig lever: "
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sei mein Zeuge — diese Seite zeigt, ob mein Schutz noch lebt: "
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Γίνε ο μάρτυράς μου — αυτή η σελίδα δείχνει αν η προστασία μου είναι ακόμα ζωντανή: "
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sé mi testigo — esta página muestra si mi protección sigue viva: "
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ole todistajani — tämä sivu näyttää, onko suojani vielä elossa: "
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sois mon témoin — cette page montre si ma protection est encore vivante : "
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "היה העד שלי — העמוד הזה מראה אם ההגנה שלי עדיין חיה: "
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मेरे गवाह बनो — यह पेज दिखाता है कि मेरी सुरक्षा अब भी ज़िंदा है या नहीं: "
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Budi moj svjedok — ova stranica pokazuje je li moja zaštita još živa: "
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Légy a tanúm — ez az oldal mutatja, él-e még a védelmem: "
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jadilah saksiku — halaman ini menunjukkan apakah perlindunganku masih hidup: "
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sii il mio testimone — questa pagina mostra se la mia protezione è ancora viva: "
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "私の証人になって——このページは私の守りがまだ生きているかを映す: "
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "내 증인이 되어줘 — 이 페이지는 내 보호가 아직 살아있는지 보여줘: "
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jadilah saksi saya — halaman ini menunjukkan sama ada perlindungan saya masih hidup: "
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vær mitt vitne — denne siden viser om vernet mitt fortsatt lever: "
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wees mijn getuige — deze pagina toont of mijn bescherming nog leeft: "
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bądź moim świadkiem — ta strona pokazuje, czy moja ochrona wciąż żyje: "
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sê a minha testemunha — esta página mostra se a minha proteção ainda está viva: "
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fii martorul meu — această pagină arată dacă protecția mea încă trăiește: "
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Будь моим свидетелем — эта страница показывает, жива ли ещё моя защита: "
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buď mojím svedkom — táto stránka ukazuje, či moja ochrana ešte žije: "
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bodi moja priča — ta stran kaže, ali je moja zaščita še živa: "
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Var mitt vittne — den här sidan visar om mitt skydd fortfarande lever: "
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เป็นพยานให้ฉัน — หน้านี้แสดงว่าการป้องกันของฉันยังมีชีวิตอยู่หรือไม่: "
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tanığım ol — bu sayfa korumamın hâlâ canlı olup olmadığını gösterir: "
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Будь моїм свідком — ця сторінка показує, чи жива ще мій захист: "
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hãy làm người chứng kiến của tôi — trang này cho thấy sự bảo vệ của tôi còn sống không: "
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "做我的见证人——这个页面显示我的保护是否还活着："
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "做我的見證人——這個頁面顯示我的保護是否還活著："
+          }
+        }
+      }
+    },
     "Before the win you would never bet $20 a spin. After it — you did, without blinking, because the money still wore the machine's name. It doesn't. It became yours the second it landed. You bet the house's money exactly the way the house bet you would.": {
       "localizations": {
         "ar": {
@@ -20005,8 +20608,410 @@
         }
       }
     },
-    "COPIED": {},
-    "COPY": {},
+    "COPIED": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم النسخ"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "COPIAT"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ZKOPÍROVÁNO"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KOPIERET"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KOPIERT"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ΑΝΤΙΓΡΑΦΗΚΕ"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "COPIADO"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KOPIOITU"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "COPIÉ"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הועתק"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नकल हुई"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KOPIRANO"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MÁSOLVA"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TERSALIN"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "COPIATO"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コピー済み"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사됨"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DISALIN"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KOPIERT"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GEKOPIEERD"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SKOPIOWANO"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "COPIADO"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "COPIAT"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СКОПИРОВАНО"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SKOPÍROVANÉ"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KOPIRANO"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KOPIERAD"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "คัดลอกแล้ว"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KOPYALANDI"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СКОПІЙОВАНО"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ĐÃ SAO CHÉP"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已复制"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已複製"
+          }
+        }
+      }
+    },
+    "COPY": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نسخ"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "COPIA"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KOPÍROVAT"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KOPIER"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KOPIEREN"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ΑΝΤΙΓΡΑΦΗ"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "COPIAR"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KOPIOI"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "COPIER"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "העתק"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नकल"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KOPIRAJ"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MÁSOLÁS"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SALIN"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "COPIA"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コピー"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SALIN"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KOPIER"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KOPIËREN"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KOPIUJ"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "COPIAR"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "COPIAZĂ"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "КОПИРОВАТЬ"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KOPIROVAŤ"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KOPIRAJ"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KOPIERA"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "คัดลอก"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KOPYALA"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "КОПІЮВАТИ"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SAO CHÉP"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "复制"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "複製"
+          }
+        }
+      }
+    },
     "COST OF A NIGHT": {
       "localizations": {
         "ar": {
@@ -20209,7 +21214,208 @@
         }
       }
     },
-    "CREATE THE WITNESS LINK": {},
+    "CREATE THE WITNESS LINK": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أنشئ رابط الشاهد"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CREA L'ENLLAÇ TESTIMONI"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VYTVOŘIT ODKAZ SVĚDKA"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OPRET VIDNELINKET"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ZEUGEN-LINK ERSTELLEN"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ΔΗΜΙΟΥΡΓΙΑ ΣΥΝΔΕΣΜΟΥ ΜΑΡΤΥΡΑ"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CREAR EL ENLACE TESTIGO"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LUO TODISTAJALINKKI"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CRÉER LE LIEN TÉMOIN"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "צור את קישור העד"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "गवाह लिंक बनाओ"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "STVORI POVEZNICU SVJEDOKA"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TANÚLINK LÉTREHOZÁSA"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BUAT TAUTAN SAKSI"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CREA IL LINK TESTIMONE"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "証人リンクを作る"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "증인 링크 만들기"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CIPTA PAUTAN SAKSI"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LAG VITNELENKEN"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GETUIGENLINK MAKEN"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "UTWÓRZ LINK ŚWIADKA"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CRIAR O LINK TESTEMUNHO"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CREEAZĂ LINKUL MARTOR"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СОЗДАТЬ ССЫЛКУ СВИДЕТЕЛЯ"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VYTVORIŤ ODKAZ SVEDKA"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "USTVARI PRIČEVO POVEZAVO"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SKAPA VITTNESLÄNKEN"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สร้างลิงก์พยาน"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TANIK LİNKİNİ OLUŞTUR"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СТВОРИТИ ПОСИЛАННЯ СВІДКА"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TẠO LIÊN KẾT CHỨNG KIẾN"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "创建见证链接"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "建立見證連結"
+          }
+        }
+      }
+    },
     "Casino and betting apps you chose in Apple's picker stay behind the shield. Apple keeps your choices private — 0bet never learns which ones they are.": {
       "localizations": {
         "ar": {
@@ -20614,7 +21820,208 @@
         }
       }
     },
-    "Choose one person you trust. They get one link — no app, no account — and see a live page: your clean day, your shields, your last pulse.\n\nIf the protection dies, the pulse falls silent. Silence is the message. That is the moment they promised to care about.": {},
+    "Choose one person you trust. They get one link — no app, no account — and see a live page: your clean day, your shields, your last pulse.\n\nIf the protection dies, the pulse falls silent. Silence is the message. That is the moment they promised to care about.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر شخصًا واحدًا تثق به. يحصل على رابط واحد — بلا تطبيق، بلا حساب — ويرى صفحة حيّة: يومك النظيف، دروعك، نبضك الأخير.\n\nإذا ماتت الحماية، يصمت النبض. الصمت هو الرسالة. تلك هي اللحظة التي وعد أن يهتم بها."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tria una persona en qui confies. Rep un enllaç — sense app, sense compte — i veu una pàgina viva: el teu dia net, els teus escuts, el teu últim pols.\n\nSi la protecció mor, el pols calla. El silenci és el missatge. Aquest és el moment pel qual va prometre cuidar."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vyber jednoho člověka, kterému věříš. Dostane jeden odkaz — bez aplikace, bez účtu — a uvidí živou stránku: tvůj čistý den, tvoje štíty, tvůj poslední puls.\n\nKdyž ochrana zemře, puls zmlkne. Ticho je zpráva. To je ten moment, o který slíbila pečovat."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vælg én person, du stoler på. De får ét link — ingen app, ingen konto — og ser en levende side: din rene dag, dine skjolde, din sidste puls.\n\nHvis beskyttelsen dør, tier pulsen. Stilheden er beskeden. Det er det øjeblik, de lovede at bekymre sig om."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle einen Menschen, dem du vertraust. Er bekommt einen Link — keine App, kein Konto — und sieht eine lebendige Seite: deinen sauberen Tag, deine Schilde, deinen letzten Puls.\n\nWenn der Schutz stirbt, verstummt der Puls. Das Schweigen ist die Nachricht. Das ist der Moment, für den er versprochen hat da zu sein."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διάλεξε έναν άνθρωπο που εμπιστεύεσαι. Παίρνει έναν σύνδεσμο — χωρίς εφαρμογή, χωρίς λογαριασμό — και βλέπει μια ζωντανή σελίδα: την καθαρή σου μέρα, τις ασπίδες σου, τον τελευταίο σου παλμό.\n\nΑν η προστασία πεθάνει, ο παλμός σωπαίνει. Η σιωπή είναι το μήνυμα. Αυτή είναι η στιγμή που υποσχέθηκε να νοιαστεί."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige a una persona en la que confíes. Recibe un enlace — sin app, sin cuenta — y ve una página viva: tu día limpio, tus escudos, tu último pulso.\n\nSi la protección muere, el pulso calla. El silencio es el mensaje. Ese es el momento por el que prometió cuidar."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valitse yksi henkilö, johon luotat. Hän saa yhden linkin — ei sovellusta, ei tiliä — ja näkee elävän sivun: puhtaan päiväsi, kilpesi, viimeisen pulssisi.\n\nJos suoja kuolee, pulssi vaikenee. Hiljaisuus on viesti. Se on se hetki, josta hän lupasi välittää."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisis une personne en qui tu as confiance. Elle reçoit un lien — sans app, sans compte — et voit une page vivante : ton jour propre, tes boucliers, ton dernier pouls.\n\nSi la protection meurt, le pouls se tait. Le silence est le message. C'est le moment pour lequel elle a promis de veiller."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "בחר אדם אחד שאתה סומך עליו. הוא מקבל קישור אחד — בלי אפליקציה, בלי חשבון — ורואה עמוד חי: היום הנקי שלך, המגנים שלך, הדופק האחרון שלך.\n\nאם ההגנה מתה, הדופק שותק. השקט הוא המסר. זהו הרגע שהוא הבטיח לדאוג לו."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एक ऐसे इंसान को चुनो जिस पर भरोसा हो। उसे एक लिंक मिलता है — न ऐप, न अकाउंट — और वह एक जीवंत पेज देखता है: तुम्हारा साफ़ दिन, तुम्हारे ढाल, तुम्हारी आखिरी नब्ज़।\n\nअगर सुरक्षा मर जाए, नब्ज़ खामोश हो जाती है। खामोशी ही संदेश है। यही वो पल है जिसका ख्याल रखने का वादा उसने किया था।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odaberi jednu osobu kojoj vjeruješ. Dobit će jednu poveznicu — bez aplikacije, bez računa — i vidjet će živu stranicu: tvoj čisti dan, tvoje štitove, tvoj zadnji puls.\n\nAko zaštita umre, puls će zašutjeti. Tišina je poruka. To je onaj trenutak za koji je obećala da će biti tu."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Válassz egy embert, akiben bízol. Kap egy linket — app nélkül, fiók nélkül — és egy élő oldalt lát: a tiszta napodat, a pajzsjaidat, az utolsó pulzusodat.\n\nHa a védelem meghal, a pulzus elhallgat. A csend az üzenet. Ez az a pillanat, amiről megígérte, hogy törődni fog vele."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih satu orang yang kamu percaya. Mereka menerima satu tautan — tanpa aplikasi, tanpa akun — dan melihat halaman hidup: hari bersihmu, perisaimu, denyut terakhirmu.\n\nJika perlindungan mati, denyut terdiam. Hening adalah pesannya. Itulah momen yang mereka janjikan untuk peduli."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli una persona di cui ti fidi. Riceve un link — niente app, niente account — e vede una pagina viva: il tuo giorno pulito, i tuoi scudi, il tuo ultimo polso.\n\nSe la protezione muore, il polso tace. Il silenzio è il messaggio. Quello è il momento per cui ha promesso di esserci."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "信頼できる人をひとり選ぶ。その人はリンクをひとつ受け取る——アプリもアカウントもいらない——そして生きたページを見る: あなたのクリーンな日、あなたの盾、あなたの最後の鼓動。\n\n守りが死ねば、鼓動は黙る。沈黙こそがメッセージ。それは、その人が気にかけると約束した瞬間だ。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "믿을 수 있는 사람 한 명을 골라. 그 사람은 링크 하나를 받아 — 앱도, 계정도 없이 — 살아있는 페이지를 봐: 너의 깨끗한 하루, 너의 방패, 너의 마지막 맥박.\n\n보호가 죽으면 맥박은 침묵해. 침묵이 바로 메시지야. 그것이 바로 그 사람이 마음 쓰기로 약속한 순간이야."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih seorang yang anda percaya. Mereka menerima satu pautan — tanpa apl, tanpa akaun — dan melihat halaman hidup: hari bersih anda, perisai anda, denyut terakhir anda.\n\nJika perlindungan mati, denyut berdiam. Senyap itulah mesejnya. Itulah detik yang mereka janjikan untuk ambil berat."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velg én person du stoler på. De får én lenke — ingen app, ingen konto — og ser en levende side: den rene dagen din, skjoldene dine, den siste pulsen din.\n\nHvis vernet dør, tier pulsen. Stillheten er budskapet. Det er øyeblikket de lovet å bry seg om."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kies één persoon die je vertrouwt. Die krijgt één link — geen app, geen account — en ziet een levende pagina: je schone dag, je schilden, je laatste puls.\n\nAls de bescherming sterft, zwijgt de puls. De stilte is de boodschap. Dat is het moment waarvan ze beloofde er te zijn."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz jedną osobę, której ufasz. Dostanie jeden link — bez aplikacji, bez konta — i zobaczy żywą stronę: twój czysty dzień, twoje tarcze, twój ostatni puls.\n\nJeśli ochrona umrze, puls zamilknie. Cisza jest wiadomością. To ten moment, o który obiecała dbać."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escolhe uma pessoa em quem confias. Ela recebe um link — sem app, sem conta — e vê uma página viva: o teu dia limpo, os teus escudos, o teu último pulso.\n\nSe a proteção morrer, o pulso cala-se. O silêncio é a mensagem. Esse é o momento que ela prometeu guardar."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alege o persoană în care ai încredere. Primește un link — fără aplicație, fără cont — și vede o pagină vie: ziua ta curată, scuturile tale, ultima ta pulsație.\n\nDacă protecția moare, pulsația tace. Liniștea este mesajul. Acela este momentul pentru care a promis să fie acolo."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выбери одного человека, которому доверяешь. Он получит одну ссылку — без приложения, без аккаунта — и увидит живую страницу: твой чистый день, твои щиты, твой последний пульс.\n\nЕсли защита умрёт, пульс замолчит. Молчание и есть сообщение. Это тот самый момент, о котором он обещал заботиться."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vyber jedného človeka, ktorému veríš. Dostane jeden odkaz — bez aplikácie, bez účtu — a uvidí živú stránku: tvoj čistý deň, tvoje štíty, tvoj posledný pulz.\n\nAk ochrana zomrie, pulz stíchne. Ticho je správa. To je ten moment, o ktorý sľúbila starať sa."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izberi eno osebo, ki ji zaupaš. Dobi eno povezavo — brez aplikacije, brez računa — in vidi živo stran: tvoj čisti dan, tvoje ščite, tvoj zadnji utrip.\n\nČe zaščita umre, utrip umolkne. Tišina je sporočilo. To je tisti trenutek, za katerega je obljubila, da bo skrbela."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Välj en person du litar på. De får en länk — ingen app, inget konto — och ser en levande sida: din rena dag, dina sköldar, din sista puls.\n\nOm skyddet dör tystnar pulsen. Tystnaden är meddelandet. Det är ögonblicket de lovat att bry sig om."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เลือกคนที่คุณไว้ใจหนึ่งคน เขาจะได้รับลิงก์เดียว — ไม่ต้องมีแอป ไม่ต้องมีบัญชี — และเห็นหน้าเว็บที่มีชีวิต: วันที่สะอาดของคุณ โล่ของคุณ ชีพจรล่าสุดของคุณ\n\nถ้าการป้องกันตาย ชีพจรจะเงียบ ความเงียบคือสาร นั่นคือช่วงเวลาที่เขาสัญญาว่าจะใส่ใจ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Güvendiğin bir kişi seç. Bir link alıyor — uygulama yok, hesap yok — ve canlı bir sayfa görüyor: temiz günün, kalkanların, son nabzın.\n\nKoruma ölürse nabız susar. Sessizlik mesajdır. Bu, onun önemseyeceğine söz verdiği andır."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обери одну людину, якій довіряєш. Вона отримає одне посилання — без застосунку, без акаунта — і побачить живу сторінку: твій чистий день, твої щити, твій останній пульс.\n\nЯкщо захист помре, пульс замовкне. Мовчання і є повідомлення. Це той самий момент, про який вона обіцяла піклуватися."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn một người bạn tin tưởng. Họ nhận một liên kết — không app, không tài khoản — và thấy một trang sống: ngày sạch của bạn, các lá chắn của bạn, nhịp cuối của bạn.\n\nNếu sự bảo vệ chết, nhịp im lặng. Sự im lặng chính là thông điệp. Đó là khoảnh khắc họ đã hứa sẽ quan tâm."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选一个你信任的人。他收到一个链接——不用装应用，不用注册——就能看到一张活着的页面：你清醒的日子、你的护盾、你最后一次脉搏。\n\n如果保护死了，脉搏就沉默。沉默本身就是讯息。那一刻，正是他答应过要在意的时刻。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選一個你信任的人。他收到一個連結——不用裝應用程式，不用註冊——就能看到一頁活著的頁面：你清醒的日子、你的護盾、你最後一次脈搏。\n\n如果保護死了，脈搏就沉默。沉默本身就是訊息。那一刻，正是他答應過要在意的時刻。"
+          }
+        }
+      }
+    },
     "Choose your bet.": {
       "localizations": {
         "ar": {
@@ -31728,7 +33135,208 @@
         }
       }
     },
-    "FOR WHEN THE PAGE ENDED UP WITH THE WRONG PERSON. THE OLD LINK TURNS INTO NOTHING, INSTANTLY.": {},
+    "FOR WHEN THE PAGE ENDED UP WITH THE WRONG PERSON. THE OLD LINK TURNS INTO NOTHING, INSTANTLY.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لحين وصول الصفحة إلى الشخص الخطأ. الرابط القديم يصبح لا شيء، فورًا."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PER QUAN LA PÀGINA HA ARRIBAT A LA PERSONA EQUIVOCADA. L'ENLLAÇ VELL ES FA RES, A L'INSTANT."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRO PŘÍPAD, ŽE STRÁNKA SKONČILA U ŠPATNÉHO ČLOVĚKA. STARÝ ODKAZ SE MĚNÍ V NIC, OKAMŽITĚ."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TIL NÅR SIDEN ENDTE HOS DEN FORKERTE PERSON. DET GAMLE LINK BLIVER TIL INTET, MED DET SAMME."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FÜR DEN FALL, DASS DIE SEITE BEIM FALSCHEN MENSCHEN LANDETE. DER ALTE LINK WIRD ZU NICHTS, SOFORT."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ΓΙΑ ΟΤΑΝ Η ΣΕΛΙΔΑ ΚΑΤΕΛΗΞΕ ΣΕ ΛΑΘΟΣ ΑΝΘΡΩΠΟ. Ο ΠΑΛΙΟΣ ΣΥΝΔΕΣΜΟΣ ΓΙΝΕΤΑΙ ΤΙΠΟΤΑ, ΑΜΕΣΩΣ."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PARA CUANDO LA PÁGINA ACABÓ EN LA PERSONA EQUIVOCADA. EL ENLACE VIEJO SE VUELVE NADA, AL INSTANTE."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SIKSI KUN SIVU PÄÄTYI VÄÄRÄLLE HENKILÖLLE. VANHA LINKKI MUUTTUU EI-MIKÄÄN, VÄLITTÖMÄSTI."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "POUR QUAND LA PAGE A ATTERRI CHEZ LA MAUVAISE PERSONNE. L'ANCIEN LIEN DEVIENT RIEN, INSTANTANÉMENT."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לכשהעמוד הגיע לאדם הלא נכון. הקישור הישן הופך לכלום, מיד."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "उस वक्त के लिए जब पेज गलत इंसान के पास पहुँच गया हो। पुराना लिंक कुछ नहीं बन जाता, तुरंत।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ZA KAD STRANICA ZAVRŠI U KRIVE OSOBE. STARA POVEZNICA POSTAJE NIŠTA, ODMAH."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ARRA AZ ESETRE, HA AZ OLDAL ROSSZ EMBERHEZ KERÜLT. A RÉGI LINK SEMMIVÉ VÁLIK, AZONNAL."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "UNTUK SAAT HALAMAN BERAKHIR DI ORANG YANG SALAH. TAUTAN LAMA MENJADI TIADA, SEKETIKA."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PER QUANDO LA PAGINA È FINITA ALLA PERSONA SBAGLIATA. IL VECCHIO LINK DIVENTA NIENTE, ALL'ISTANTE."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ページが間違った相手の手に渡ってしまった時のために。古いリンクは一瞬で無になる。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "페이지가 잘못된 사람에게 간 경우를 위해. 예전 링크는 즉시 무가 된다."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "UNTUK BILA HALAMAN TERJATUH KE ORANG YANG SALAH. PAUTAN LAMA MENJADI TIADA, SEERTI."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FOR NÅR SIDEN ENDTE HOS FEIL PERSON. DEN GAMLE LENKEN BLIR TIL INGENTING, UMIDDELBART."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VOOR ALS DE PAGINA BIJ DE VERKEERDE PERSOON TERECHTKWAM. DE OUDE LINK WORDT NIETS, METEEN."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NA WYPADEK GDYBY STRONA TRAFIŁA NIE DO TEJ OSOBY. STARY LINK ZAMIENIA SIĘ W NIC, NATYCHMIAST."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PARA QUANDO A PÁGINA FOI PARAR À PESSOA ERRADA. O LINK VELHO TORNA-SE NADA, INSTANTANEAMENTE."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PENTRU CÂND PAGINA A AJUNS LA PERSOANA GREȘITĂ. LINKUL VECHI DEVINE NIMIC, INSTANT."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "НА СЛУЧАЙ, ЕСЛИ СТРАНИЦА ПОПАЛА НЕ К ТОМУ ЧЕЛОВЕКУ. СТАРАЯ ССЫЛКА ПРЕВРАЩАЕТСЯ В НИЧТО, МГНОВЕННО."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRE PRÍPAD, ŽE STRÁNKA SKONČILA PRI ZLOM ČLOVEKU. STARÝ ODKAZ SA MENÍ NA NIČ, OKAMŽITE."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ZA KO STRAN KONČA PRI NAPAČNI OSEBI. STARA POVEZAVA POSTANE NIČ, TAKOJ."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FÖR NÄR SIDAN HAMNADE HOS FEL PERSON. DEN GAMLA LÄNKEN BLIR TILL INGENTING, ÖGONBLICKLIGEN."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เผื่อเมื่อหน้าเว็บไปถึงคนผิด ลิงก์เก่าจะกลายเป็นความว่างเปล่า ทันที"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SAYFA YANLIŞ KİŞİYE ULAŞTIĞINDA DİYE. ESKİ LİNK HİÇBİR ŞEYE DÖNÜŞÜR, ANINDA."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "НА ВИПАДОК, ЯКЩО СТОРІНКА ПОТРАПИЛА НЕ ДО ТІЄї ЛЮДИНИ. СТАРЕ ПОСИЛАННЯ ПЕРЕТВОРЮЄТЬСЯ НА НІЩО, МИТТЄВО."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CHO KHI TRANG RƠI VÀO NHẦM NGƯỜI. LIÊN KẾT CŨ BIẾN THÀNH HƯ KHÔNG, NGAY LẬP TỨC."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "以防页面落入了错误的人手里。旧链接立刻化为乌有。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "以防頁面落入了錯誤的人手中。舊連結立刻化為烏有。"
+          }
+        }
+      }
+    },
     "FREE FOREVER": {
       "localizations": {
         "ar": {
@@ -41833,7 +43441,208 @@
         }
       }
     },
-    "LAST PULSE SENT": {},
+    "LAST PULSE SENT": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آخر نبضة أُرسلت"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ÚLTIM POLS ENVIAT"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "POSLEDNÍ PULS ODESLÁN"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SIDSTE PULS SENDT"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LETZTER PULS GESENDET"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ΤΕΛΕΥΤΑΙΟΣ ΠΑΛΜΟΣ ΕΣΤΑΛΗ"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ÚLTIMO PULSO ENVIADO"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VIIMEIN PULSSI LÄHETETTY"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DERNIER PULS ENVOYÉ"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הדופק האחרון נשלח"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आखिरी नब्ज़ भेजी गई"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ZADNJI PULS POSLAN"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "UTOLSÓ PULZUS ELKÜLDVE"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DENYUT TERAKHIR TERKIRIM"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ULTIMO POLSO INVIATO"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最後に送られた鼓動"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "마지막 맥박 보냄"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DENYUT TERAKHIR DIHANTAR"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SISTE PULS SENDT"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LAATSTE PULS VERZONDEN"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OSTATNI PULS WYSŁANY"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ÚLTIMO PULSO ENVIADO"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ULTIMA PULSAȚIE TRIMISĂ"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПОСЛЕДНИЙ ПУЛЬС ОТПРАВЛЕН"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "POSLEDNÝ PULZ ODOSLANÝ"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ZADNJI UTRIP POSLAN"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SENASTE PULS SKICKAD"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ชีพจรล่าสุดที่ส่ง"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SON NABIZ GÖNDERİLDİ"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ОСТАННІЙ ПУЛЬС НАДІСЛАНО"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NHỊP CUỐI ĐÃ GỬI"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次脉搏发送"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次脈搏傳送"
+          }
+        }
+      }
+    },
     "LEFT OF THE $400": {
       "localizations": {
         "ar": {
@@ -44662,7 +46471,208 @@
         }
       }
     },
-    "MOM IS WATCHING": {},
+    "MOM IS WATCHING": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ماما تراقب"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LA MARE MIRA"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MÁMA SE DÍVÁ"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MOR SER MED"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MAMA SCHAUT ZU"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η ΜΑΜΑ ΚΟΙΤΑΖΕΙ"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MAMÁ ESTÁ MIRANDO"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ÄITI KATSOO"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MAMAN REGARDE"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "אמא צופה"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "माँ देख रही है"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MAMA GLEDA"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ANYA NÉZI"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MAMA SEDANG MENONTON"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LA MAMMA STA GUARDANDO"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "お母さんが見ている"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "엄마가 보고 있어"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MAK SEDANG MEMERHATI"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MAMMA SER PÅ"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MAM KIJKT MEE"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MAMA PATRZY"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A MAMÃ ESTÁ A VER"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MAMA SE UITĂ"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "МАМА СМОТРИТ"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MAMA SA POZERÁ"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MAMA GLEDA"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MAMMA TITTAR"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แม่กำลังดูอยู่"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ANNE İZLİYOR"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "МАМА ДИВИТЬСЯ"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MẸ ĐANG XEM"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "妈妈在看"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "媽媽在看"
+          }
+        }
+      }
+    },
     "MONEY FIRST AID": {
       "localizations": {
         "ar": {
@@ -45673,8 +47683,410 @@
         }
       }
     },
-    "Mom will know.": {},
-    "NEW LINK — THE OLD ONE DIES": {},
+    "Mom will know.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ماما ستعرف."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La mare ho sabrà."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Máma se to dozví."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mor vil vide det."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mama wird es wissen."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η μαμά θα ξέρει."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mamá lo sabrá."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Äiti tulee tietämään."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maman le saura."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "אמא תדע."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "माँ को पता चल जाएगा।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mama će znati."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anya tudni fogja."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mama akan tahu."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La mamma lo saprà."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "お母さんに知られる。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "엄마가 알게 될 거야."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mak akan tahu."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mamma vil vite."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mam zal het weten."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mama będzie wiedzieć."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A mamã vai saber."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mama va ști."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мама будет знать."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mama sa to dozvie."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mama bo vedela."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mamma kommer att veta."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แม่จะรู้"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anne bilecek."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мама знатиме."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mẹ sẽ biết."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "妈妈会知道。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "媽媽會知道。"
+          }
+        }
+      }
+    },
+    "NEW LINK — THE OLD ONE DIES": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رابط جديد — القديم يموت"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ENLLAÇ NOU — EL VELL MOR"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NOVÝ ODKAZ — STARÝ UMÍRÁ"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NYT LINK — DET GAMLE DØR"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NEUER LINK — DER ALTE STIRBT"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ΝΕΟΣ ΣΥΝΔΕΣΜΟΣ — Ο ΠΑΛΙΟΣ ΠΕΘΑΙΝΕΙ"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ENLACE NUEVO — EL VIEJO MUERE"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "UUSI LINKKI — VANHA KUOLEE"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NOUVEAU LIEN — L'ANCIEN MEURT"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "קישור חדש — הישן מת"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नया लिंक — पुराना मर जाता है"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NOVA POVEZNICA — STARA UMIRE"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ÚJ LINK — A RÉGI MEGHAL"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TAUTAN BARU — YANG LAMA MATI"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LINK NUOVO — IL VECCHIO MUORE"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新しいリンク — 古いものは死ぬ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "새 링크 — 예전 것은 죽는다"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PAUTAN BAHARU — YANG LAMA MATI"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NY LENKE — DEN GAMLE DØR"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NIEUWE LINK — DE OUDE STERFT"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NOWY LINK — STARY UMIERA"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LINK NOVO — O VELHO MORRE"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LINK NOU — CEL VECHI MOARE"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "НОВАЯ ССЫЛКА — СТАРАЯ УМИРАЕТ"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NOVÝ ODKAZ — STARÝ UMRIE"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NOVA POVEZAVA — STARA UMRE"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NY LÄNK — DEN GAMLA DÖR"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ลิงก์ใหม่ — อันเก่าตาย"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YENİ LİNK — ESKİSİ ÖLÜR"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "НОВЕ ПОСИЛАННЯ — СТАРЕ ВМИРАЄ"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LIÊN KẾT MỚI — CÁI CŨ CHẾT"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新链接 — 旧链接即死"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新連結 — 舊連結即死"
+          }
+        }
+      }
+    },
     "NEXT CLAUSE": {
       "localizations": {
         "ar": {
@@ -70322,7 +72734,208 @@
         }
       }
     },
-    "SEND THE LINK": {},
+    "SEND THE LINK": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أرسل الرابط"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ENVIA L'ENLLAÇ"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "POSLAT ODKAZ"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SEND LINKET"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LINK SENDEN"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ΑΠΟΣΤΟΛΗ ΣΥΝΔΕΣΜΟΥ"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ENVIAR EL ENLACE"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LÄHETÄ LINKKI"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ENVOYER LE LIEN"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שלח את הקישור"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "लिंक भेजो"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "POŠALJI POVEZNICU"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LINK ELKÜLDÉSE"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KIRIM TAUTAN"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "INVIA IL LINK"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リンクを送る"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "링크 보내기"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HANTAR PAUTAN"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SEND LENKEN"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LINK STUREN"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WYŚLIJ LINK"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ENVIAR O LINK"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TRIMITE LINKUL"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ОТПРАВИТЬ ССЫЛКУ"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "POSLAŤ ODKAZ"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "POŠLJI POVEZAVO"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SKICKA LÄNKEN"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ส่งลิงก์"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LİNKİ GÖNDER"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "НАДІСЛАТИ ПОСИЛАННЯ"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GỬI LIÊN KẾT"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发送链接"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "傳送連結"
+          }
+        }
+      }
+    },
     "SERVER SEED — SEALED UNTIL YOU ASK": {
       "localizations": {
         "ar": {
@@ -83051,7 +85664,208 @@
         }
       }
     },
-    "THE LINK IS THE ONLY KEY. WHOEVER HOLDS IT SEES THE PAGE — SHARE IT WITH EXACTLY ONE PERSON.": {},
+    "THE LINK IS THE ONLY KEY. WHOEVER HOLDS IT SEES THE PAGE — SHARE IT WITH EXACTLY ONE PERSON.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الرابط هو المفتاح الوحيد. من يحمله يرى الصفحة — شاركه مع شخص واحد بالضبط."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'ENLLAÇ ÉS L'ÚNICA CLAU. QUI EL TÉ VEUT LA PÀGINA — COMPARTEIX-LO AMB EXACTAMENT UNA PERSONA."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ODKAZ JE JEDINÝ KLÍČ. KDO HO DRŽÍ, VIDÍ STRÁNKU — SDÍLEJ HO S PŘESNĚ JEDNÍM ČLOVĚKEM."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LINKET ER DEN ENESTE NØGLE. DEN DER HAR DET SER SIDEN — DEL DET MED PRÆCIS ÉN PERSON."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DER LINK IST DER EINZIGE SCHLÜSSEL. WER IHN HÄLT, SIEHT DIE SEITE — TEILE IHN MIT GENAU EINEM MENSCHEN."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ο ΣΥΝΔΕΣΜΟΣ ΕΙΝΑΙ ΤΟ ΜΟΝΟ ΚΛΕΙΔΙ. ΟΠΟΙΟΣ ΤΟΝ ΚΡΑΤΑ ΒΛΕΠΕΙ ΤΗ ΣΕΛΙΔΑ — ΜΟΙΡΑΣΟΥ ΤΟΝ ΜΕ ΑΚΡΙΒΩΣ ΕΝΑΝ ΑΝΘΡΩΠΟ."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EL ENLACE ES LA ÚNICA LLAVE. QUIEN LO TIENE VE LA PÁGINA — COMPÁRTELO CON EXACTAMENTE UNA PERSONA."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LINKKI ON AINOA AVAIN. JOKA KANTAA SITÄ NÄKEE SIVUN — JAA SE TARKALLEEN YHDEN HENKILÖN KANSSA."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LE LIEN EST LA SEULE CLÉ. QUI LE DÉTIENT VOIT LA PAGE — PARTAGE-LE AVEC EXACTEMENT UNE PERSONNE."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הקישור הוא המפתח היחיד. מי שמחזיק בו רואה את העמוד — שתף אותו עם בן אדם אחד בדיוק."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "लिंक ही इकलौती चाबी है। जिसके पास वह है वही पेज देखता है — इसे ठीक एक ही इंसान के साथ बाँटो।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "POVEZNICA JE JEDINI KLJUČ. TKO JE DRŽI VIDI STRANICU — PODIJELI JE S TOČNO JEDNOM OSOBOM."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A LINK AZ EGYETLEN KULCS. AKINÉL VAN, LÁTJA AZ OLDALT — PONTOSAN EGY EMBERREL OSZD MEG."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TAUTAN ADALAH SATU-SATUNYA KUNCI. SIAPA PUN YANG MEMEGANGNYA MELIHAT HALAMAN — BAGIKAN DENGAN TEPAT SATU ORANG."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IL LINK È L'UNICA CHIAVE. CHI LO TIENE VEDE LA PAGINA — CONDIVIDILO CON ESATTAMENTE UNA PERSONA."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リンクは唯一の鍵。持っている人だけがページを見られる——正確にひとりにだけ送ること。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "링크가 유일한 열쇠. 가진 사람만 페이지를 볼 수 있어 — 정확히 한 사람에게만 보내."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PAUTAN ADALAH KUNCI TUNGGAL. SIAPA MEMEGANGNYA MELIHAT HALAMAN — KONGSI DENGAN TEPAT SEORANG."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LENKEN ER DEN ENESTE NØKKELEN. DEN SOM HAR DEN SER SIDEN — DEL DEN MED NØYAKTIG ÉN PERSON."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DE LINK IS DE ENIGE SLEUTEL. WIE HEM HEEFT ZIET DE PAGINA — DEEL HEM MET PRECIES ÉÉN PERSOON."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LINK TO JEDYNY KLUCZ. KTO GO MA, WIDZI STRONĘ — PODZIEL SIĘ NIM Z DOKŁADNIE JEDNĄ OSOBĄ."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O LINK É A ÚNICA CHAVE. QUEM O TEM VÊ A PÁGINA — PARTILHA-O COM EXATAMENTE UMA PESSOA."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LINKUL ESTE SINGURA CHEIE. CINE L ARE VEDE PAGINA — ÎMPARTE-L CU EXACT O PERSOANĂ."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ССЫЛКА — ЕДИНСТВЕННЫЙ КЛЮЧ. КТО ДЕРЖИТ ЕЁ, ТОТ ВИДИТ СТРАНИЦУ — ПОДЕЛИСЬ ЕЮ РОВНО С ОДНИМ ЧЕЛОВЕКОМ."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ODKAZ JE JEDINÝ KĽÚČ. KTO HO DRŽÍ, VIDÍ STRÁNKU — ZDIEĽAJ HO S PRESNE JEDNÝM ČLOVEKOM."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "POVEZAVA JE EDINI KLJUČ. KDO JO DRŽI, VIDI STRAN — DELI JO Z NATANČNO ENO OSEBO."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LÄNKEN ÄR DEN ENDA NYCKELN. DEN SOM HAR DEN SER SIDAN — DELA DEN MED EXAKT EN PERSON."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ลิงก์คือกุญแจเดียว ใครถือมันไว้จะเห็นหน้าเว็บ — แชร์ให้คนเพียงคนเดียวพอดี"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LİNK TEK ANAHTARDIR. KİMDE VARSA SAYFAYI GÖRÜR — TAM BİR KİŞİYLE PAYLAŞ."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ПОСИЛАННЯ — ЄДИНИЙ КЛЮЧ. ХОТО ТРИМАЄ ЙОГО, ТОЙ БАЧИТЬ СТОРІНКУ — ПОДІЛИСЬ НИМ РІВНО З ОДНІЄЮ ЛЮДИНОЮ."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LIÊN KẾT LÀ CHÌA KHÓA DUY NHẤT. AI GIỮ NÓ SẼ THẤY TRANG — CHIA SẺ VỚI ĐÚNG MỘT NGƯỜI."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "链接是唯一的钥匙。谁拿着它谁就能看见页面——只分享给正好一个人。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "連結是唯一的鑰匙。誰拿著它誰就能看見頁面——只分享給正好一個人。"
+          }
+        }
+      }
+    },
     "THE MACHINE": {
       "localizations": {
         "ar": {
@@ -89920,7 +92734,208 @@
         }
       }
     },
-    "THE WITNESS": {},
+    "THE WITNESS": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الشاهد"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EL TESTIMONI"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SVĚDEK"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VIDNET"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DER ZEUGE"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ο ΜΑΡΤΥΡΑΣ"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EL TESTIGO"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TODISTAJA"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LE TÉMOIN"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "העד"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "गवाह"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SVJEDOK"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A TANÚ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SAKSI"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IL TESTIMONE"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "証人"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "증인"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SAKSI"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VITNET"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DE GETUIGE"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ŚWIADEK"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O TESTEMUNHO"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MARTORUL"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СВИДЕТЕЛЬ"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SVEDOK"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRIČA"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VITTNET"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "พยาน"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TANIK"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "СВІДОК"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NGƯỜI CHỨNG KIẾN"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "见证人"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "見證人"
+          }
+        }
+      }
+    },
     "THEIR CUT OF THE LOSSES": {
       "localizations": {
         "ar": {
@@ -97799,7 +100814,208 @@
         }
       }
     },
-    "The day count, the state of the shields, the time of the last pulse. Nothing else. Never your name, never the list of your apps, never anything you type here. The server keeps one row per link and forgets nothing because there is nothing to forget.": {},
+    "The day count, the state of the shields, the time of the last pulse. Nothing else. Never your name, never the list of your apps, never anything you type here. The server keeps one row per link and forgets nothing because there is nothing to forget.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عدّاد الأيام، حالة الدروع، وقت النبض الأخير. لا شيء آخر. أبدًا ليس اسمك، أبدًا ليس قائمة تطبيقاتك، أبدًا ليس ما تكتبه هنا. الخادم يحتفظ بسطر واحد لكل رابط — وليس لديه ما ينساه، لأنه لا يعرف شيئًا."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El compte de dies, l'estat dels escuts, l'hora de l'últim pols. Res més. Mai el teu nom, mai la llista de les teves apps, mai el que escrius aquí. El servidor guarda una fila per enllaç — i no té res a oblidar, perquè no sap res."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Počet dnů, stav štítů, čas posledního pulsu. Nic víc. Nikdy tvé jméno, nikdy seznam tvých aplikací, nikdy to, co tu píšeš. Server drží jeden řádek na odkaz — a nemá co zapomínat, protože nic neví."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dagtællingen, skjoldenes tilstand, tidspunktet for sidste puls. Intet andet. Aldrig dit navn, aldrig listen over dine apps, aldrig det du skriver her. Serveren holder én række per link — og har intet at glemme, for den ved intet."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Tageszahl, der Zustand der Schilde, die Zeit des letzten Pulses. Nichts sonst. Nie dein Name, nie die Liste deiner Apps, nie etwas, das du hier eingibst. Der Server hält eine Zeile pro Link — und hat nichts zu vergessen, weil er nichts weiß."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το μέτρημα των ημερών, η κατάσταση των ασπίδων, η ώρα του τελευταίου παλμού. Τίποτα άλλο. Ποτέ το όνομά σου, ποτέ η λίστα των εφαρμογών σου, ποτέ ό,τι γράφεις εδώ. Ο διακομιστής κρατά μια γραμμή ανά σύνδεσμο — και δεν έχει τίποτα να ξεχάσει, γιατί δεν ξέρει τίποτα."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La cuenta de días, el estado de los escudos, la hora del último pulso. Nada más. Nunca tu nombre, nunca la lista de tus apps, nunca lo que escribes aquí. El servidor guarda una fila por enlace — y no tiene nada que olvidar, porque no sabe nada."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Päivälasku, kilpien tila, viimeisen pulssin aika. Ei mitään muuta. Ei koskaan sinun nimesi, ei koskaan sovellustesi lista, ei koskaan mitä kirjoitat tähän. Palvelin pitää yhden rivin per linkki — eikä sillä ole mitään unohdettavaa, koska se ei tiedä mitään."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le compte de jours, l'état des boucliers, l'heure du dernier pouls. Rien d'autre. Jamais ton nom, jamais la liste de tes apps, jamais ce que tu écris ici. Le serveur garde une ligne par lien — et n'a rien à oublier, parce qu'il ne sait rien."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ספירת הימים, מצב המגנים, זמן הדופק האחרון. שום דבר נוסף. לעולם לא שמך, לעולם לא רשימת האפליקציות שלך, לעולם לא מה שאתה כותב כאן. השרת מחזיק שורה אחת לכל קישור — ואין לו מה לשכוח, כי הוא לא יודע כלום."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "दिनों की गिनती, ढालों की हालत, आखिरी नब्ज़ का समय। बस इतना ही। कभी तुम्हारा नाम नहीं, कभी तुम्हारे ऐप्स की सूची नहीं, कभी जो तुम यहाँ लिखते हो वह नहीं। सर्वर हर लिंक के लिए एक पंक्ति रखता है — और उसे भूलने के लिए कुछ नहीं है, क्योंकि वह कुछ जानता ही नहीं।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Broj dana, stanje štitova, vrijeme zadnjeg pulsa. Ništa drugo. Nikad tvoje ime, nikad popis tvojih aplikacija, nikad ono što ovdje pišeš. Server drži jedan redak po poveznici — i nema što zaboraviti, jer ništa ne zna."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A napok száma, a pajzsok állapota, az utolsó pulzus ideje. Semmi más. Soha a neved, soha az appjaid listája, soha semmi, amit ideírsz. A szerver egy sort tart linkenként — és nincs mit elfelejtenie, mert semmit sem tud."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hitungan hari, keadaan perisai, waktu denyut terakhir. Tidak ada lagi. Tidak pernah namamu, tidak pernah daftar aplikasimu, tidak pernah apa yang kamu ketik di sini. Server menyimpan satu baris per tautan — dan tidak ada yang perlu dilupakan, karena ia tidak tahu apa-apa."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il conteggio dei giorni, lo stato degli scudi, l'ora dell'ultimo polso. Nient'altro. Mai il tuo nome, mai la lista delle tue app, mai ciò che scrivi qui. Il server tiene una riga per link — e non ha nulla da dimenticare, perché non sa nulla."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日数、盾の状態、最後の鼓動の時刻。それだけ。あなたの名前は決して、アプリのリストは決して、ここで打つものは決して。サーバーはリンクごとに一行だけを保持する——忘れるものは何もない、何も知らないのだから。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "날짜 수, 방패의 상태, 마지막 맥박의 시간. 그게 전부. 너의 이름은 결코, 앱 목록은 결코, 여기에 쓰는 것은 결코. 서버는 링크당 한 줄만 보관해 — 잊을 것은 없어, 아무것도 모르니까."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiraan hari, keadaan perisai, masa denyut terakhir. Tiada apa lagi. Tidak sekali nama anda, tidak sekali senarai apl anda, tidak sekali apa yang anda taip di sini. Pelayan menyimpan satu baris setiap pautan — dan tiada apa untuk dilupakan, kerana ia tidak tahu apa-apa."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dagtellingen, skjoldenes tilstand, tidspunktet for siste puls. Ingenting annet. Aldri navnet ditt, aldri listen over appene dine, aldri det du skriver her. Serveren holder én rad per lenke — og har ingenting å glemme, for den vet ingenting."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Het dagen-aantal, de staat van de schilden, de tijd van de laatste puls. Niets anders. Nooit je naam, nooit de lijst van je apps, nooit wat je hier typt. De server houdt één rij per link — en heeft niets te vergeten, want hij weet niets."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liczba dni, stan tarcz, czas ostatniego pulsu. Nic więcej. Nigdy twoje imię, nigdy lista twoich aplikacji, nigdy to, co tu piszesz. Serwer trzyma jeden wiersz na link — i nie ma czego zapominać, bo nic nie wie."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A contagem de dias, o estado dos escudos, a hora do último pulso. Nada mais. Nunca o teu nome, nunca a lista das tuas apps, nunca o que escreves aqui. O servidor guarda uma linha por link — e não tem nada a esquecer, porque não sabe nada."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Numărul de zile, starea scuturilor, ora ultimei pulsații. Nimic altceva. Niciodată numele tău, niciodată lista aplicațiilor tale, niciodată ce scrii aici. Serverul ține un rând per link — și n-are nimic de uitat, pentru că nu știe nimic."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Счёт дней, состояние щитов, время последнего пульса. Ничего больше. Никогда твоё имя, никогда список твоих приложений, никогда то, что ты здесь пишешь. Сервер хранит одну строку на ссылку — и ему нечего забывать, потому что он ничего не знает."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Počet dní, stav štítov, čas posledného pulzu. Nič viac. Nikdy tvoje meno, nikdy zoznam tvojich aplikácií, nikdy to, čo tu píšeš. Server drží jeden riadok na odkaz — a nemá čo zabúdať, pretože nič nevie."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Štetje dni, stanje ščitov, čas zadnjega utripa. Nič drugega. Nikoli tvoje ime, nikoli seznam tvojih aplikacij, nikoli tisto, kar tu pišeš. Strežnik hrani eno vrstico na povezavo — in nima česa pozabiti, ker nič ne ve."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dagräkningen, sköldarnas tillstånd, tiden för sista pulsen. Ingenting annat. Aldrig ditt namn, aldrig listan över dina appar, aldrig det du skriver här. Servern håller en rad per länk — och har inget att glömma, för den vet ingenting."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "จำนวนวัน สถานะของโล่ เวลาของชีพจรล่าสุด เท่านั้น ไม่เคยมีชื่อของคุณ ไม่เคยมีรายชื่อแอปของคุณ ไม่เคยมีสิ่งที่คุณพิมพ์ที่นี่ เซิร์ฟเวอร์เก็บหนึ่งบรรทัดต่อลิงก์ — และไม่มีอะไรให้ลืม เพราะมันไม่รู้อะไรเลย"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gün sayısı, kalkanların durumu, son nabzın zamanı. Başka hiçbir şey. Asla adın değil, asla uygulamalarının listesi değil, asla buraya yazdıkların değil. Sunucu link başına tek satır tutar — ve unutacak hiçbir şeyi yok, çünkü hiçbir şey bilmiyor."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Лічильник днів, стан щитів, час останнього пульсу. Нічого більше. Ніколи твоє імʼя, ніколи список твоїх застосунків, ніколи те, що ти тут пишеш. Сервер зберігає один рядок на посилання — і йому нічого забувати, бо він нічого не знає."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Số ngày, trạng thái các lá chắn, thời điểm nhịp cuối. Không gì khác. Không bao giờ tên bạn, không bao giờ danh sách app của bạn, không bao giờ những gì bạn gõ ở đây. Máy chủ giữ một dòng mỗi liên kết — và không có gì để quên, vì nó không biết gì."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "天数、护盾的状态、最后一次脉搏的时间。仅此而已。绝不是你的名字，绝不是你的应用列表，绝不是你在这里输入的任何内容。服务器每个链接只保存一行——没有什么可遗忘的，因为它一无所知。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "天數、護盾的狀態、最後一次脈搏的時間。僅此而已。絕不是你的名字，絕不是你的應用程式列表，絕不是你在這裡輸入的任何內容。伺服器每個連結只保存一行——沒有什麼可遺忘的，因為它一無所知。"
+          }
+        }
+      }
+    },
     "The day is open.": {
       "localizations": {
         "ar": {
@@ -103860,8 +107076,410 @@
         }
       }
     },
-    "The pulse is on": {},
-    "The pulse is paused": {},
+    "The pulse is on": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "النبض يعمل"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El pols està actiu"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puls je zapnutý"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulsen er slået til"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Puls ist an"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ο παλμός είναι ανοιχτός"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El pulso está activo"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulssi on päällä"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le pouls est actif"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הדופק פועל"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नब्ज़ चालू है"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puls je uključen"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A pulzus be van kapcsolva"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Denyut menyala"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il polso è attivo"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "鼓動はオン"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "맥박 켜짐"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Denyut hidup"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulsen er på"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De puls staat aan"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puls jest włączony"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O pulso está ligado"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulsația este pornită"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пульс включён"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulz je zapnutý"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utrip je vklopljen"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulsen är på"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ชีพจรเปิดอยู่"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nabız açık"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пульс увімкнено"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhịp đang bật"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "脉搏开启"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "脈搏開啟"
+          }
+        }
+      }
+    },
+    "The pulse is paused": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "النبض متوقف مؤقتًا"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El pols està en pausa"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puls je pozastavený"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulsen er sat på pause"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Puls ist pausiert"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ο παλμός είναι σε παύση"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El pulso está en pausa"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulssi on tauolla"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le pouls est en pause"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הדופק מושהה"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नब्ज़ रुकी है"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puls je pauziran"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A pulzus szünetel"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Denyut dijeda"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il polso è in pausa"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "鼓動は一時停止中"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "맥박 일시정지"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Denyut dijeda"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulsen er satt på pause"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De puls is gepauzeerd"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puls jest wstrzymany"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O pulso está em pausa"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulsația este în pauză"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пульс на паузе"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulz je pozastavený"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utrip je v pavzi"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulsen är pausad"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ชีพจรหยุดชั่วคราว"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nabız duraklatıldı"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пульс на паузі"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhịp đang tạm dừng"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "脉搏暂停"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "脈搏暫停"
+          }
+        }
+      }
+    },
     "The reward system recalibrates slowly. Urges fade not because you argue with them but because they starve — and starving takes months. People who make it expect the long arc and don't call week three a failure of the whole project.": {
       "localizations": {
         "ar": {
@@ -117801,7 +121419,208 @@
         }
       }
     },
-    "WHAT LEAVES THE DEVICE": {},
+    "WHAT LEAVES THE DEVICE": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ما الذي يغادر الجهاز"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EL QUE SURT DEL DISPOSITIU"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CO OPUŠTÍ ZAŘÍZENÍ"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HVAD DER FORLADER ENHEDEN"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WAS DAS GERÄT VERLÄSST"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ΤΙ ΦΕΥΓΕΙ ΑΠΟ ΤΗ ΣΥΣΚΕΥΗ"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LO QUE SALE DEL DISPOSITIVO"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MITÄ LÄHTEE LAITTEESTA"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CE QUI QUITTE L'APPAREIL"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מה שיוצא מהמכשיר"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "जो डिवाइस से बाहर जाता है"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ŠTO NAPUŠTA UREĐAJ"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AMI ELHAGYJA A KÉSZÜLÉKET"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YANG KELUAR DARI PERANGKAT"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "COSA LASCIA IL DISPOSITIVO"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "デバイスを出ていくもの"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기기를 떠나는 것"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "APA YANG KELUAR DARI PERANTI"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HVA SOM FORLATER ENHETEN"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WAT HET APPARAAT VERLAAT"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CO OPUSZCZA URZĄDZENIE"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O QUE SAI DO DISPOSITIVO"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CE PLEACĂ DE PE DISPOZITIV"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЧТО ПОКИДАЕТ УСТРОЙСТВО"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ČO OPUŠŤA ZARIADENIE"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KAR ZAPUSTI NAPRAVO"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VAD SOM LÄMNAR ENHETEN"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สิ่งที่ออกจากอุปกรณ์"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CİHAZDAN ÇIKAN ŞEY"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ЩО ПОКИДАЄ ПРИСТРІЙ"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ĐIỀU RỜI KHỎI THIẾT BỊ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "什么离开了设备"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "什麼離開了裝置"
+          }
+        }
+      }
+    },
     "WHAT NOBODY CAN BLOCK — SAID FIRST: ANOTHER PHONE · A VPN WE DON'T KNOW · A FULL RESET. THE LIST GROWS EVERY DAY — THE SHIELD RENEWS ITSELF WHEN IT DOES.": {
       "localizations": {
         "ar": {
@@ -145073,7 +148892,208 @@
         }
       }
     },
-    "just now": {},
+    "just now": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الآن توًّا"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "just ara"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "právě teď"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "lige nu"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gerade eben"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "μόλις τώρα"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "justo ahora"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "juuri nyt"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "à l'instant"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ממש עכשיו"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अभी-अभी"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "upravo sad"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "épp most"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "baru saja"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "proprio ora"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "たった今"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "방금"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "baru sahaja"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "akkurat nå"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "zojuist"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "przed chwilą"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "agora mesmo"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "chiar acum"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "только что"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "práve teraz"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pravkar"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "just nu"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เมื่อกี้"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "az önce"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "щойно"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "vừa xong"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刚刚"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "剛剛"
+          }
+        }
+      }
+    },
     "kept — and filmed": {
       "localizations": {
         "ar": {
@@ -147094,7 +151114,208 @@
         }
       }
     },
-    "never yet": {},
+    "never yet": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يحدث بعد"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mai encara"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ještě nikdy"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "aldrig endnu"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "noch nie"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ποτέ ακόμα"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "nunca aún"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ei vielä koskaan"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "jamais encore"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "עדיין לא"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अभी तक कभी नहीं"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "još nikad"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "még soha"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "belum pernah"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mai ancora"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まだ一度も"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아직 없음"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "belum pernah"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "aldri ennå"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "nog nooit"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "jeszcze nigdy"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "nunca ainda"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "niciodată încă"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ещё ни разу"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ešte nikdy"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "še nikoli"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "aldrig än"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ยังไม่เคย"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "henüz hiç"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ще жодного разу"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "chưa bao giờ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "还没有过"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "還沒有過"
+          }
+        }
+      }
+    },
     "night hours, fatigue, the engineered state": {
       "localizations": {
         "ar": {
