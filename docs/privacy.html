@@ -15,14 +15,25 @@
 </head>
 <body>
 <p class="mono">0bet — privacy policy</p>
-<h1>Nothing leaves the phone.</h1>
-<p>0bet is a privacy-first instrument. This is not a policy of careful wording — it is the architecture of the app: there is no server of ours, no account, no analytics, no crash reporter, no advertising identifier, nothing to collect with.</p>
+<h1>Nothing leaves the phone. Almost.</h1>
+<p>0bet is a privacy-first instrument. This is not a policy of careful wording — it is the architecture of the app: no account, no analytics, no crash reporter, no advertising identifier, nothing to collect with. There is exactly one exception, and it is optional, off by default, and printed below in full.</p>
 
 <h2>What the app stores</h2>
-<p>Your pledge, your counts, your lab progress and the shield state live only on your device, in its local storage and its App Group container shared with the app's own widget and blocker extension. They never leave the phone because there is nowhere for them to go.</p>
+<p>Your pledge, your counts, your lab progress and the shield state live only on your device, in its local storage and its App Group container shared with the app's own widget and blocker extension.</p>
+
+<h2>The witness pulse — the one exception, off by default</h2>
+<p>If you choose to connect a witness, the phone sends a small heartbeat to our server (0bet.mom, open source — the exact code is in the repository) so that one person you trust can see whether your protection is still alive. The heartbeat carries nothing but:</p>
+<ul>
+<li>a random token generated on your phone — not your name, not your email, not your device identifier;</li>
+<li>the count of your clean days;</li>
+<li>the state of your shields (on/off);</li>
+<li>whether you did the morning ritual today;</li>
+<li>optionally, the label you typed yourself, and the timestamps of your lock and your last setback.</li>
+</ul>
+<p>That is the entire payload — you can read it in <code>Shared/Support/WitnessBeat.swift</code>. The server keeps the latest heartbeats so the witness page can render; it stores no name, no contacts, no device identifiers, and it cannot know whose phone is beating. Switching the witness off stops the beats; regenerating the link burns the old token forever. We never see, store, or want the person behind the number.</p>
 
 <h2>What the app never does</h2>
-<p>No accounts. No analytics or tracking of any kind. No advertising. No sale or sharing of data — there is no data to sell. No crash-reporting service. No push server: notifications are scheduled locally on the device itself.</p>
+<p>No accounts. No analytics or tracking of any kind. No advertising. No sale or sharing of data — there is nothing to sell. No crash-reporting service. No push server: notifications are scheduled locally on the device itself. The witness pulse is never used for tracking and is never linked to your identity — there is no identity to link it to.</p>
 
 <h2>The DNS profile, honestly</h2>
 <p>The optional encrypted-DNS profile points the phone at ControlD's resolver, which pledges no logging — a third party carries the lookups until our own resolver ships. The profile is optional, the choice is yours, and the tradeoff is printed inside the app before you install it.</p>
