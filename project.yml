@@ -56,6 +56,8 @@ targets:
         embed: true
       - target: zerobet-widget
         embed: true
+      - target: zerobet-pulse
+        embed: true
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: app.zerobet.ios
@@ -119,6 +121,34 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: app.zerobet.ios.widget
+
+  zerobet-pulse:
+    type: app-extension
+    platform: iOS
+    productName: ZerobetPulse
+    sources:
+      - path: WitnessPulse
+        excludes:
+          - "Info.plist"
+      - path: Shared/Support/WitnessBeat.swift
+    info:
+      path: WitnessPulse/Info.plist
+      properties:
+        CFBundleDisplayName: 0bet
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.deviceactivity.monitor-extension
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).PulseMonitor
+    entitlements:
+      path: WitnessPulse/pulse.entitlements
+      properties:
+        com.apple.developer.family-controls: true
+        com.apple.security.application-groups:
+          - group.app.zerobet.shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.zerobet.ios.pulse
 
   zerobet-mac:
     type: application

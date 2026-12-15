@@ -14,6 +14,7 @@
 		09F50EE1E43DCE40D93B6A27 /* XrayWinnerCurseScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AFA24116F6D215CC546270F /* XrayWinnerCurseScreen.swift */; };
 		0A36082C6CF0FE31CB37D7C7 /* OnboardingScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 448AE408A429332A12C25987 /* OnboardingScreen.swift */; };
 		0A76589563AD325ECE846AA8 /* casino-domains.txt in Resources */ = {isa = PBXBuildFile; fileRef = D17CE670541265FB51021704 /* casino-domains.txt */; };
+		0B7011754F563B80E6E3701B /* WitnessScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 263BE41119E6012701036FA6 /* WitnessScreen.swift */; };
 		0C7708F168A89CCC9DACF18F /* XrayAuditScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1950C6848E4730CE6C00BAEF /* XrayAuditScreen.swift */; };
 		0DA4562B76AE3B5C1044F334 /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 732A26A8B9B58A7084FB6648 /* OFL.txt */; };
 		0ECE9E0BD9368221C1F9B4CB /* JetBrainsMono-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 27828F964D07B436B495CF8E /* JetBrainsMono-Regular.ttf */; };
@@ -34,10 +35,13 @@
 		2BD833E2AFF8E6040DEC2BDD /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 732A26A8B9B58A7084FB6648 /* OFL.txt */; };
 		2C4C81D6882D75D5DA032176 /* FONTS.md in Resources */ = {isa = PBXBuildFile; fileRef = 9C4742CB4CF9A58CBECC5181 /* FONTS.md */; };
 		2CA35B75DA3B409FA86C826E /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 1870FA47A6C94BE50600B641 /* Localizable.xcstrings */; };
+		2D0F7B2186E94349C1128C41 /* PulseSchedule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25E4FD92440AB01E090B8D4C /* PulseSchedule.swift */; };
+		2EBE7BC0BE021E57181B8DE0 /* WitnessStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FA9272BFC68BC96B7CFE554 /* WitnessStore.swift */; };
 		3129EFAB4D72290BA7F82224 /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 732A26A8B9B58A7084FB6648 /* OFL.txt */; };
 		313F0EF07C24086F51D959FF /* XrayRelapseScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0A3FC60B7A23B188ED282A /* XrayRelapseScreen.swift */; };
 		31AAC713C98D2724CDEE7680 /* XrayVariableRatioScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD5D7CCB2A42DCDC3843F21 /* XrayVariableRatioScreen.swift */; };
 		34FD29289D23335295C5DE94 /* XrayTargetingScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A477086BF29650767B420DD1 /* XrayTargetingScreen.swift */; };
+		35F3388BB60707A59D273BCD /* ZerobetPulse.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 19A8639D1C945084A498B275 /* ZerobetPulse.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		379296DEC99928017ADB5C75 /* MonteCarlo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CA6F62B14F22C3A7C17B677 /* MonteCarlo.swift */; };
 		379C2B02E5E1FA43F75A4927 /* XrayOffshoreScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84F9853A62266665B9511209 /* XrayOffshoreScreen.swift */; };
 		396A86ECA255F40F29B3F6D1 /* DNSShield.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0F9F235B2BBF47E67AB11E /* DNSShield.swift */; };
@@ -58,11 +62,13 @@
 		4979203E58AF74151D9315D0 /* XraySpeedScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3452F93B15B2E2C21086D56D /* XraySpeedScreen.swift */; };
 		4B79B5841D34D03778965386 /* JetBrainsMono-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EE403B8E4F254A39A533DFBD /* JetBrainsMono-Bold.ttf */; };
 		4C66E9D2C64DCE700F066F57 /* InkFont.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75C2004F025A3D9DEBB15918 /* InkFont.swift */; };
+		4D44971F010B60E21939AE3F /* PulseMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11F41EB6369AD0BAE4C3975F /* PulseMonitor.swift */; };
 		4E2636CC89F9AE664BF37E4C /* SafariBlocker.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 5723C02E74081D4B943CDF18 /* SafariBlocker.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		50BBC0F2AA5A856D84B9828A /* TurnoverTrapScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B2A9AF513F39890BC460DED /* TurnoverTrapScreen.swift */; };
 		537452E25EED99145F25DB34 /* ProvablyFairScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACD82B5DE0D447D596E9F38D /* ProvablyFairScreen.swift */; };
 		55407462D658313235564F05 /* Course.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30E311B4F774BA2F2DC0C393 /* Course.swift */; };
 		56104BB870E950C2DE58C550 /* XrayChaseScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6FC225826844AC6E044D72B /* XrayChaseScreen.swift */; };
+		5660404B045140C323EF7FD4 /* WitnessStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FA9272BFC68BC96B7CFE554 /* WitnessStore.swift */; };
 		5721CDE04959D45B6658E41C /* ProvablyFairScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACD82B5DE0D447D596E9F38D /* ProvablyFairScreen.swift */; };
 		59A74E8197D7A28BE25E9B07 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 1870FA47A6C94BE50600B641 /* Localizable.xcstrings */; };
 		5C3234796D72A45BA9B7A485 /* HelpScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B9D9A8D4A628EF688163C31 /* HelpScreen.swift */; };
@@ -88,10 +94,12 @@
 		77F8E5A39EE207798F43DD77 /* JetBrainsMono-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 27828F964D07B436B495CF8E /* JetBrainsMono-Regular.ttf */; };
 		7909E0EBF92F4D993C08272E /* MedeoSans-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B8B6AF6C7277F662CA123FA8 /* MedeoSans-Variable.ttf */; };
 		7D168A40C2C0BD4F6325E043 /* XrayEnvironmentScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9ED64FC04AF4D5CDAA1DB1E /* XrayEnvironmentScreen.swift */; };
+		7D62EE2F5348386B97F774B0 /* WitnessScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 263BE41119E6012701036FA6 /* WitnessScreen.swift */; };
 		7EC49C4433E75FEBEB7D884B /* Course.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30E311B4F774BA2F2DC0C393 /* Course.swift */; };
 		82026D19B9D1F51FCC02091B /* OnboardingScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 448AE408A429332A12C25987 /* OnboardingScreen.swift */; };
 		837643195CB52C0FD07D4C45 /* XrayVipScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B751C282D85B9C57DB2D0BF2 /* XrayVipScreen.swift */; };
 		840E1E4D0A802D42E9727397 /* InkButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A40E5825A1CF0B25D3F2D317 /* InkButton.swift */; };
+		859D1C7164DFD5DA410189B4 /* WitnessBeat.swift in Sources */ = {isa = PBXBuildFile; fileRef = E79ABC5AA04C11A7D44658F5 /* WitnessBeat.swift */; };
 		861BD7F4CC54AF9EFBCA26E5 /* BrandSquares.swift in Sources */ = {isa = PBXBuildFile; fileRef = 946E932F1DE86A3EBBBD12AE /* BrandSquares.swift */; };
 		8862854FE4C9C9B590589E5E /* XrayStreamerScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A88DF98AD0F9352984A88414 /* XrayStreamerScreen.swift */; };
 		88BBDD499895F533B883E6D4 /* XrayRecoveryScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60BC6D1E1E78FB2966EF652C /* XrayRecoveryScreen.swift */; };
@@ -130,6 +138,7 @@
 		C569745BD95BD01C95E840FC /* XrayNearMissScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB8D33E965D6CEE5D34B0546 /* XrayNearMissScreen.swift */; };
 		C65B65659E8B9F7D0F17BAD4 /* XrayWagerScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D1D67DFB13EBC2DD9D4EB41 /* XrayWagerScreen.swift */; };
 		C940AFFBF4E51157D0A79EC0 /* XrayIdentityScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99F0A4E307D2A57C88392569 /* XrayIdentityScreen.swift */; };
+		CAB9D6AA6A9743AB5C80B7D0 /* WitnessBeat.swift in Sources */ = {isa = PBXBuildFile; fileRef = E79ABC5AA04C11A7D44658F5 /* WitnessBeat.swift */; };
 		CBCFC31FEBBDC8AB900B84F6 /* XrayContractScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBB8CE63A25236518550DC83 /* XrayContractScreen.swift */; };
 		CC7ACAB972A40A44E899FD8D /* XrayRelapseScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0A3FC60B7A23B188ED282A /* XrayRelapseScreen.swift */; };
 		CCB0B3010850EBDE5AD0EC33 /* XrayWagerScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D1D67DFB13EBC2DD9D4EB41 /* XrayWagerScreen.swift */; };
@@ -137,6 +146,7 @@
 		D92DFE207E6FAB06CABA2C65 /* DebugSeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = F52BFB84B08E812D78A8656B /* DebugSeed.swift */; };
 		DAAF6EE597AE98EC8557B089 /* XrayVipScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B751C282D85B9C57DB2D0BF2 /* XrayVipScreen.swift */; };
 		DB2C2583D4B8C0BD56D56451 /* ZerobetMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70497D2AB5BC76BD8C0BD07C /* ZerobetMacApp.swift */; };
+		DE5EE69F3D4EDAA97F1D2402 /* WitnessBeat.swift in Sources */ = {isa = PBXBuildFile; fileRef = E79ABC5AA04C11A7D44658F5 /* WitnessBeat.swift */; };
 		E20FAA16E5F7D77292949212 /* XrayAlmostBrainScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FA8B5B6D04DDE308E7CDBD0 /* XrayAlmostBrainScreen.swift */; };
 		E21F5E6A338E493DD66F3C0C /* OperatorScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6D77D2700139A2595AABE3F /* OperatorScreen.swift */; };
 		E3D6F3BA9958297BE475BD88 /* InkType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ED118065FB9B0E9E5C75B7D /* InkType.swift */; };
@@ -161,6 +171,13 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		023FDCA31E1A6E4BFE6779B4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A56535F187BBBD327D35B3D5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EEE4951EE15A8C1670834131;
+			remoteInfo = "zerobet-pulse";
+		};
 		946772A7E86194A8886EA77B /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = A56535F187BBBD327D35B3D5 /* Project object */;
@@ -186,6 +203,7 @@
 			files = (
 				4E2636CC89F9AE664BF37E4C /* SafariBlocker.appex in Embed Foundation Extensions */,
 				FB2CAE65FD77E88AD354DE88 /* ZerobetWidget.appex in Embed Foundation Extensions */,
+				35F3388BB60707A59D273BCD /* ZerobetPulse.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -198,14 +216,19 @@
 		0691D143E02390B0CE1073E3 /* 0bet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 0bet.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		07074F3B5CF3DC2A9B024163 /* ShieldManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShieldManager.swift; sourceTree = "<group>"; };
 		0A0F9F235B2BBF47E67AB11E /* DNSShield.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNSShield.swift; sourceTree = "<group>"; };
+		11F41EB6369AD0BAE4C3975F /* PulseMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PulseMonitor.swift; sourceTree = "<group>"; };
 		12B6BF4C81206FA12827F186 /* LaunchOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchOverlay.swift; sourceTree = "<group>"; };
 		16F39EC1089A1B0CC82AB1CC /* ContentBlockerRequestHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentBlockerRequestHandler.swift; sourceTree = "<group>"; };
 		1870FA47A6C94BE50600B641 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		1950C6848E4730CE6C00BAEF /* XrayAuditScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayAuditScreen.swift; sourceTree = "<group>"; };
+		19A8639D1C945084A498B275 /* ZerobetPulse.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = ZerobetPulse.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		1D1D67DFB13EBC2DD9D4EB41 /* XrayWagerScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayWagerScreen.swift; sourceTree = "<group>"; };
 		1D4C051122C8FEC4719F6149 /* XrayUrgeCurveScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayUrgeCurveScreen.swift; sourceTree = "<group>"; };
 		1D6E7D68070B56FCF1012947 /* LabScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabScreen.swift; sourceTree = "<group>"; };
+		1FA9272BFC68BC96B7CFE554 /* WitnessStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WitnessStore.swift; sourceTree = "<group>"; };
+		25E4FD92440AB01E090B8D4C /* PulseSchedule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PulseSchedule.swift; sourceTree = "<group>"; };
 		25F190D94553BF5FE473B582 /* XrayRtpScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayRtpScreen.swift; sourceTree = "<group>"; };
+		263BE41119E6012701036FA6 /* WitnessScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WitnessScreen.swift; sourceTree = "<group>"; };
 		27828F964D07B436B495CF8E /* JetBrainsMono-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "JetBrainsMono-Regular.ttf"; sourceTree = "<group>"; };
 		2A35664D62441671E6E95C71 /* XrayWillpowerScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayWillpowerScreen.swift; sourceTree = "<group>"; };
 		2A3E6FF000F18035CF02C92B /* ZerobetWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZerobetWidget.swift; sourceTree = "<group>"; };
@@ -243,6 +266,7 @@
 		946E932F1DE86A3EBBBD12AE /* BrandSquares.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandSquares.swift; sourceTree = "<group>"; };
 		9638E78E68697BF1FBA62FA5 /* XrayLootScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayLootScreen.swift; sourceTree = "<group>"; };
 		99F0A4E307D2A57C88392569 /* XrayIdentityScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayIdentityScreen.swift; sourceTree = "<group>"; };
+		9C4280F84BE0D56CDB78F5A7 /* pulse.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = pulse.entitlements; sourceTree = "<group>"; };
 		9C4742CB4CF9A58CBECC5181 /* FONTS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = FONTS.md; sourceTree = "<group>"; };
 		9D54F58CDCB38998826B1B31 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		A31185011FF32F57A1CC7FF0 /* blockerList.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = blockerList.json; sourceTree = "<group>"; };
@@ -262,6 +286,7 @@
 		CBABF6755032B59E28A27EB3 /* XrayLastScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayLastScreen.swift; sourceTree = "<group>"; };
 		D17CE670541265FB51021704 /* casino-domains.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "casino-domains.txt"; sourceTree = "<group>"; };
 		D675C853962BC34685BDF938 /* Ink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ink.swift; sourceTree = "<group>"; };
+		E79ABC5AA04C11A7D44658F5 /* WitnessBeat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WitnessBeat.swift; sourceTree = "<group>"; };
 		E9ED64FC04AF4D5CDAA1DB1E /* XrayEnvironmentScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayEnvironmentScreen.swift; sourceTree = "<group>"; };
 		EBD5D7CCB2A42DCDC3843F21 /* XrayVariableRatioScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayVariableRatioScreen.swift; sourceTree = "<group>"; };
 		EBFD3E2CBFA763F968884F00 /* XrayLdwScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayLdwScreen.swift; sourceTree = "<group>"; };
@@ -287,6 +312,8 @@
 				F52BFB84B08E812D78A8656B /* DebugSeed.swift */,
 				FD24C08464F8BE5DF262DFFD /* Notify.swift */,
 				764F6C11316A1282EC5FC767 /* ShareCard.swift */,
+				E79ABC5AA04C11A7D44658F5 /* WitnessBeat.swift */,
+				1FA9272BFC68BC96B7CFE554 /* WitnessStore.swift */,
 			);
 			path = Support;
 			sourceTree = "<group>";
@@ -307,6 +334,7 @@
 				ADDA6B0BDD9D345D6DCD0BE4 /* 0bet.app */,
 				0691D143E02390B0CE1073E3 /* 0bet.app */,
 				5723C02E74081D4B943CDF18 /* SafariBlocker.appex */,
+				19A8639D1C945084A498B275 /* ZerobetPulse.appex */,
 				3CE74F1BBF482E1D6585265F /* ZerobetWidget.appex */,
 			);
 			name = Products;
@@ -319,6 +347,15 @@
 				70497D2AB5BC76BD8C0BD07C /* ZerobetMacApp.swift */,
 			);
 			path = macOS;
+			sourceTree = "<group>";
+		};
+		495C7375CD29322607F2D4FD /* WitnessPulse */ = {
+			isa = PBXGroup;
+			children = (
+				9C4280F84BE0D56CDB78F5A7 /* pulse.entitlements */,
+				11F41EB6369AD0BAE4C3975F /* PulseMonitor.swift */,
+			);
+			path = WitnessPulse;
 			sourceTree = "<group>";
 		};
 		5D743922CD1881A4F58B4979 /* Fonts */ = {
@@ -404,6 +441,7 @@
 				C227142AA99F52157D3C1693 /* RootView.swift */,
 				3379D10E9FFF6DA520D28C0A /* ShieldPreviewScreen.swift */,
 				9001C9B120074E0CE1E2D0BC /* UrgeScreen.swift */,
+				263BE41119E6012701036FA6 /* WitnessScreen.swift */,
 			);
 			path = Screens;
 			sourceTree = "<group>";
@@ -451,6 +489,7 @@
 				E2F4D7AC4D0E74A278A81051 /* SafariBlocker */,
 				C16C37EF0A7DA81B16FA71D6 /* Shared */,
 				32FD32A875049C42E2C6EA0E /* Widget */,
+				495C7375CD29322607F2D4FD /* WitnessPulse */,
 				3BF15D49CACB4D97C0E5940F /* Products */,
 			);
 			sourceTree = "<group>";
@@ -459,6 +498,7 @@
 			isa = PBXGroup;
 			children = (
 				EDC73C53D68F0E562FBAA48E /* Info.plist */,
+				25E4FD92440AB01E090B8D4C /* PulseSchedule.swift */,
 				07074F3B5CF3DC2A9B024163 /* ShieldManager.swift */,
 				2B71F6252DE3B2676C326644 /* zerobet.entitlements */,
 				BB4782CDD02CD50BE17CCADA /* ZerobetApp.swift */,
@@ -500,6 +540,7 @@
 			dependencies = (
 				A9A994537448C56DABA821ED /* PBXTargetDependency */,
 				7A2C704979E5C69CB5F4D677 /* PBXTargetDependency */,
+				9D714D59A0D5C2B165BDF3FB /* PBXTargetDependency */,
 			);
 			name = "zerobet-ios";
 			packageProductDependencies = (
@@ -544,6 +585,23 @@
 			productReference = 3CE74F1BBF482E1D6585265F /* ZerobetWidget.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
+		EEE4951EE15A8C1670834131 /* zerobet-pulse */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B2C6C4C999FD386163D8F63B /* Build configuration list for PBXNativeTarget "zerobet-pulse" */;
+			buildPhases = (
+				81E61053654ADA5A964C01CC /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "zerobet-pulse";
+			packageProductDependencies = (
+			);
+			productName = "zerobet-pulse";
+			productReference = 19A8639D1C945084A498B275 /* ZerobetPulse.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -566,6 +624,10 @@
 						ProvisioningStyle = Automatic;
 					};
 					7817FB6553AF64E1A591B9D1 = {
+						DevelopmentTeam = RY5P5Y66S4;
+						ProvisioningStyle = Automatic;
+					};
+					EEE4951EE15A8C1670834131 = {
 						DevelopmentTeam = RY5P5Y66S4;
 						ProvisioningStyle = Automatic;
 					};
@@ -621,6 +683,7 @@
 				24ECB6F4A6DCAC9EE76DF295 /* zerobet-ios */,
 				1C8035C4B46A7D1864A15EED /* zerobet-blocker */,
 				7817FB6553AF64E1A591B9D1 /* zerobet-widget */,
+				EEE4951EE15A8C1670834131 /* zerobet-pulse */,
 				2A43F0E6FB420EC15C3B553B /* zerobet-mac */,
 			);
 		};
@@ -692,6 +755,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		81E61053654ADA5A964C01CC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D44971F010B60E21939AE3F /* PulseMonitor.swift in Sources */,
+				859D1C7164DFD5DA410189B4 /* WitnessBeat.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		9E38AA86D42D5666F75A3B68 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -716,6 +788,7 @@
 				0A36082C6CF0FE31CB37D7C7 /* OnboardingScreen.swift in Sources */,
 				23ABA2D6D04C36BB017D66CE /* OperatorScreen.swift in Sources */,
 				5721CDE04959D45B6658E41C /* ProvablyFairScreen.swift in Sources */,
+				2D0F7B2186E94349C1128C41 /* PulseSchedule.swift in Sources */,
 				7182ABE1B2737C1DDB2B30B4 /* RootView.swift in Sources */,
 				446EF8BD623BACA0B1CCAE7C /* ShareCard.swift in Sources */,
 				68999989439B896AD1CD2C6C /* ShieldManager.swift in Sources */,
@@ -725,6 +798,9 @@
 				50BBC0F2AA5A856D84B9828A /* TurnoverTrapScreen.swift in Sources */,
 				BCFCBAC6127EE2114BF5821D /* UrgeScreen.swift in Sources */,
 				5C5032B4D006BA539A6B1068 /* WebShield.swift in Sources */,
+				DE5EE69F3D4EDAA97F1D2402 /* WitnessBeat.swift in Sources */,
+				7D62EE2F5348386B97F774B0 /* WitnessScreen.swift in Sources */,
+				5660404B045140C323EF7FD4 /* WitnessStore.swift in Sources */,
 				E74345977C6A530B6D1B3659 /* XrayAlmostBrainScreen.swift in Sources */,
 				2577719B85D4EC8D5D8AFC93 /* XrayAuditScreen.swift in Sources */,
 				971B85AC17762B117163A325 /* XrayChaseScreen.swift in Sources */,
@@ -801,6 +877,9 @@
 				70D39BCB061329CA400A00F7 /* TurnoverTrapScreen.swift in Sources */,
 				B4E1B918A0CD16B024720C30 /* UrgeScreen.swift in Sources */,
 				B58FA59AA1D5F88A8B2890E1 /* WebShield.swift in Sources */,
+				CAB9D6AA6A9743AB5C80B7D0 /* WitnessBeat.swift in Sources */,
+				0B7011754F563B80E6E3701B /* WitnessScreen.swift in Sources */,
+				2EBE7BC0BE021E57181B8DE0 /* WitnessStore.swift in Sources */,
 				E20FAA16E5F7D77292949212 /* XrayAlmostBrainScreen.swift in Sources */,
 				0C7708F168A89CCC9DACF18F /* XrayAuditScreen.swift in Sources */,
 				56104BB870E950C2DE58C550 /* XrayChaseScreen.swift in Sources */,
@@ -843,6 +922,11 @@
 			target = 7817FB6553AF64E1A591B9D1 /* zerobet-widget */;
 			targetProxy = DD631F5C3C38BA8EE3948AD4 /* PBXContainerItemProxy */;
 		};
+		9D714D59A0D5C2B165BDF3FB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EEE4951EE15A8C1670834131 /* zerobet-pulse */;
+			targetProxy = 023FDCA31E1A6E4BFE6779B4 /* PBXContainerItemProxy */;
+		};
 		A9A994537448C56DABA821ED /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 1C8035C4B46A7D1864A15EED /* zerobet-blocker */;
@@ -883,6 +967,22 @@
 			};
 			name = Release;
 		};
+		5E0BB3C558E2C0EB0DC6C848 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WitnessPulse/pulse.entitlements;
+				INFOPLIST_FILE = WitnessPulse/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.zerobet.ios.pulse;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
 		747B4172EDAD0E6B75F75970 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -894,6 +994,22 @@
 					"@executable_path/../../Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = app.zerobet.ios.SafariBlocker;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		86C798CEDAFC3960269533BB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WitnessPulse/pulse.entitlements;
+				INFOPLIST_FILE = WitnessPulse/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.zerobet.ios.pulse;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -949,7 +1065,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 3;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = RY5P5Y66S4;
 				ENABLE_NS_ASSERTIONS = NO;
@@ -964,7 +1080,7 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
-				MARKETING_VERSION = 0.1;
+				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -1025,7 +1141,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 3;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = RY5P5Y66S4;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -1046,7 +1162,7 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
-				MARKETING_VERSION = 0.1;
+				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -1127,6 +1243,15 @@
 			buildConfigurations = (
 				0513C0EADDE4FF682B56CCCE /* Debug */,
 				747B4172EDAD0E6B75F75970 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B2C6C4C999FD386163D8F63B /* Build configuration list for PBXNativeTarget "zerobet-pulse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E0BB3C558E2C0EB0DC6C848 /* Debug */,
+				86C798CEDAFC3960269533BB /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

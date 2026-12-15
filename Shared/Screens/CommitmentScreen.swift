@@ -5,9 +5,19 @@ import SwiftUI
 /// printed here because honesty is the product.
 struct CommitmentScreen: View {
     @ObservedObject private var store = DayStore.shared
+    @ObservedObject private var witness = WitnessStore.shared
+    @State private var witnessUp = ProcessInfo.processInfo.arguments.contains("-debug-witnessopen")
     var onClose: () -> Void
 
     var body: some View {
+        if witnessUp {
+            WitnessScreen(onClose: { withAnimation(.inkMove) { witnessUp = false } })
+        } else {
+            lockBody
+        }
+    }
+
+    private var lockBody: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 0) {
                 InkLabel("COMMITMENT")
@@ -39,11 +49,19 @@ struct CommitmentScreen: View {
                 }
                 .padding(.vertical, 8)
                 .overlay(alignment: .top) { InkRule() }
-                if store.partnerName.isEmpty {
-                    statRow("SECOND KEY", "—")
-                } else {
-                    statRow("SECOND KEY", store.partnerName.uppercased())
+                Button {
+                    withAnimation(.inkMove) { witnessUp = true }
+                } label: {
+                    HStack {
+                        InkLabel("SECOND KEY", size: 9)
+                        Spacer()
+                        InkLabel(witness.isSetUp && witness.enabled ? "MOM IS WATCHING" : "—", color: Ink.white, size: 9)
+                    }
+                    .padding(.vertical, 8)
+                    .overlay(alignment: .top) { InkRule() }
+                    .contentShape(Rectangle())
                 }
+                .buttonStyle(.plain)
                 statRow("PAYDAY GUARD", "OFF IN THIS BUILD")
 
                 if store.pendingChangeSince != nil {

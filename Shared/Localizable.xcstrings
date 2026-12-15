@@ -2425,6 +2425,8 @@
         }
       }
     },
+    "%lld h ago": {},
+    "%lld min ago": {},
     "%lld spins in: wagered $%lld, back $%@. The parties were real. The money math didn't attend any of them.": {
       "localizations": {
         "ar": {
@@ -9532,7 +9534,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Μια πρώιμη νίκη δεν είναι εισόδημα. Είναι το μάρκετινγκ budget της μηχανής — επενδεδυμένο σε σένα, εισπραχθέν πίσω με τόκο."
+            "value": "Μια πρώιμη νίκη δεν είναι εισόδημα. Είναι ο προϋπολογισμός μάρκετινγκ της μηχανής — επενδεδυμένος σε σένα, εισπραχθείς πίσω με τόκο."
           }
         },
         "es": {
@@ -16163,6 +16165,7 @@
         }
       }
     },
+    "Be my witness — this page shows whether my protection is still alive: ": {},
     "Before the win you would never bet $20 a spin. After it — you did, without blinking, because the money still wore the machine's name. It doesn't. It became yours the second it landed. You bet the house's money exactly the way the house bet you would.": {
       "localizations": {
         "ar": {
@@ -20002,6 +20005,8 @@
         }
       }
     },
+    "COPIED": {},
+    "COPY": {},
     "COST OF A NIGHT": {
       "localizations": {
         "ar": {
@@ -20204,6 +20209,7 @@
         }
       }
     },
+    "CREATE THE WITNESS LINK": {},
     "Casino and betting apps you chose in Apple's picker stay behind the shield. Apple keeps your choices private — 0bet never learns which ones they are.": {
       "localizations": {
         "ar": {
@@ -20608,6 +20614,7 @@
         }
       }
     },
+    "Choose one person you trust. They get one link — no app, no account — and see a live page: your clean day, your shields, your last pulse.\n\nIf the protection dies, the pulse falls silent. Silence is the message. That is the moment they promised to care about.": {},
     "Choose your bet.": {
       "localizations": {
         "ar": {
@@ -29736,7 +29743,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Κάθε πείραμα εδώ τρέχει τα αληθινά μαθηματικά της μηχανής — τα ίδια νούμερα που η βιομηχανία γράφει στα εσωτερικά της sheets. Δεν υπάρχει τίποτα να κερδίσεις: ούτε κέρματα, ούτε βραβεία. Αυτό είναι το μάθημα. Ξεκίνα με το 01."
+            "value": "Κάθε πείραμα εδώ τρέχει τα αληθινά μαθηματικά της μηχανής — τα ίδια νούμερα που η βιομηχανία γράφει στα εσωτερικά της φύλλα. Δεν υπάρχει τίποτα να κερδίσεις: ούτε κέρματα, ούτε βραβεία. Αυτό είναι το μάθημα. Ξεκίνα με το 01."
           }
         },
         "es": {
@@ -29938,7 +29945,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Κάθε χειριστής τρέχει το ίδιο μοντέλο: νύχτες ανά μήνα, κόστος ανά νύχτα, χρόνια μέχρι ο παίκτης να καεί. Κούνησε τα sliders. Δεν μαντεύεις — κάνεις τη δουλειά τους."
+            "value": "Κάθε χειριστής τρέχει το ίδιο μοντέλο: νύχτες ανά μήνα, κόστος ανά νύχτα, χρόνια μέχρι ο παίκτης να καεί. Κούνησε τα ρυθμιστικά. Δεν μαντεύεις — κάνεις τη δουλειά τους."
           }
         },
         "es": {
@@ -30140,7 +30147,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Κάθε οθόνη πριν απ’ αυτή ήταν η βιομηχανία γενικά. Αυτή είσαι εσύ. Τέσσερα sliders — απάντησε ειλικρινά, αυτή η σελίδα δεν έχει μνήμη ούτε μάρτυρες."
+            "value": "Κάθε οθόνη πριν απ’ αυτή ήταν η βιομηχανία γενικά. Αυτή είσαι εσύ. Τέσσερα ρυθμιστικά — απάντησε ειλικρινά, αυτή η σελίδα δεν έχει μνήμη ούτε μάρτυρες."
           }
         },
         "es": {
@@ -31721,6 +31728,7 @@
         }
       }
     },
+    "FOR WHEN THE PAGE ENDED UP WITH THE WRONG PERSON. THE OLD LINK TURNS INTO NOTHING, INSTANTLY.": {},
     "FREE FOREVER": {
       "localizations": {
         "ar": {
@@ -41825,6 +41833,7 @@
         }
       }
     },
+    "LAST PULSE SENT": {},
     "LEFT OF THE $400": {
       "localizations": {
         "ar": {
@@ -44653,6 +44662,7 @@
         }
       }
     },
+    "MOM IS WATCHING": {},
     "MONEY FIRST AID": {
       "localizations": {
         "ar": {
@@ -45663,6 +45673,8 @@
         }
       }
     },
+    "Mom will know.": {},
+    "NEW LINK — THE OLD ONE DIES": {},
     "NEXT CLAUSE": {
       "localizations": {
         "ar": {
@@ -52364,7 +52376,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Τώρα κούνησε τα sliders στο μηδέν και δες το μοντέλο να σπάει: ένας παίκτης που σταματά είναι η μία γραμμή που δεν"
+            "value": "Τώρα κούνησε τα ρυθμιστικά στο μηδέν και δες το μοντέλο να σπάει: ένας παίκτης που σταματά είναι η μία γραμμή που δεν"
           }
         },
         "es": {
@@ -53172,7 +53184,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "ΕΝΑ ΤΙΜΙΟ ΣΤΡΩΜΑ: ΚΑΘΕ BROWSER ΠΟΥ ΡΩΤΑ ΑΥΤΟ ΤΟ MAC ΓΙΑ ΜΙΑ ΑΠΑΝΤΗΣΗ ΔΕΝ ΠΑΙΡΝΕΙ ΤΙΠΟΤΑ ΠΙΣΩ. ΔΕΝ ΒΛΕΠΕΙ BROWSER ΜΕ ΔΙΚΟ ΤΟΥ ΑΣΦΑΛΕΣ DNS, ΟΥΤΕ ΚΑΘΡΕΦΤΗ ΝΕΟΤΕΡΟ ΤΗΣ ΛΙΣΤΑΣ.\n\nΟ ΚΩΔΙΚΟΣ ΕΙΝΑΙ ΤΟ ΝΟΗΜΑ: ΤΟ ΣΥΣΤΗΜΑ ΤΟΝ ΖΗΤΑ ΓΙΑ ΝΑ ΧΤΙΣΕΙ ΤΟ ΤΕΙΧΟΣ — ΚΑΙ ΘΑ ΤΟΝ ΞΑΝΑΖΗΤΗΣΕΙ ΓΙΑ ΝΑ ΤΟ ΣΠΑΣΕΙ."
+            "value": "ΕΝΑ ΤΙΜΙΟ ΣΤΡΩΜΑ: ΚΑΘΕ ΠΡΟΓΡΑΜΜΑ ΠΕΡΙΗΓΗΣΗΣ ΠΟΥ ΡΩΤΑ ΑΥΤΟ ΤΟ MAC ΓΙΑ ΜΙΑ ΑΠΑΝΤΗΣΗ ΔΕΝ ΠΑΙΡΝΕΙ ΤΙΠΟΤΑ ΠΙΣΩ. ΔΕΝ ΒΛΕΠΕΙ ΠΡΟΓΡΑΜΜΑ ΠΕΡΙΗΓΗΣΗΣ ΜΕ ΔΙΚΟ ΤΟΥ ΑΣΦΑΛΕΣ DNS, ΟΥΤΕ ΚΑΘΡΕΦΤΗ ΝΕΟΤΕΡΟ ΤΗΣ ΛΙΣΤΑΣ.\n\nΟ ΚΩΔΙΚΟΣ ΕΙΝΑΙ ΤΟ ΝΟΗΜΑ: ΤΟ ΣΥΣΤΗΜΑ ΤΟΝ ΖΗΤΑ ΓΙΑ ΝΑ ΧΤΙΣΕΙ ΤΟ ΤΕΙΧΟΣ — ΚΑΙ ΘΑ ΤΟΝ ΞΑΝΑΖΗΤΗΣΕΙ ΓΙΑ ΝΑ ΤΟ ΣΠΑΣΕΙ."
           }
         },
         "es": {
@@ -61432,7 +61444,7 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provably fair"
+            "value": "Demostrablement just"
           }
         },
         "cs": {
@@ -61456,7 +61468,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provably fair"
+            "value": "Αποδείξιμα δίκαιο"
           }
         },
         "es": {
@@ -61564,7 +61576,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provably Fair"
+            "value": "Доказуемо честно"
           }
         },
         "sk": {
@@ -61576,7 +61588,7 @@
         "sl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provably fair"
+            "value": "Dokazljivo pošteno"
           }
         },
         "sv": {
@@ -61634,7 +61646,7 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provably fair,\nprovably priced."
+            "value": "Demostrablement just,\ndemostrablement tarifat."
           }
         },
         "cs": {
@@ -61658,7 +61670,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provably fair,\nprovably priced."
+            "value": "Αποδείξιμα δίκαιο,\nαποδείξιμα κοστολογημένο."
           }
         },
         "es": {
@@ -61778,7 +61790,7 @@
         "sl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provably fair,\nprovably priced."
+            "value": "Dokazljivo pošteno,\ndokazljivo cenjeno."
           }
         },
         "sv": {
@@ -70310,6 +70322,7 @@
         }
       }
     },
+    "SEND THE LINK": {},
     "SERVER SEED — SEALED UNTIL YOU ASK": {
       "localizations": {
         "ar": {
@@ -83038,6 +83051,7 @@
         }
       }
     },
+    "THE LINK IS THE ONLY KEY. WHOEVER HOLDS IT SEES THE PAGE — SHARE IT WITH EXACTLY ONE PERSON.": {},
     "THE MACHINE": {
       "localizations": {
         "ar": {
@@ -83477,7 +83491,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Η ΜΗΧΑΝΗ ΕΧΕΙ ΜΙΚΡΟΥΣ ΑΔΕΡΦΟΥΣ, ΚΑΙ ΑΥΤΟΙ ΚΑΝΟΥΝ BABYSIT. ΤΟ ΠΑΙΔΙ ΜΑΘΑΙΝΕΙ ΠΡΩΤΑ ΤΟ ΤΕΛΕΤΟΥΡΓΙΚΟ — ΤΟ"
+            "value": "Η ΜΗΧΑΝΗ ΕΧΕΙ ΜΙΚΡΟΥΣ ΑΔΕΡΦΟΥΣ, ΚΑΙ ΑΥΤΟΙ ΦΥΛΑΝΕ ΤΑ ΠΑΙΔΙΑ. ΤΟ ΠΑΙΔΙ ΜΑΘΑΙΝΕΙ ΠΡΩΤΑ ΤΟ ΤΕΛΕΤΟΥΡΓΙΚΟ — ΤΟ"
           }
         },
         "es": {
@@ -89906,6 +89920,7 @@
         }
       }
     },
+    "THE WITNESS": {},
     "THEIR CUT OF THE LOSSES": {
       "localizations": {
         "ar": {
@@ -90951,7 +90966,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "ΤΟ TILT ΔΕΝ ΕΙΝΑΙ ΠΡΟΒΛΗΜΑ ΘΥΜΟΥ ΣΟΥ. ΕΙΝΑΙ ΘΕΡΙΣΜΕΝΗ ΣΟΔΕΙΑ — ΦΥΤΕΜΕΝΗ ΑΠΟ ΗΤΤΕΣ, ΠΟΤΙΣΜΕΝΗ ΜΕ ΤΑΧΥΤΗΤΑ"
+            "value": "ΤΟ ΤΙΛΤ ΔΕΝ ΕΙΝΑΙ ΠΡΟΒΛΗΜΑ ΘΥΜΟΥ ΣΟΥ. ΕΙΝΑΙ ΘΕΡΙΣΜΕΝΗ ΣΟΔΕΙΑ — ΦΥΤΕΜΕΝΗ ΑΠΟ ΗΤΤΕΣ, ΠΟΤΙΣΜΕΝΗ ΜΕ ΤΑΧΥΤΗΤΑ"
           }
         },
         "es": {
@@ -97784,6 +97799,7 @@
         }
       }
     },
+    "The day count, the state of the shields, the time of the last pulse. Nothing else. Never your name, never the list of your apps, never anything you type here. The server keeps one row per link and forgets nothing because there is nothing to forget.": {},
     "The day is open.": {
       "localizations": {
         "ar": {
@@ -103844,6 +103860,8 @@
         }
       }
     },
+    "The pulse is on": {},
+    "The pulse is paused": {},
     "The reward system recalibrates slowly. Urges fade not because you argue with them but because they starve — and starving takes months. People who make it expect the long arc and don't call week three a failure of the whole project.": {
       "localizations": {
         "ar": {
@@ -117783,6 +117801,7 @@
         }
       }
     },
+    "WHAT LEAVES THE DEVICE": {},
     "WHAT NOBODY CAN BLOCK — SAID FIRST: ANOTHER PHONE · A VPN WE DON'T KNOW · A FULL RESET. THE LIST GROWS EVERY DAY — THE SHIELD RENEWS ITSELF WHEN IT DOES.": {
       "localizations": {
         "ar": {
@@ -117818,7 +117837,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ο,ΤΙ ΚΑΝΕΙΣ ΔΕΝ ΜΠΟΡΕΙ ΝΑ ΜΠΛΟΚΑΡΕΙ — ΕΙΠΩΜΕΝΟ ΠΡΩΤΑ: ΑΛΛΟ ΤΗΛΕΦΩΝΟ · VPN ΠΟΥ ΔΕΝ ΞΕΡΟΥΜΕ · ΠΛΗΡΕΣ RESET. ΤΟ"
+            "value": "Ο,ΤΙ ΚΑΝΕΙΣ ΔΕΝ ΜΠΟΡΕΙ ΝΑ ΜΠΛΟΚΑΡΕΙ — ΕΙΠΩΜΕΝΟ ΠΡΩΤΑ: ΑΛΛΟ ΤΗΛΕΦΩΝΟ · VPN ΠΟΥ ΔΕΝ ΞΕΡΟΥΜΕ · ΠΛΗΡΗΣ ΕΠΑΝΑΦΟΡΑ. ΤΟ"
           }
         },
         "es": {
@@ -137211,7 +137230,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Η τιμή σου\nστο spreadsheet τους."
+            "value": "Η τιμή σου\nστο φύλλο τους."
           }
         },
         "es": {
@@ -145054,6 +145073,7 @@
         }
       }
     },
+    "just now": {},
     "kept — and filmed": {
       "localizations": {
         "ar": {
@@ -147074,6 +147094,7 @@
         }
       }
     },
+    "never yet": {},
     "night hours, fatigue, the engineered state": {
       "localizations": {
         "ar": {
@@ -149735,7 +149756,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "σεβασμός — καμία πίεση ποτέ. το level 7 σου λήγει όμως την Παρασκευή. δούλεψες σκληρά γι’ αυτό"
+            "value": "σεβασμός — καμία πίεση ποτέ. το επίπεδο 7 σου λήγει όμως την Παρασκευή. δούλεψες σκληρά γι’ αυτό"
           }
         },
         "es": {
@@ -157209,7 +157230,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "το valued είναι μια στήλη σε spreadsheet, και είναι ακριβής: ξέρουν ακριβώς πόσο αξίζεις. αυτό ακριβώς είναι το πρόβλημα"
+            "value": "το «valued» είναι μια στήλη σε φύλλο, και είναι ακριβής: ξέρουν ακριβώς πόσο αξίζεις. αυτό ακριβώς είναι το πρόβλημα"
           }
         },
         "es": {
@@ -157411,7 +157432,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "το valued είναι μια στήλη spreadsheet — ακριβής. ξέρουν την αξία σου στο σεντ. αυτό είναι το πρόβλημα"
+            "value": "το «valued» είναι μια στήλη φύλλου — ακριβής. ξέρουν την αξία σου στο σεντ. αυτό είναι το πρόβλημα"
           }
         },
         "es": {
@@ -164481,7 +164502,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "είσαι ένας από τους πιο valued παίκτες μας. κρίμα να σε χάσουμε"
+            "value": "είσαι ένας από τους πιο εκτιμημένους παίκτες μας. κρίμα να σε χάσουμε"
           }
         },
         "es": {
@@ -165491,7 +165512,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "η τιμή σου στο spreadsheet τους"
+            "value": "η τιμή σου στο φύλλο τους"
           }
         },
         "es": {
@@ -165693,7 +165714,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "η τιμή σου στο spreadsheet τους · σύντομα"
+            "value": "η τιμή σου στο φύλλο τους · σύντομα"
           }
         },
         "es": {

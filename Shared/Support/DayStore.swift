@@ -35,6 +35,7 @@ final class DayStore: ObservableObject {
     @AppStorage("lifetimeKept") private var lifetimeKeptValue: Double = 0
     @AppStorage("lifetimeSpins") private var lifetimeSpinsValue: Int = 0
     @AppStorage("relapseCount") var relapseCount: Int = 0
+    @AppStorage("lastRelapseAt") private var lastRelapseAtTimestamp: Double = 0
 
     /// The largest milestone the person has already been shown.
     @AppStorage("milestoneWatermark") var milestoneWatermark: Int = 0
@@ -103,6 +104,7 @@ final class DayStore: ObservableObject {
     func pledgeToday() {
         todayPledgeTimestamp = now.timeIntervalSince1970
         writeWidgetSnapshot()
+        WitnessStore.shared.beatNow()
     }
 
     // MARK: the honest relapse
@@ -110,14 +112,22 @@ final class DayStore: ObservableObject {
     /// The person bet. The day count restarts from one — that is the truth of a streak.
     /// Nothing earned is erased: the money and the spins move into the lifetime count,
     /// the history of restarts is kept, and nobody is shamed. Setback as information.
+    ///
+    /// The moment of the last relapse — the witness page shows it as honest history.
+    var lastRelapseAt: Date? {
+        lastRelapseAtTimestamp > 0 ? Date(timeIntervalSince1970: lastRelapseAtTimestamp) : nil
+    }
+
     func relapse() {
         lifetimeKeptValue += streakKept
         lifetimeSpinsValue += streakSpins
         relapseCount += 1
         dayZeroTimestamp = now.timeIntervalSince1970
+        lastRelapseAtTimestamp = now.timeIntervalSince1970
         todayPledgeTimestamp = 0
         milestoneWatermark = 0
         writeWidgetSnapshot()
+        WitnessStore.shared.beatNow()
     }
 
     // MARK: milestones
@@ -162,6 +172,7 @@ final class DayStore: ObservableObject {
         pendingChangeSinceTimestamp = 0
         sealed = true
         writeWidgetSnapshot()
+        WitnessStore.shared.beatNow()
     }
 
     #if DEBUG
@@ -176,11 +187,13 @@ final class DayStore: ObservableObject {
     func beginCooldown() {
         guard pendingChangeSince == nil else { return }
         pendingChangeSinceTimestamp = Date().timeIntervalSince1970
+        WitnessStore.shared.beatNow()
     }
 
     /// A strong moment cancels the weak one. This is always free and instant.
     func cancelCooldown() {
         pendingChangeSinceTimestamp = 0
+        WitnessStore.shared.beatNow()
     }
 
     // MARK: the widget snapshot

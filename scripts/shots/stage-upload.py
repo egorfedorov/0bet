@@ -10,7 +10,7 @@ SRC_FINAL = "build/screenshots/final"
 SRC_RAW = "build/screenshots/raw"
 DST = "build/shots-upload"
 
-MAP = {"ar": "ar-SA", "nb": "no", "sl": "sl-SI"}
+MAP = {"ar": "ar-SA", "nb": "no", "sl": "sl-SI", "en": "en-US", "de": "de-DE", "es": "es-ES", "fr": "fr-FR", "nl": "nl-NL", "pt": "pt-PT"}
 COPIES = {"es-MX": "es", "fr-CA": "fr", "pt-BR": "pt",
           "en-GB": "en", "en-AU": "en", "en-CA": "en"}
 

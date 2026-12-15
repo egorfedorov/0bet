@@ -56,6 +56,7 @@ final class ShieldManager: ObservableObject {
         store.shield.applicationCategories = selection.categoryTokens.isEmpty ? nil : .specific(selection.categoryTokens)
         store.shield.webDomains = selection.webDomainTokens.isEmpty ? nil : selection.webDomainTokens
         shieldActive = !selection.applicationTokens.isEmpty || !selection.webDomainTokens.isEmpty
+        WitnessStore.shared.beatNow()
     }
 
     /// Lifting the shield is deliberately not one tap. The commitment clock in DayStore decides
@@ -63,6 +64,7 @@ final class ShieldManager: ObservableObject {
     func lift() {
         store.clearAllSettings()
         shieldActive = false
+        WitnessStore.shared.beatNow()
     }
 }
 

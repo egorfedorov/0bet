@@ -34,12 +34,12 @@ def font(lang, size, wght):
     path = os.path.join(FDIR, NOTO[lang]) if lang in NOTO else MEDEO
     f = ImageFont.truetype(path, size)
     try:
-        if lang in NOTO and lang != "el":
-            f.set_variation_by_axes([wght])
-        elif lang == "el":
-            f.set_variation_by_axes([100, wght])
+        if lang == "el":
+            # NotoSans variable axes are [wght, wdth] — weight first
+            f.set_variation_by_axes([wght, 100])
         else:
             f.set_variation_by_axes([wght])
+
     except Exception:
         pass
     _fontcache[key] = f

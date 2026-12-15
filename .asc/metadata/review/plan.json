@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-15T02:44:37Z",
+  "command": "metadata plan",
+  "reviewDir": ".asc/metadata/review",
+  "planPath": ".asc/metadata/review/plan.json",
+  "approvalPath": ".asc/metadata/review/approved.json",
+  "planHash": "1881475fcdf0a88aedd3658fe62ceea02138cc04c90e9ed0965804033af12778",
+  "options": {
+    "appId": "6846932500",
+    "appInfoId": "db1d5b49-b2a7-4641-b837-d79fbd33f644",
+    "version": "1.0",
+    "dir": "./metadata",
+    "includes": [
+      "age-rating",
+      "categories",
+      "review-information"
+    ],
+    "allowDeletes": false
+  },
+  "plan": {
+    "appId": "6846932500",
+    "appInfoId": "db1d5b49-b2a7-4641-b837-d79fbd33f644",
+    "version": "1.0",
+    "versionId": "947013a1-5e1a-4749-aa8b-12e8560ecdc3",
+    "dir": "./metadata",
+    "dryRun": true,
+    "includes": [
+      "age-rating",
+      "categories",
+      "review-information"
+    ],
+    "adds": [
+      {
+        "key": "age-rating:advertising",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "advertising",
+        "reason": "field exists locally but not remotely",
+        "to": "false"
+      },
+      {
+        "key": "age-rating:ageAssurance",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "ageAssurance",
+        "reason": "field exists locally but not remotely",
+        "to": "false"
+      },
+      {
+        "key": "age-rating:alcoholTobaccoOrDrugUseOrReferences",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "alcoholTobaccoOrDrugUseOrReferences",
+        "reason": "field exists locally but not remotely",
+        "to": "NONE"
+      },
+      {
+        "key": "age-rating:contests",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "contests",
+        "reason": "field exists locally but not remotely",
+        "to": "NONE"
+      },
+      {
+        "key": "age-rating:datingAndRelationships",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "datingAndRelationships",
+        "reason": "field exists locally but not remotely",
+        "to": "false"
+      },
+      {
+        "key": "age-rating:gambling",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "gambling",
+        "reason": "field exists locally but not remotely",
+        "to": "false"
+      },
+      {
+        "key": "age-rating:gamblingSimulated",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "gamblingSimulated",
+        "reason": "field exists locally but not remotely",
+        "to": "NONE"
+      },
+      {
+        "key": "age-rating:gunsOrOtherWeapons",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "gunsOrOtherWeapons",
+        "reason": "field exists locally but not remotely",
+        "to": "NONE"
+      },
+      {
+        "key": "age-rating:healthOrWellnessTopics",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "healthOrWellnessTopics",
+        "reason": "field exists locally but not remotely",
+        "to": "true"
+      },
+      {
+        "key": "age-rating:horrorOrFearThemes",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "horrorOrFearThemes",
+        "reason": "field exists locally but not remotely",
+        "to": "NONE"
+      },
+      {
+        "key": "age-rating:lootBox",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "lootBox",
+        "reason": "field exists locally but not remotely",
+        "to": "false"
+      },
+      {
+        "key": "age-rating:matureOrSuggestiveThemes",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "matureOrSuggestiveThemes",
+        "reason": "field exists locally but not remotely",
+        "to": "NONE"
+      },
+      {
+        "key": "age-rating:medicalOrTreatmentInformation",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "medicalOrTreatmentInformation",
+        "reason": "field exists locally but not remotely",
+        "to": "NONE"
+      },
+      {
+        "key": "age-rating:messagingAndChat",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "messagingAndChat",
+        "reason": "field exists locally but not remotely",
+        "to": "false"
+      },
+      {
+        "key": "age-rating:parentalControls",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "parentalControls",
+        "reason": "field exists locally but not remotely",
+        "to": "false"
+      },
+      {
+        "key": "age-rating:profanityOrCrudeHumor",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "profanityOrCrudeHumor",
+        "reason": "field exists locally but not remotely",
+        "to": "NONE"
+      },
+      {
+        "key": "age-rating:sexualContentGraphicAndNudity",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "sexualContentGraphicAndNudity",
+        "reason": "field exists locally but not remotely",
+        "to": "NONE"
+      },
+      {
+        "key": "age-rating:sexualContentOrNudity",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "sexualContentOrNudity",
+        "reason": "field exists locally but not remotely",
+        "to": "NONE"
+      },
+      {
+        "key": "age-rating:sharedLocation",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "sharedLocation",
+        "reason": "field exists locally but not remotely",
+        "to": "false"
+      },
+      {
+        "key": "age-rating:socialMedia",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "socialMedia",
+        "reason": "field exists locally but not remotely",
+        "to": "false"
+      },
+      {
+        "key": "age-rating:socialMediaAgeRestricted",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "socialMediaAgeRestricted",
+        "reason": "field exists locally but not remotely",
+        "to": "false"
+      },
+      {
+        "key": "age-rating:unrestrictedWebAccess",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "unrestrictedWebAccess",
+        "reason": "field exists locally but not remotely",
+        "to": "false"
+      },
+      {
+        "key": "age-rating:userGeneratedContent",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "userGeneratedContent",
+        "reason": "field exists locally but not remotely",
+        "to": "false"
+      },
+      {
+        "key": "age-rating:violenceCartoonOrFantasy",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "violenceCartoonOrFantasy",
+        "reason": "field exists locally but not remotely",
+        "to": "NONE"
+      },
+      {
+        "key": "age-rating:violenceRealistic",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "violenceRealistic",
+        "reason": "field exists locally but not remotely",
+        "to": "NONE"
+      },
+      {
+        "key": "age-rating:violenceRealisticProlongedGraphicOrSadistic",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "violenceRealisticProlongedGraphicOrSadistic",
+        "reason": "field exists locally but not remotely",
+        "to": "NONE"
+      },
+      {
+        "key": "categories:primaryCategory",
+        "scope": "categories",
+        "locale": "",
+        "field": "primaryCategory",
+        "reason": "field exists locally but not remotely",
+        "to": "HEALTH_AND_FITNESS"
+      },
+      {
+        "key": "categories:secondaryCategory",
+        "scope": "categories",
+        "locale": "",
+        "field": "secondaryCategory",
+        "reason": "field exists locally but not remotely",
+        "to": "UTILITIES"
+      },
+      {
+        "key": "review-information:contactEmail",
+        "scope": "review-information",
+        "locale": "",
+        "field": "contactEmail",
+        "reason": "field exists locally but not remotely",
+        "to": "go-pal@mail.ru"
+      },
+      {
+        "key": "review-information:contactFirstName",
+        "scope": "review-information",
+        "locale": "",
+        "field": "contactFirstName",
+        "reason": "field exists locally but not remotely",
+        "to": "Egor"
+      },
+      {
+        "key": "review-information:contactLastName",
+        "scope": "review-information",
+        "locale": "",
+        "field": "contactLastName",
+        "reason": "field exists locally but not remotely",
+        "to": "Fedorov"
+      },
+      {
+        "key": "review-information:contactPhone",
+        "scope": "review-information",
+        "locale": "",
+        "field": "contactPhone",
+        "reason": "field exists locally but not remotely",
+        "to": "+77752648935"
+      },
+      {
+        "key": "review-information:demoAccountRequired",
+        "scope": "review-information",
+        "locale": "",
+        "field": "demoAccountRequired",
+        "reason": "field exists locally but not remotely",
+        "to": "false"
+      },
+      {
+        "key": "review-information:notes",
+        "scope": "review-information",
+        "locale": "",
+        "field": "notes",
+        "reason": "field exists locally but not remotely",
+        "to": "0bet is an anti-gambling instrument: a protection shield, a 72-hour commitment lock, and a 30-day educational x-ray of how gambling mathematics works.\n\nNO ACCOUNT EXISTS — the app never asks for one. Nothing leaves the device: there is no backend, no analytics, no sign-in. All features are available immediately on first launch.\n\nWHAT THE APP DOES\n1. THE SHIELD — uses Apple's Screen Time / Family Controls (FamilyControls + ManagedSettings + DeviceActivity frameworks) to keep gambling apps the user personally selects behind a system shield, at the user's own request. The app never selects apps itself and cannot read what the user picked — the selection stays inside Apple's system picker. A Safari content blocker covers known gambling mirrors, and /etc/hosts protection is offered on macOS.\n2. THE LOCK — once the user seals a pledge, the shield cannot be weakened for 72 hours. This delay is the core feature, not a bug: the wait is the product.\n3. THE X-RAY — a 30-day educational course inside the gambling industry's own mathematics. Experiments run real math on-device (RNG simulations, turnover requirements, whale economics). NOTHING can be won or lost: there is no currency, no prizes, no betting interface — the simulations exist to show why the machine always wins. This is anti-gambling education, not simulated gambling.\n4. THE DAY — a morning one-tap pledge and honest counters (money kept, spins not made).\n\nFAMILY CONTROLS ENTITLEMENT\nThe app uses com.apple.developer.family-controls for its core protection feature. Distribution approval was granted for request X7RU5MVFT9.\n\nTESTING NOTES\nNo demo account is needed — there are no accounts. The app opens directly. Tap through onboarding, seal a pledge with any text, and every screen is reachable. The Lab opens from the main screen. All 34 localizations are complete in-app.\n\nThe app is free forever, open source, with no purchases of any kind."
+      }
+    ],
+    "updates": [
+      {
+        "key": "age-rating:ageRatingOverrideV2",
+        "scope": "age-rating",
+        "locale": "",
+        "field": "ageRatingOverrideV2",
+        "reason": "field value differs",
+        "from": "NONE",
+        "to": "SIXTEEN_PLUS"
+      }
+    ],
+    "deletes": [],
+    "apiCalls": [
+      {
+        "operation": "update",
+        "scope": "categories",
+        "count": 1
+      },
+      {
+        "operation": "update",
+        "scope": "age-rating",
+        "count": 1
+      },
+      {
+        "operation": "create",
+        "scope": "review-information",
+        "count": 1
+      }
+    ]
+  }
+}

@@ -60,7 +60,11 @@ struct RootView: View {
             }
         }
         .preferredColorScheme(.dark)
-        .onAppear { DebugSeed.apply(to: DayStore.shared) }
+        .onAppear {
+            DebugSeed.apply(to: DayStore.shared)
+            DebugSeed.applyWitness()
+            DebugSeed.applyProbe()
+        }
         .onOpenURL { url in
             guard url.scheme == "zerobet" else { return }
             withAnimation(.inkMove) {
