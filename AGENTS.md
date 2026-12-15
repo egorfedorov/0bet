@@ -127,20 +127,26 @@ Verified in the exported IPA: profile FC=True, binary FC=YES, get-task-allow=fal
   bundled seed — so blocking works on a real phone even before the App Group signing is done,
   once the person enables the extension in Settings → Safari → Extensions.
 
-## macOS hosts shield (2026-12-14)
+## macOS DNS shield — App Store reality (2026-12-15)
 
-- `Shared/Blocker/MacHostsShield.swift` (mac-only): the seed list written into /etc/hosts as
-  0.0.0.0 routes, inside `# 0BET-SHIELD-BEGIN/END` markers. Install/remove go through
-  NSAppleScript `with administrator privileges` — the system itself asks for the password,
-  the app never sees it, and removal asks again. That friction is the product.
-- The section lives in the lock page (`CommitmentScreen`, mac-only) and re-reads /etc/hosts
-  every 15 s — deletion of the block is detected and the status goes red. The file is
-  world-readable; the watch costs nothing.
-- Honest limits, printed in the UI: browsers running their own secure DNS (DoH) bypass hosts;
-  mirrors younger than the list are unknown. The endgame layer is NE filter system extension
-  + own DNS backend (phase 2/3).
-- sed strip verified on a copy: `/^# 0BET-SHIELD-BEGIN$/,/^# 0BET-SHIELD-END$/d` is exact.
-
+- The hosts-file shield is DEAD for App Store distribution: sandboxed apps may not use
+  privilege escalation, full stop. `MacHostsShield.swift` is deleted; do not resurrect it
+  in the store build. (The owner may still have the block in /etc/hosts from the experiment —
+  removal: strip lines between `# 0BET-SHIELD-BEGIN/END` then `dscacheutil -flushcache`.)
+- `Shared/Blocker/MacDNSShield.swift` is the replacement: NEDNSSettingsManager +
+  NEDNSOverHTTPSSettings pointed at the same ControlD filtering resolver as iOS.
+  Entitlements (in project.yml, never the generated file): sandbox, network.client,
+  `com.apple.developer.networking.networkextension: [dns-settings]` — the NETWORK_EXTENSIONS
+  capability is enabled on the bundle id in the portal; automatic signing mints the rest.
+- Universal purchase = ONE bundle id: the mac target ships as `app.zerobet.ios` (same record,
+  same SKU). `app.zerobet.mac` was created in the portal and abandoned — harmless clutter.
+- macOS App Store REQUIRES `LSApplicationCategoryType` in the plist or the upload is rejected
+  (error 90242) — iOS does not. It's in project.yml (`public.app-category.healthcare-fitness`).
+- macOS screenshots: capture the debug build on the host Mac — the window sometimes spawns
+  offscreen, reposition it with AppleScript (`set position of window "0bet"`), shoot at logical
+  1280x800 (= physical 2560x1600, an accepted APP_DESKTOP size), flatten alpha before upload
+  or asc rejects the PNGs.
+- The debug launch flags (-debug-sealed etc.) work on macOS too.
 
 ## Mirror intelligence (2026-12-14)
 
@@ -183,11 +189,6 @@ the APP_GROUPS capability enabled (done earlier through the asc API key).
 - What still needs the distribution approval (already requested, id X7RU5MVFT9): TestFlight
   and App Store only. Everything on a developer device works today.
 
-## macOS hosts shield verified live (2026-12-14)
-
-The owner built the wall, watched stake.com die, then broke it — the full cycle works in both
-directions through the system's own password dialog. After list updates the wall needs one
-click on BUILD THE WALL again (the call is idempotent: strip + rewrite).
 
 ## The icon — the owner's decision, 2026-12-14
 
