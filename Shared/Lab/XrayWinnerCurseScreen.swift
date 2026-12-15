@@ -102,7 +102,7 @@ struct XrayWinnerCurseScreen: View {
                     .font(InkType.giant)
                     .foregroundStyle(Ink.white)
                 Spacer()
-                InkLabel(verbatim: "SPIN \(spins + 1)", size: 9.5)
+                InkLabel("SPIN \(spins + 1)", size: 9.5)
             }
             .padding(.top, 18)
 

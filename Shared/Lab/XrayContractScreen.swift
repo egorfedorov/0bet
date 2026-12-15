@@ -60,7 +60,7 @@ struct XrayContractScreen: View {
                 .padding(.top, 10)
 
             VStack(alignment: .leading, spacing: 0) {
-                InkLabel(verbatim: "AFFILIATE AGREEMENT · \(c.num) OF \(clauses.count)", size: 9.5)
+                InkLabel("AFFILIATE AGREEMENT · \(c.num) OF \(clauses.count)", size: 9.5)
                     .padding(.top, 18)
                 Text(c.text)
                     .font(InkType.body)

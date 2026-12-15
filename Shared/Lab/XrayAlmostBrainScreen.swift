@@ -77,14 +77,14 @@ struct XrayAlmostBrainScreen: View {
                         Text("■")
                             .font(InkFont.mono(16))
                             .foregroundStyle(Ink.white)
-                        InkLabel(verbatim: "JACKPOT — ONE ROW OFF", size: 9)
+                        InkLabel("JACKPOT — ONE ROW OFF", size: 9)
                     }
                 }
                 .padding(.vertical, 26)
             }
             .padding(.top, 16)
 
-            InkLabel(verbatim: "ROUND \(roundIndex + 1) OF \(rounds.count)", size: 9.5)
+            InkLabel("ROUND \(roundIndex + 1) OF \(rounds.count)", size: 9.5)
                 .padding(.top, 12)
 
             Text("The pull to press again:")

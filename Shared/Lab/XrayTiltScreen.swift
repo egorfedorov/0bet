@@ -79,7 +79,7 @@ struct XrayTiltScreen: View {
                     .foregroundStyle(Ink.white)
                 Spacer()
                 VStack(alignment: .trailing, spacing: 2) {
-                    InkLabel(verbatim: "SPIN \(spins + 1) OF 12", size: 9.5)
+                    InkLabel("SPIN \(spins + 1) OF 12", size: 9.5)
                     if let out = lastOutcome {
                         InkLabel(verbatim: out, size: 9.5)
                     }

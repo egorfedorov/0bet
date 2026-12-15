@@ -41,7 +41,7 @@ struct XrayLastScreen: View {
                     .lineSpacing(InkType.leading)
                     .padding(.top, 14)
 
-                Text(verbatim: "DAY \(store.dayIndex) · \(store.spinsNotMade) SPINS NOT MADE · $\(Int(store.moneyKept)) KEPT")
+                Text("DAY \(store.dayIndex) · \(store.spinsNotMade) SPINS NOT MADE · $\(Int(store.moneyKept)) KEPT")
                     .font(InkFont.mono(11, weight: .medium))
                     .inkTracking(1.1)
                     .foregroundStyle(Ink.white)

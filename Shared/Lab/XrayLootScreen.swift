@@ -78,9 +78,9 @@ struct XrayLootScreen: View {
             .padding(.top, 16)
 
             HStack {
-                InkLabel(verbatim: "OPENED \(opened) · SPENT $\(String(format: "%.2f", spent))", size: 9.5)
+                InkLabel("OPENED \(opened) · SPENT $\(String(format: "%.2f", spent))", size: 9.5)
                 Spacer()
-                InkLabel(verbatim: "VALUE BACK $\(String(format: "%.2f", value))", size: 9.5)
+                InkLabel("VALUE BACK $\(String(format: "%.2f", value))", size: 9.5)
             }
             .padding(.top, 10)
 

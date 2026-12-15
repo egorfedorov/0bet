@@ -49,7 +49,7 @@ struct ProvablyFairScreen: View {
                     HStack {
                         InkLabel("ROLLS RECOMPUTED", size: 8)
                         Spacer()
-                        InkLabel(verbatim: "\(verified)/\(engine.rollCount) · INTACT", color: Ink.white, size: 8)
+                        InkLabel("\(verified)/\(engine.rollCount) · INTACT", color: Ink.white, size: 8)
                     }
                     .padding(.top, 8)
                 }

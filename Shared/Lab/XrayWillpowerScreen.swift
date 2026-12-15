@@ -59,7 +59,7 @@ struct XrayWillpowerScreen: View {
     private var resistBody: some View {
         VStack(alignment: .leading, spacing: 0) {
             HStack {
-                InkLabel(verbatim: "DON'T PRESS · \(secondsLeft)s LEFT", size: 9.5)
+                InkLabel("DON'T PRESS · \(secondsLeft)s LEFT", size: 9.5)
                 Spacer()
             }
             .padding(.top, 16)

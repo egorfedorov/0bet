@@ -92,7 +92,7 @@ struct XrayChaseScreen: View {
 
             if presses > 0 {
                 HStack {
-                    InkLabel(verbatim: "CHASED \(presses) × $10 · WON BACK $\(Int(recovered))", size: 9.5)
+                    InkLabel("CHASED \(presses) × $10 · WON BACK $\(Int(recovered))", size: 9.5)
                     Spacer()
                     if let last = lastResult {
                         InkLabel(verbatim: last > 0 ? "LAST: +$\(Int(last))" : "LAST: $0", size: 9.5)
