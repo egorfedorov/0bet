@@ -68,67 +68,1562 @@ const CHERRY_SVG = '<svg width="76" height="76" viewBox="0 0 100 100" fill="none
   '<line class="d3" x1="13" y1="9" x2="91" y2="93" stroke-width="9"/></svg>';
 
 const LAND = {
-  en: {
-    title: '0bet — zero bets a day. The anti-gambling instrument for iPhone.',
-    desc: 'Block casinos on your iPhone with Apple\'s own Screen Time, a 72-hour lock, and one chosen person who sees your pulse. Free, open source, no accounts. Mom will know.',
-    over: 'THE ANTI-GAMBLING INSTRUMENT',
-    h1: 'Zero bets a day.',
-    sub: '0bet blocks casinos on your iPhone with Apple\'s own Screen Time, locks the decision for 72 hours, and — if you want — quietly shows one person you trust whether your protection is still alive.',
-    sections: [
-      ['01 · THE SHIELD', 'The machine stops opening.',
-       'Casino apps and gambling sites are blocked by Apple\'s own Screen Time and a Safari content shield — the same system parents trust, turned by your one decision. 0bet cannot switch it off for you. That is the strongest thing about it.'],
-      ['02 · THE LOCK', '72 hours against the impulse.',
-       'Weakening the protection takes a waiting period, not a tap. The urge peaks in minutes; the lock holds for days. You can always ask — the answer just arrives later, when you no longer need it.'],
-      ['03 · THE WITNESS', 'Mom will know.',
-       'One link, one person you choose. No app for them, no account — a quiet page shows your clean day, your shields, your last pulse. If the protection dies, the pulse falls silent, and silence is the message. That is the moment they promised to care about.'],
-      ['04 · THE LAB', 'The machine, x-rayed.',
-       'The slot machine\'s real math runs on your device: the turnover trap, three nights at the reels, the provably-fair shell game. Not warnings — the actual numbers, spinning in front of you.'],
-      ['05 · THE HONESTY', 'What we cannot block.',
-       'Another phone. A VPN we have never heard of. A factory reset. Your own 72 hours. No app can block these — whoever promises more is lying. 0bet is a wall with an honest door, and the door has a witness.'],
-      ['06 · PRIVACY', 'Nothing leaves the device. Almost.',
-       'No accounts, no analytics, no ads. The count, the money, the urge — everything lives on your phone. The one exception is the witness pulse, and only if you switch it on: a pseudonymous heartbeat — the day count and the state of the shields. Never your name, never your apps.'],
+  "ar": {
+    "desc": "احظر الكازينوهات على آيفونك بوقت الشاشة الخاص بآبل نفسها، وقفل 72 ساعة، وشخص واحد مختار يرى نبضك. مجاني، مفتوح المصدر، بلا حسابات. ستعرف ماما.",
+    "fine": "مجاني · مفتوح المصدر · بلا حسابات · بلا تتبع",
+    "footer": "0bet.mom — لأن ماما يجب أن تعرف.",
+    "h1": "صفر رهان في اليوم.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "مصدر مفتوح.",
+    "ossP": "كل سطر مقروء: قوائم الحظر، رياضيات المختبر، عامل الشاهد. دقّقه، انسخه، أو تحقق فقط أننا نفعل ما تقوله هذه الصفحة.",
+    "over": "الأداة ضد القمار",
+    "sections": [
+      [
+        "01 · الدرع",
+        "الآلة تتوقف عن الفتح.",
+        "تطبيقات الكازينو ومواقع القمار تُحظر بوقت الشاشة من آبل ودرع محتوى سفاري — نفس النظام الذي يثق به الآباء، مقلوبًا بقرارك الواحد. 0bet لا يستطيع إطفاءه عنك. هذه أقوى ما فيه."
+      ],
+      [
+        "02 · القفل",
+        "72 ساعة ضد الاندفاع.",
+        "إضعاف الحماية يتطلب فترة انتظار، لا نقرة. الرغبة تبلغ ذروتها في دقائق؛ القفل يصمد أيامًا. يمكنك أن تطلب دائمًا — الجواب يصل لاحقًا فحسب، حين لم تعد بحاجة إليه."
+      ],
+      [
+        "03 · الشاهد",
+        "ستعرف ماما.",
+        "رابط واحد، شخص واحد تختاره. بلا تطبيق له، بلا حساب — صفحة هادئة تعرض يومك النظيف ودروعك ونبضك الأخير. إذا ماتت الحماية، يصمت النبض، والصمت هو الرسالة. تلك هي اللحظة التي وعدوا أن يهتموا بها."
+      ],
+      [
+        "04 · المختبر",
+        "الآلة، بالأشعة.",
+        "رياضيات ماكينة القمار الحقيقية تعمل على جهازك: فخ التدوير، ثلاث ليالٍ عند البكرات، لعبة الأكواب الثلاثة provably-fair. ليست تحذيرات — الأرقام الحقيقية تدور أمامك."
+      ],
+      [
+        "05 · الصدق",
+        "ما لا نستطيع حظره.",
+        "هاتف آخر. VPN لم نسمع به قط. إعادة ضبط المصنع. اثنتان وسبعون ساعة خاصة بك. لا يستطيع أي تطبيق حظر هذه — من يعد بأكثر يكذب. 0bet جدار له باب صادق، وللباب شاهد."
+      ],
+      [
+        "06 · الخصوصية",
+        "لا شيء يغادر الجهاز. تقريبًا.",
+        "بلا حسابات، بلا تحليلات، بلا إعلانات. العدّاد والمال والرغبة — كلها تعيش في هاتفك. الاستثناء الوحيد هو نبض الشاهد، وفقط إن فعّلته: نبض قلب مستعار — عدد الأيام وحالة الدروع. أبدًا ليس اسمك، أبدًا ليست تطبيقاتك."
+      ]
     ],
-    witnessLink: 'see a live witness page',
-    ossH: 'Open source.',
-    ossP: 'Every line is readable: the blocking lists, the lab math, the witness worker. Audit it, fork it, or just check that we do what this page says.',
-    ossBtn: 'GITHUB.COM/EGORFEDOROV/0BET',
-    footer: '0bet.mom — because mom should know.',
-    fine: 'free · open source · no accounts · no tracking',
+    "sub": "0bet يحظر الكازينوهات على آيفونك بوقت الشاشة من آبل، يقفل القرار 72 ساعة، و — إن شئت — يُري بصمت لشخص واحد تثق به ما إذا كانت حمايتك ما زالت حية.",
+    "title": "0bet — صفر رهان في اليوم. الأداة ضد القمار للآيفون.",
+    "witnessLink": "شاهد صفحة شاهد حية"
   },
-  ru: {
-    title: '0bet — ни одной ставки. Инструмент против казино для iPhone.',
-    desc: 'Блокировка казино и ставок на айфоне штатным Экранным временем Apple, замок на 72 часа и один близкий человек, который видит твой пульс. Бесплатно, open source, без аккаунтов. Мама будет знать.',
-    over: 'ИНСТРУМЕНТ ПРОТИВ АЗАРТА',
-    h1: 'Ни одной ставки в день.',
-    sub: '0bet закрывает казино на твоём айфоне штатным Экранным временем Apple, замораживает решение на 72 часа и — если захочешь — тихо показывает одному близкому человеку, жива ли твоя защита.',
-    sections: [
-      ['01 · ЩИТ', 'Машина перестаёт открываться.',
-       'Казино-приложения и сайты блокируются Экранным временем Apple и щитом в Safari — та же система, которой родители доверяют детей, повёрнутая твоим одним решением. 0bet не может выключить её за тебя. Это самое сильное в ней место.'],
-      ['02 · ЗАМОК', '72 часа против импульса.',
-       'Ослабить защиту — это ожидание, а не один тап. Тяга пиковая в минутах; замок держит днями. Попросить можно всегда — просто ответ приходит позже, когда он уже не нужен.'],
-      ['03 · СВИДЕТЕЛЬ', 'Мама будет знать.',
-       'Одна ссылка, один человек по твоему выбору. Ему не нужно ни приложения, ни аккаунта — тихая страница показывает твой чистый день, твои щиты, твой последний пульс. Если защита умрёт, пульс замолчит, и молчание — это и есть сообщение. Это тот момент, о котором он обещал заботиться.'],
-      ['04 · ЛАБОРАТОРИЯ', 'Машина под рентгеном.',
-       'Настоящая математика слот-машины считается на твоём устройстве: ловушка оборота, три ночи у барабанов, честная-честная игра. Не предупреждения — сами числа, крутящиеся перед тобой.'],
-      ['05 · ЧЕСТНОСТЬ', 'Что мы не можем заблокировать.',
-       'Другой телефон. VPN, о котором мы не знаем. Полный сброс. Твои собственные 72 часа. Ни одно приложение не может это — кто обещает больше, врёт. 0bet — это стена с честной дверью, а у двери есть свидетель.'],
-      ['06 · ПРИВАТНОСТЬ', 'Ничего не покидает устройство. Почти.',
-       'Без аккаунтов, без аналитики, без рекламы. Счёт, деньги, тяга — всё живёт на твоём телефоне. Единственное исключение — пульс свидетеля, и только если ты сам его включил: псевдонимное сердцебиение — число дня и состояние щитов. Никогда имя, никогда список приложений.'],
+  "ca": {
+    "desc": "Bloca casinos al teu iPhone amb el Temps d'ús de l'Apple, un pany de 72 hores i una persona escollida que veu el teu pols. Gratis, codi obert, sense comptes. La mare ho sabrà.",
+    "fine": "gratis · codi obert · sense comptes · sense rastreig",
+    "footer": "0bet.mom — perquè la mare hauria de saber-ho.",
+    "h1": "Zero apostes al dia.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Codi obert.",
+    "ossP": "Cada línia és legible: les llistes de bloqueig, la matemàtica del laboratori, el worker del testimoni. Audita'l, fes-ne fork o simplement comprova que fem el que diu aquesta pàgina.",
+    "over": "L'INSTRUMENT ANTI-JOC",
+    "sections": [
+      [
+        "01 · L'ESCUT",
+        "La màquina deixa d'obrir-se.",
+        "Les apps de casino i les webs d'apostes queden bloquejades pel Temps d'ús de l'Apple i un escut de contingut del Safari — el mateix sistema en què confien els pares, girat per la teva única decisió. 0bet no el pot apagar per tu. Això és el més fort que té."
+      ],
+      [
+        "02 · EL PANY",
+        "72 hores contra l'impuls.",
+        "Debilitar la protecció exigeix una espera, no un toc. L'impuls culmina en minuts; el pany aguanta dies. Sempre ho pots demanar — la resposta simplement arriba després, quan ja no la necessites."
+      ],
+      [
+        "03 · EL TESTIMONI",
+        "La mare ho sabrà.",
+        "Un enllaç, una persona que tries. Sense app per a ella, sense compte — una pàgina silenciosa mostra el teu dia net, els teus escuts, el teu últim pols. Si la protecció mor, el pols calla, i el silenci és el missatge. Aquest és el moment en què van prometre ser-hi."
+      ],
+      [
+        "04 · EL LABORATORI",
+        "La màquina, radiografiada.",
+        "La matemàtica real de la màquina escurabutxaques corre al teu dispositiu: la trampa del turnover, tres nits davant dels rodets, el joc dels gots del provably-fair. No advertències — els números reals, girant davant teu."
+      ],
+      [
+        "05 · L'HONESTESA",
+        "El que no podem bloquejar.",
+        "Un altre telèfon. Una VPN de la qual mai hem sentit a parlar. Un restabliment de fàbrica. Les teves pròpies 72 hores. Cap app no pot bloquejar això — qui promet més menteix. 0bet és un mur amb una porta honesta, i la porta té un testimoni."
+      ],
+      [
+        "06 · PRIVACITAT",
+        "Res no surt del dispositiu. Gairebé.",
+        "Sense comptes, sense analítica, sense anuncis. El comptador, els diners, l'impuls — tot viu al teu telèfon. L'única excepció és el pols del testimoni, i només si l'actives: un batec seudònim — el nombre de dies i l'estat dels escuts. Mai el teu nom, mai les teves apps."
+      ]
     ],
-    witnessLink: 'посмотреть живую страницу свидетеля',
-    ossH: 'Открытый код.',
-    ossP: 'Каждая строка читается: списки блокировки, математика лаборатории, воркер свидетеля. Проверяй, форкай или просто убедись, что мы делаем то, что здесь написано.',
-    ossBtn: 'GITHUB.COM/EGORFEDOROV/0BET',
-    footer: '0bet.mom — потому что мама должна знать.',
-    fine: 'бесплатно · открытый код · без аккаунтов · без слежки',
+    "sub": "0bet bloca casinos al teu iPhone amb el Temps d'ús de l'Apple, tanca la decisió amb clau durant 72 hores i — si vols — mostra en silenci a una persona de confiança si la teva protecció encara és viva.",
+    "title": "0bet — zero apostes al dia. L'instrument anti-joc per a iPhone.",
+    "witnessLink": "mira una pàgina de testimoni en viu"
   },
+  "cs": {
+    "desc": "Blokuje kasina na tvém iPhonu vlastním Časem u obrazovky Apple, zámkem na 72 hodin a jedním vybraným člověkem, který vidí tvůj puls. Zdarma, open source, bez účtů. Máma se to dozví.",
+    "fine": "zdarma · otevřený kód · bez účtů · bez sledování",
+    "footer": "0bet.mom — protože máma by to měla vědět.",
+    "h1": "Nula sázek denně.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Otevřený kód.",
+    "ossP": "Každý řádek je čitelný: blokovací seznamy, matematika laboratoře, worker svědka. Audituj ho, forkni ho, nebo si prostě ověř, že děláme, co tahle stránka říká.",
+    "over": "ANTI-HAZARDNÍ NÁSTROJ",
+    "sections": [
+      [
+        "01 · ŠTÍT",
+        "Stroj se přestává otevírat.",
+        "Casino aplikace a hazardní weby blokuje Čas u obrazovky Apple a safari obsahový štít — stejný systém, kterému rodiče věří, otočený tvým jediným rozhodnutím. 0bet ho za tebe nemůže vypnout. To je na něm to nejsilnější."
+      ],
+      [
+        "02 · ZÁMEK",
+        "72 hodin proti impulsu.",
+        "Oslabit ochranu vyžaduje čekací dobu, ne klepnutí. Touha vrcholí v minutách; zámek drží dny. Zeptat se můžeš vždy — odpověď prostě dorazí později, když ji už nepotřebuješ."
+      ],
+      [
+        "03 · SVĚDEK",
+        "Máma se to dozví.",
+        "Jeden odkaz, jeden člověk, kterého vybereš. Bez aplikace pro něj, bez účtu — tichá stránka ukazuje tvůj čistý den, tvé štíty, tvůj poslední puls. Když ochrana zemře, puls ztichne, a ticho je zpráva. To je ten okamžik, na který slíbili dávat pozor."
+      ],
+      [
+        "04 · LABORATOŘ",
+        "Stroj, rentgenový.",
+        "Skutečná matematika hracího automatu běží na tvém zařízení: past obratu, tři noci u bubnů, kuličková hra provably-fair. Ne varování — skutečná čísla, točící se před tebou."
+      ],
+      [
+        "05 · POCTIVOST",
+        "Co nedokážeme zablokovat.",
+        "Jiný telefon. VPN, o které jsme nikdy neslyšeli. Tovární reset. Tvých vlastních 72 hodin. Žádná aplikace tohle nezablokuje — kdo slibuje víc, lže. 0bet je zeď s poctivými dveřmi, a dveře mají svědka."
+      ],
+      [
+        "06 · SOUKROMÍ",
+        "Nic neopustí zařízení. Skoro.",
+        "Bez účtů, bez analytiky, bez reklam. Počítadlo, peníze, touha — všechno žije v tvém telefonu. Jediná výjimka je puls svědka, a jen pokud ho zapneš: pseudonymní tlukot srdce — počet dní a stav štítů. Nikdy tvé jméno, nikdy tvé aplikace."
+      ]
+    ],
+    "sub": "0bet blokuje kasina na tvém iPhonu Časem u obrazovky Apple, zamkne rozhodnutí na 72 hodin a — pokud chceš — tiše ukazuje jednomu člověku, kterému věříš, jestli tvoje ochrana ještě žije.",
+    "title": "0bet — nula sázek denně. Anti-hazardní nástroj pro iPhone.",
+    "witnessLink": "podívat se na živou stránku svědka"
+  },
+  "da": {
+    "desc": "Blokér casinoer på din iPhone med Apples egen Skærmtid, en 72-timers lås og én udvalgt person, der ser din puls. Gratis, open source, ingen konti. Mor vil vide det.",
+    "fine": "gratis · open source · ingen konti · ingen sporing",
+    "footer": "0bet.mom — fordi mor burde vide det.",
+    "h1": "Nul spil om dagen.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Open source.",
+    "ossP": "Hver linje er læsbar: blokkeringslisterne, lab-matematikken, vidne-workern. Auditér den, fork den eller tjek bare, at vi gør, hvad denne side siger.",
+    "over": "ANTI-SPILVÆRKTØJET",
+    "sections": [
+      [
+        "01 · SKOLDET",
+        "Maskinen holder op med at åbne.",
+        "Casino-apps og spillesider blokeres af Apples egen Skærmtid og et Safari-indholdsskjold — det samme system, forældre stoler på, vendt af din ene beslutning. 0bet kan ikke slå det fra for dig. Det er det stærkeste ved det."
+      ],
+      [
+        "02 · LÅSEN",
+        "72 timer mod impulsen.",
+        "At svække beskyttelsen kræver en ventetid, ikke et tryk. Trangen topper på minutter; låsen holder i dage. Du kan altid bede om det — svaret kommer bare senere, når du ikke længere har brug for det."
+      ],
+      [
+        "03 · VIDNET",
+        "Mor vil vide det.",
+        "Ét link, én person du vælger. Ingen app til dem, ingen konto — en stille side viser din rene dag, dine skjolde, din sidste puls. Hvis beskyttelsen dør, tier pulsen, og stilheden er beskeden. Det er det øjeblik, de har lovet at holde øje med."
+      ],
+      [
+        "04 · LABORATORIET",
+        "Maskinen, røntgenfotograferet.",
+        "Spilleautomatens rigtige matematik kører på din enhed: omsætningsfælden, tre nætter ved hjulene, provably-fair-koppespillet. Ikke advarsler — de rigtige tal, der snurrer foran dig."
+      ],
+      [
+        "05 · ÆRLIGHEDEN",
+        "Hvad vi ikke kan blokere.",
+        "En anden telefon. En VPN, vi aldrig har hørt om. En fabriksnulstilling. Dine egne 72 timer. Ingen app kan blokere det — den der lover mere, lyver. 0bet er en mur med en ærlig dør, og døren har et vidne."
+      ],
+      [
+        "06 · PRIVATLIV",
+        "Intet forlader enheden. Næsten.",
+        "Ingen konti, ingen analyse, ingen reklamer. Tællingen, pengene, trangen — alt lever på din telefon. Den eneste undtagelse er vidnepulsen, og kun hvis du tænder den: en pseudonym hjerterytme — dagens tal og skjoldenes tilstand. Aldrig dit navn, aldrig dine apps."
+      ]
+    ],
+    "sub": "0bet blokerer casinoer på din iPhone med Apples egen Skærmtid, låser beslutningen i 72 timer og viser — hvis du vil — stille for én person, du stoler på, om din beskyttelse stadig lever.",
+    "title": "0bet — nul spil om dagen. Anti-spilværktøjet til iPhone.",
+    "witnessLink": "se en levende vidneside"
+  },
+  "de": {
+    "desc": "Casinos auf deinem iPhone mit Apples eigener Bildschirmzeit sperren, ein 72-Stunden-Schloss und ein ausgewählter Mensch, der deinen Puls sieht. Kostenlos, Open Source, keine Accounts. Mama wird es wissen.",
+    "fine": "kostenlos · open source · keine accounts · kein tracking",
+    "footer": "0bet.mom — weil Mama es wissen soll.",
+    "h1": "Null Wetten am Tag.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Open Source.",
+    "ossP": "Jede Zeile ist lesbar: die Sperrlisten, die Labor-Mathematik, der Zeugen-Worker. Prüfe sie, forke sie oder vergewissere dich einfach, dass wir tun, was diese Seite sagt.",
+    "over": "DAS ANTI-GLÜCKSSPIEL-INSTRUMENT",
+    "sections": [
+      [
+        "01 · DER SCHILD",
+        "Die Maschine öffnet nicht mehr.",
+        "Casino-Apps und Glücksspielseiten werden von Apples eigener Bildschirmzeit und einem Safari-Inhaltsschild blockiert — dasselbe System, dem Eltern vertrauen, gedreht durch deine eine Entscheidung. 0bet kann es nicht für dich ausschalten. Das ist das Stärkste daran."
+      ],
+      [
+        "02 · DAS SCHLOSS",
+        "72 Stunden gegen den Impuls.",
+        "Den Schutz zu schwächen braucht eine Wartezeit, nicht einen Tipp. Der Drang gipfelt in Minuten; das Schloss hält tagelang. Fragen kannst du immer — die Antwort kommt nur später, wenn du sie nicht mehr brauchst."
+      ],
+      [
+        "03 · DER ZEUGE",
+        "Mama wird es wissen.",
+        "Ein Link, ein Mensch, den du wählst. Keine App für sie, kein Account — eine leise Seite zeigt deinen sauberen Tag, deine Schilde, deinen letzten Puls. Stirbt der Schutz, verstummt der Puls, und das Schweigen ist die Nachricht. Genau das ist der Moment, für den sie da sein wollten."
+      ],
+      [
+        "04 · DAS LABOR",
+        "Die Maschine, geröntgt.",
+        "Die echte Mathematik des Spielautomaten läuft auf deinem Gerät: die Umsatzfalle, drei Nächte an den Walzen, das provably-fair Hütchenspiel. Keine Warnungen — die echten Zahlen, die vor deinen Augen rotieren."
+      ],
+      [
+        "05 · DIE EHRLICHKEIT",
+        "Was wir nicht blockieren können.",
+        "Ein anderes Telefon. Ein VPN, von dem wir nie gehört haben. Ein Werksreset. Deine eigenen 72 Stunden. Keine App kann das blockieren — wer mehr verspricht, lügt. 0bet ist eine Mauer mit einer ehrlichen Tür, und die Tür hat einen Zeugen."
+      ],
+      [
+        "06 · PRIVATSPHÄRE",
+        "Nichts verlässt das Gerät. Fast.",
+        "Keine Accounts, keine Analytics, keine Werbung. Der Zähler, das Geld, der Drang — alles lebt auf deinem Telefon. Die eine Ausnahme ist der Zeugen-Puls, und nur wenn du ihn einschaltest: ein pseudonymer Herzschlag — die Tageszahl und der Zustand der Schilde. Nie dein Name, nie deine Apps."
+      ]
+    ],
+    "sub": "0bet sperrt Casinos auf deinem iPhone mit Apples eigener Bildschirmzeit, verriegelt die Entscheidung für 72 Stunden und zeigt — wenn du willst — leise einem Menschen, dem du vertraust, ob dein Schutz noch lebt.",
+    "title": "0bet — null Wetten am Tag. Das Anti-Glücksspiel-Instrument fürs iPhone.",
+    "witnessLink": "eine live Zeugen-Seite ansehen"
+  },
+  "el": {
+    "desc": "Κλείσε καζίνο στο iPhone σου με τον ίδιο τον Χρόνο Οθόνης της Apple, μια κλειδαριά 72 ωρών και έναν επιλεγμένο άνθρωπο που βλέπει τον παλμό σου. Δωρεάν, ανοιχτός κώδικας, χωρίς λογαριασμούς. Η μαμά θα ξέρει.",
+    "fine": "δωρεάν · ανοιχτός κώδικας · χωρίς λογαριασμούς · χωρίς παρακολούθηση",
+    "footer": "0bet.mom — γιατί η μαμά πρέπει να ξέρει.",
+    "h1": "Μηδέν στοιχήματα την ημέρα.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Ανοιχτός κώδικας.",
+    "ossP": "Κάθε γραμμή διαβάζεται: οι λίστες αποκλεισμού, τα μαθηματικά του εργαστηρίου, ο worker του μάρτυρα. Έλεγξέ τον, κλωνοποίησέ τον ή απλώς βεβαιώσου ότι κάνουμε ό,τι λέει αυτή η σελίδα.",
+    "over": "ΤΟ ΕΡΓΑΛΕΙΟ ΚΑΤΑ ΤΩΝ ΤΥΧΕΡΩΝ ΠΑΙΧΝΙΔΙΩΝ",
+    "sections": [
+      [
+        "01 · Η ΑΣΠΙΔΑ",
+        "Το μηχάνημα σταματά να ανοίγει.",
+        "Οι εφαρμογές καζίνο και οι ιστότοποι τυχερών παιχνιδιών μπλοκάρονται από τον Χρόνο Οθόνης της Apple και μια ασπίδα περιεχομένου Safari — το ίδιο σύστημα που εμπιστεύονται οι γονείς, γυρισμένο από τη μία σου απόφαση. Το 0bet δεν μπορεί να το σβήσει για σένα. Αυτό είναι το πιο δυνατό του."
+      ],
+      [
+        "02 · Η ΚΛΕΙΔΑΡΙΑ",
+        "72 ώρες ενάντια στην παρόρμηση.",
+        "Το να αποδυναμώσεις την προστασία θέλει αναμονή, όχι ένα πάτημα. Η επιθυμία κορυφώνεται σε λεπτά· η κλειδαριά κρατά μέρες. Μπορείς πάντα να ζητήσεις — η απάντηση απλώς φτάνει αργότερα, όταν δεν τη χρειάζεσαι πια."
+      ],
+      [
+        "03 · Ο ΜΑΡΤΥΡΑΣ",
+        "Η μαμά θα ξέρει.",
+        "Ένας σύνδεσμος, ένας άνθρωπος που διαλέγεις. Χωρίς εφαρμογή για αυτόν, χωρίς λογαριασμό — μια ήσυχη σελίδα δείχνει την καθαρή σου μέρα, τις ασπίδες σου, τον τελευταίο σου παλμό. Αν η προστασία πεθάνει, ο παλμός σωπαίνει, και η σιωπή είναι το μήνυμα. Αυτή είναι η στιγμή που υποσχέθηκαν να προσέχουν."
+      ],
+      [
+        "04 · ΤΟ ΕΡΓΑΣΤΗΡΙΟ",
+        "Το μηχάνημα, σε ακτινογραφία.",
+        "Η αληθινή μαθηματική του κουλοχέρη τρέχει στη συσκευή σου: η παγίδα του τζίρου, τρεις νύχτες στους τροχούς, το παιχνίδι με τα ποτήρια του provably-fair. Όχι προειδοποιήσεις — τα αληθινά νούμερα, που γυρίζουν μπροστά σου."
+      ],
+      [
+        "05 · Η ΕΙΛΙΚΡΙΝΕΙΑ",
+        "Αυτά που δεν μπορούμε να μπλοκάρουμε.",
+        "Ένα άλλο τηλέφωνο. Ένα VPN που δεν έχουμε ακούσει ποτέ. Μια επαναφορά εργοστασιακών ρυθμίσεων. Οι δικές σου 72 ώρες. Καμία εφαρμογή δεν μπορεί να τα μπλοκάρει — όποιος υπόσχεται περισσότερα λέει ψέματα. Το 0bet είναι ένας τοίχος με μια ειλικρινή πόρτα, και η πόρτα έχει έναν μάρτυρα."
+      ],
+      [
+        "06 · ΙΔΙΩΤΙΚΟΤΗΤΑ",
+        "Τίποτα δεν φεύγει από τη συσκευή. Σχεδόν.",
+        "Χωρίς λογαριασμούς, χωρίς αναλυτικά, χωρίς διαφημίσεις. Ο μετρητής, τα χρήματα, η επιθυμία — όλα ζουν στο τηλέφωνό σου. Η μόνη εξαίρεση είναι ο παλμός του μάρτυρα, και μόνο αν τον ενεργοποιήσεις: ένας ψευδώνυμος χτύπος καρδιάς — ο αριθμός των ημερών και η κατάσταση των ασπίδων. Ποτέ το όνομά σου, ποτέ οι εφαρμογές σου."
+      ]
+    ],
+    "sub": "Το 0bet κλείνει καζίνο στο iPhone σου με τον Χρόνο Οθόνης της Apple, κλειδώνει την απόφαση για 72 ώρες και — αν θέλεις — δείχνει σιωπηλά σε έναν άνθρωπο που εμπιστεύεσαι αν η προστασία σου είναι ακόμα ζωντανή.",
+    "title": "0bet — μηδέν στοιχήματα την ημέρα. Το εργαλείο κατά των τυχερών παιχνιδιών για iPhone.",
+    "witnessLink": "δες μια ζωντανή σελίδα μάρτυρα"
+  },
+  "en": {
+    "desc": "Block casinos on your iPhone with Apple's own Screen Time, a 72-hour lock, and one chosen person who sees your pulse. Free, open source, no accounts. Mom will know.",
+    "fine": "free · open source · no accounts · no tracking",
+    "footer": "0bet.mom — because mom should know.",
+    "h1": "Zero bets a day.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Open source.",
+    "ossP": "Every line is readable: the blocking lists, the lab math, the witness worker. Audit it, fork it, or just check that we do what this page says.",
+    "over": "THE ANTI-GAMBLING INSTRUMENT",
+    "sections": [
+      [
+        "01 · THE SHIELD",
+        "The machine stops opening.",
+        "Casino apps and gambling sites are blocked by Apple's own Screen Time and a Safari content shield — the same system parents trust, turned by your one decision. 0bet cannot switch it off for you. That is the strongest thing about it."
+      ],
+      [
+        "02 · THE LOCK",
+        "72 hours against the impulse.",
+        "Weakening the protection takes a waiting period, not a tap. The urge peaks in minutes; the lock holds for days. You can always ask — the answer just arrives later, when you no longer need it."
+      ],
+      [
+        "03 · THE WITNESS",
+        "Mom will know.",
+        "One link, one person you choose. No app for them, no account — a quiet page shows your clean day, your shields, your last pulse. If the protection dies, the pulse falls silent, and silence is the message. That is the moment they promised to care about."
+      ],
+      [
+        "04 · THE LAB",
+        "The machine, x-rayed.",
+        "The slot machine's real math runs on your device: the turnover trap, three nights at the reels, the provably-fair shell game. Not warnings — the actual numbers, spinning in front of you."
+      ],
+      [
+        "05 · THE HONESTY",
+        "What we cannot block.",
+        "Another phone. A VPN we have never heard of. A factory reset. Your own 72 hours. No app can block these — whoever promises more is lying. 0bet is a wall with an honest door, and the door has a witness."
+      ],
+      [
+        "06 · PRIVACY",
+        "Nothing leaves the device. Almost.",
+        "No accounts, no analytics, no ads. The count, the money, the urge — everything lives on your phone. The one exception is the witness pulse, and only if you switch it on: a pseudonymous heartbeat — the day count and the state of the shields. Never your name, never your apps."
+      ]
+    ],
+    "sub": "0bet blocks casinos on your iPhone with Apple's own Screen Time, locks the decision for 72 hours, and — if you want — quietly shows one person you trust whether your protection is still alive.",
+    "title": "0bet — zero bets a day. The anti-gambling instrument for iPhone.",
+    "witnessLink": "see a live witness page"
+  },
+  "es": {
+    "desc": "Bloquea casinos en tu iPhone con el Tiempo en pantalla de Apple, un cerrojo de 72 horas y una persona elegida que ve tu pulso. Gratis, open source, sin cuentas. Mamá lo sabrá.",
+    "fine": "gratis · código abierto · sin cuentas · sin rastreo",
+    "footer": "0bet.mom — porque mamá debería saberlo.",
+    "h1": "Cero apuestas al día.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Código abierto.",
+    "ossP": "Cada línea es legible: las listas de bloqueo, la matemática del laboratorio, el worker del testigo. Audítalo, hazle fork o simplemente comprueba que hacemos lo que esta página dice.",
+    "over": "EL INSTRUMENTO CONTRA EL JUEGO",
+    "sections": [
+      [
+        "01 · EL ESCUDO",
+        "La máquina deja de abrirse.",
+        "Las apps de casino y las webs de apuestas quedan bloqueadas por el Tiempo en pantalla de Apple y un escudo de contenido Safari — el mismo sistema en el que confían los padres, girado por tu única decisión. 0bet no puede apagarlo por ti. Eso es lo más fuerte que tiene."
+      ],
+      [
+        "02 · EL CERROJO",
+        "72 horas contra el impulso.",
+        "Debilitar la protección exige una espera, no un toque. El impulso culmina en minutos; el cerrojo aguanta días. Siempre puedes pedirlo — la respuesta simplemente llega después, cuando ya no la necesitas."
+      ],
+      [
+        "03 · EL TESTIGO",
+        "Mamá lo sabrá.",
+        "Un enlace, una persona que eliges. Sin app para ella, sin cuenta — una página silenciosa muestra tu día limpio, tus escudos, tu último pulso. Si la protección muere, el pulso calla, y el silencio es el mensaje. Ese es el momento en el que prometieron estar."
+      ],
+      [
+        "04 · EL LABORATORIO",
+        "La máquina, radiografiada.",
+        "La matemática real de la tragaperras corre en tu dispositivo: la trampa del turnover, tres noches ante los rodillos, el juego de los cubiletes del provably-fair. No advertencias — los números reales, girando delante de ti."
+      ],
+      [
+        "05 · LA HONESTIDAD",
+        "Lo que no podemos bloquear.",
+        "Otro teléfono. Una VPN de la que nunca oímos hablar. Un reseteo de fábrica. Tus propias 72 horas. Ninguna app puede bloquear eso — quien promete más miente. 0bet es un muro con una puerta honesta, y la puerta tiene un testigo."
+      ],
+      [
+        "06 · PRIVACIDAD",
+        "Nada sale del dispositivo. Casi.",
+        "Sin cuentas, sin analítica, sin anuncios. El contador, el dinero, el impulso — todo vive en tu teléfono. La única excepción es el pulso del testigo, y solo si lo activas: un latido seudónimo — el número de días y el estado de los escudos. Nunca tu nombre, nunca tus apps."
+      ]
+    ],
+    "sub": "0bet bloquea casinos en tu iPhone con el Tiempo en pantalla de Apple, cierra la decisión con llave durante 72 horas y — si quieres — muestra en silencio a una persona de confianza si tu protección sigue viva.",
+    "title": "0bet — cero apuestas al día. El instrumento anti-juego para iPhone.",
+    "witnessLink": "ver una página de testigo en vivo"
+  },
+  "fi": {
+    "desc": "Estä kasinot iPhonessasi Applen omalla Ruutuajalla, 72 tunnin lukolla ja yhdellä valitulla ihmisellä, joka näkee pulssisi. Ilmainen, avoin lähdekoodi, ei tilejä. Äiti tulee tietämään.",
+    "fine": "ilmainen · avoin lähdekoodi · ei tilejä · ei seurantaa",
+    "footer": "0bet.mom — koska äidin pitäisi tietää.",
+    "h1": "Nolla vetoa päivässä.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Avoin lähdekoodi.",
+    "ossP": "Jokainen rivi on luettavissa: estolistat, labran matematiikka, todistajan worker. Auditoi se, forkkaa se tai tarkista vain, että teemme mitä tämä sivu sanoo.",
+    "over": "UHKAPELIEN VASTAINEN TYÖKALU",
+    "sections": [
+      [
+        "01 · KILPI",
+        "Kone ei enää avaudu.",
+        "Kasinosovellukset ja uhkapelisivustot estää Applen oma Ruutuaika ja Safarin sisältökilpi — sama järjestelmä, johon vanhemmat luottavat, sinun yhdellä päätökselläsi käännettynä. 0bet ei voi sammuttaa sitä puolestasi. Se on sen vahvin puoli."
+      ],
+      [
+        "02 · LUKKO",
+        "72 tuntia impulssia vastaan.",
+        "Suojauksen heikentäminen vaatii odotusajan, ei napautusta. Himo huipentuu minuuteissa; lukko kestää päiviä. Pyytää voi aina — vastaus vain saapuu myöhemmin, kun et sitä enää tarvitse."
+      ],
+      [
+        "03 · TODISTAJA",
+        "Äiti tulee tietämään.",
+        "Yksi linkki, yksi valitsemasi ihminen. Ei sovellusta heille, ei tiliä — hiljainen sivu näyttää puhtaan päiväsi, kilpesi, viimeisimmän pulssisi. Jos suojaus kuolee, pulssi vaikenee, ja hiljaisuus on viesti. Se on se hetki, jonka he lupasivat huomata."
+      ],
+      [
+        "04 · LABRA",
+        "Kone, röntgenkuvattuna.",
+        "Kolikkopelin todellinen matematiikka pyörii laitteellasi: kierrätysansa, kolme yötä rullien ääressä, provably-fair-kuplapeli. Ei varoituksia — todelliset numerot pyörimässä edessäsi."
+      ],
+      [
+        "05 · REHELLISYYS",
+        "Mitä emme voi estää.",
+        "Toinen puhelin. VPN, josta emme ole koskaan kuulleet. Tehdasasetusten palautus. Omat 72 tuntiasi. Mikään sovellus ei voi estää näitä — joka lupaa enemmän, valehtelee. 0bet on muuri, jossa on rehellinen ovi, ja ovella on todistaja."
+      ],
+      [
+        "06 · YKSITYISYYS",
+        "Mikään ei lähde laitteelta. Melkein.",
+        "Ei tilejä, ei analytiikkaa, ei mainoksia. Laskenta, raha, himo — kaikki elää puhelimessasi. Ainoa poikkeus on todistajan pulssi, ja vain jos kytket sen päälle: pseudonyminen syke — päivien määrä ja kilpien tila. Ei koskaan nimeäsi, ei koskaan sovelluksiasi."
+      ]
+    ],
+    "sub": "0bet estää kasinot iPhonessasi Applen omalla Ruutuajalla, lukitsee päätöksen 72 tunniksi ja näyttää — jos haluat — hiljaa yhdelle luotetulle ihmiselle, onko suojauksesi vielä elossa.",
+    "title": "0bet — nolla vetoa päivässä. Uhkapelien vastainen työkalu iPhonelle.",
+    "witnessLink": "katso elävä todistajasivu"
+  },
+  "fr": {
+    "desc": "Bloque les casinos sur ton iPhone avec le Temps d'écran d'Apple, un verrou de 72 heures et une personne choisie qui voit ton pouls. Gratuit, open source, sans compte. Maman le saura.",
+    "fine": "gratuit · open source · sans compte · sans tracking",
+    "footer": "0bet.mom — parce que maman devrait savoir.",
+    "h1": "Zéro pari par jour.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Open source.",
+    "ossP": "Chaque ligne est lisible : les listes de blocage, les maths du labo, le worker du témoin. Audite-le, forke-le ou vérifie simplement que nous faisons ce que cette page dit.",
+    "over": "L'INSTRUMENT ANTI-CASINO",
+    "sections": [
+      [
+        "01 · LE BOUCLIER",
+        "La machine ne s'ouvre plus.",
+        "Les apps de casino et les sites de jeux d'argent sont bloqués par le Temps d'écran d'Apple et un bouclier de contenu Safari — le même système auquel les parents font confiance, retourné par ta seule décision. 0bet ne peut pas l'éteindre à ta place. C'est sa plus grande force."
+      ],
+      [
+        "02 · LE VERROU",
+        "72 heures contre l'impulsion.",
+        "Affaiblir la protection demande un délai, pas un tap. L'envie culmine en minutes ; le verrou tient des jours. Tu peux toujours demander — la réponse arrive juste plus tard, quand tu n'en as plus besoin."
+      ],
+      [
+        "03 · LE TÉMOIN",
+        "Maman le saura.",
+        "Un lien, une personne que tu choisis. Pas d'app pour elle, pas de compte — une page silencieuse montre ta journée propre, tes boucliers, ton dernier pouls. Si la protection meurt, le pouls se tait, et le silence est le message. C'est exactement le moment où ils ont promis d'être là."
+      ],
+      [
+        "04 · LE LABO",
+        "La machine, radiographiée.",
+        "La vraie mathématique de la machine à sous tourne sur ton appareil : le piège du turnover, trois nuits aux rouleaux, la bonneteau du provably-fair. Pas des avertissements — les vrais chiffres, qui tournent devant toi."
+      ],
+      [
+        "05 · L'HONNÊTETÉ",
+        "Ce que nous ne pouvons pas bloquer.",
+        "Un autre téléphone. Un VPN dont nous n'avons jamais entendu parler. Une réinitialisation d'usine. Tes propres 72 heures. Aucune app ne peut bloquer ça — qui promet plus ment. 0bet est un mur avec une porte honnête, et la porte a un témoin."
+      ],
+      [
+        "06 · VIE PRIVÉE",
+        "Rien ne quitte l'appareil. Presque.",
+        "Pas de comptes, pas d'analytics, pas de pubs. Le compteur, l'argent, l'envie — tout vit sur ton téléphone. La seule exception est le pouls du témoin, et seulement si tu l'actives : un battement de cœur pseudonyme — le nombre de jours et l'état des boucliers. Jamais ton nom, jamais tes apps."
+      ]
+    ],
+    "sub": "0bet bloque les casinos sur ton iPhone avec le Temps d'écran d'Apple, verrouille la décision pour 72 heures et — si tu veux — montre discrètement à une personne de confiance si ta protection est encore vivante.",
+    "title": "0bet — zéro pari par jour. L'instrument anti-casino pour iPhone.",
+    "witnessLink": "voir une page témoin en direct"
+  },
+  "he": {
+    "desc": "חסום קזינו באייפון שלך עם זמן המסך של אפל עצמה, מנעול של 72 שעות ואדם נבחר אחד שרואה את הדופק שלך. חינם, קוד פתוח, בלי חשבונות. אמא תדע.",
+    "fine": "חינם · קוד פתוח · בלי חשבונות · בלי מעקב",
+    "footer": "0bet.mom — כי אמא צריכה לדעת.",
+    "h1": "אפס הימורים ביום.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "קוד פתוח.",
+    "ossP": "כל שורה קריאה: רשימות החסימה, מתמטיקת המעבדה, ה-worker של העד. בדוק אותו, עשה fork, או פשוט ודא שאנחנו עושים מה שהדף הזה אומר.",
+    "over": "המכשיר נגד ההימורים",
+    "sections": [
+      [
+        "01 · המגן",
+        "המכונה מפסיקה להיפתח.",
+        "אפליקציות קזינו ואתרי הימורים נחסמים על ידי זמן המסך של אפל ומגן תוכן של ספארי — אותה מערכת שהורים סומכים עליה, הפוכה על ידי ההחלטה האחת שלך. 0bet לא יכול לכבות אותה בשבילך. זה הדבר החזק בו."
+      ],
+      [
+        "02 · המנעול",
+        "72 שעות נגד הדחף.",
+        "להחליש את ההגנה דורש זמן המתנה, לא הקשה. הדחף מגיע לשיא בדקות; המנעול מחזיק ימים. תמיד אפשר לבקש — התשובה פשוט מגיעה מאוחר יותר, כשכבר לא צריך אותה."
+      ],
+      [
+        "03 · העד",
+        "אמא תדע.",
+        "קישור אחד, אדם אחד שאתה בוחר. בלי אפליקציה בשבילו, בלי חשבון — דף שקט מראה את היום הנקי שלך, את המגנים, את הדופק האחרון. אם ההגנה מתה, הדופק שותק, והשקט הוא המסר. זה הרגע שהם הבטיחו לשים לב אליו."
+      ],
+      [
+        "04 · המעבדה",
+        "המכונה, בצילום רנטגן.",
+        "המתמטיקה האמיתית של מכונת המזל רצה על המכשיר שלך: מלכודת המחזור, שלושה לילות על הגלגלים, משחק שלושת הכוסות של provably-fair. לא אזהרות — המספרים האמיתיים, מסתובבים מולך."
+      ],
+      [
+        "05 · היושר",
+        "מה שאנחנו לא יכולים לחסום.",
+        "טלפון אחר. VPN שמעולם לא שמענו עליו. איפוס להגדרות יצרן. 72 השעות שלך עצמך. שום אפליקציה לא יכולה לחסום את אלה — מי שמבטיח יותר משקר. 0bet הוא חומה עם דלת ישרה, ולדלת יש עד."
+      ],
+      [
+        "06 · פרטיות",
+        "שום דבר לא יוצא מהמכשיר. כמעט.",
+        "בלי חשבונות, בלי אנליטיקה, בלי פרסומות. הספירה, הכסף, הדחף — הכל חי בטלפון שלך. היוצא מהכלל היחיד הוא דופק העד, ורק אם תפעיל אותו: פעימת לב אנונימית — מספר הימים ומצב המגנים. אף פעם לא השם שלך, אף פעם לא האפליקציות שלך."
+      ]
+    ],
+    "sub": "0bet חוסם קזינו באייפון שלך עם זמן המסך של אפל, נועל את ההחלטה ל-72 שעות ו — אם תרצה — מראה בשקט לאדם אחד שאתה סומך עליו אם ההגנה שלך עוד חיה.",
+    "title": "0bet — אפס הימורים ביום. המכשיר נגד ההימורים לאייפון.",
+    "witnessLink": "צפה בדף עד חי"
+  },
+  "hi": {
+    "desc": "अपने iPhone पर कैसीनो को Apple के अपने स्क्रीन टाइम से ब्लॉक करें, 72 घंटे का ताला और एक चुना हुआ व्यक्ति जो आपकी नब्ज देखता है। मुफ्त, ओपन सोर्स, बिना अकाउंट। माँ को पता चल जाएगा।",
+    "fine": "मुफ्त · ओपन सोर्स · बिना अकाउंट · बिना ट्रैकिंग",
+    "footer": "0bet.mom — क्योंकि माँ को पता होना चाहिए।",
+    "h1": "दिन में शून्य दांव।",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "ओपन सोर्स।",
+    "ossP": "हर लाइन पढ़ी जा सकती है: ब्लॉक लिस्ट, लैब का गणित, गवाह का worker। इसे ऑडिट करें, फोर्क करें, या बस जांच लें कि हम वही करते हैं जो यह पेज कहता है।",
+    "over": "जुआ-विरोधी साधन",
+    "sections": [
+      [
+        "01 · ढाल",
+        "मशीन खुलना बंद कर देती है।",
+        "कैसीनो ऐप्स और जुआ साइटें Apple के अपने स्क्रीन टाइम और Safari कंटेंट शील्ड से ब्लॉक होती हैं — वही सिस्टम जिस पर माता-पिता भरोसा करते हैं, आपके एक फैसले से पलटा हुआ। 0bet इसे आपके लिए बंद नहीं कर सकता। यही इसकी सबसे बड़ी ताकत है।"
+      ],
+      [
+        "02 · ताला",
+        "आवेग के खिलाफ 72 घंटे।",
+        "सुरक्षा कमजोर करने के लिए प्रतीक्षा चाहिए, एक टैप नहीं। ललक मिनटों में चरम पर होती है; ताला दिनों तक टिकता है। आप हमेशा मांग सकते हैं — जवाब बस बाद में आता है, जब आपको उसकी जरूरत नहीं रहती।"
+      ],
+      [
+        "03 · गवाह",
+        "माँ को पता चल जाएगा।",
+        "एक लिंक, एक व्यक्ति जिसे आप चुनते हैं। उनके लिए कोई ऐप नहीं, कोई अकाउंट नहीं — एक शांत पेज आपका साफ दिन, आपकी ढालें, आपकी आखिरी नब्ज दिखाता है। अगर सुरक्षा मर जाती है, नब्ज खामोश हो जाती है, और खामोशी ही संदेश है। यही वह पल है जिसका वादा उन्होंने किया था।"
+      ],
+      [
+        "04 · प्रयोगशाला",
+        "मशीन, एक्स-रे में।",
+        "स्लॉट मशीन का असली गणित आपके डिवाइस पर चलता है: टर्नओवर का जाल, रीलों पर तीन रातें, provably-fair का तीन-कप वाला खेल। चेतावनियां नहीं — असली नंबर, आपके सामने घूमते हुए।"
+      ],
+      [
+        "05 · ईमानदारी",
+        "जो हम ब्लॉक नहीं कर सकते।",
+        "दूसरा फोन। एक VPN जिसके बारे में हमने कभी नहीं सुना। फैक्टरी रीसेट। आपके अपने 72 घंटे। कोई ऐप इन्हें ब्लॉक नहीं कर सकता — जो ज्यादा वादा करे वह झूठ बोल रहा है। 0bet एक ईमानदार दरवाजे वाली दीवार है, और दरवाजे के पास एक गवाह है।"
+      ],
+      [
+        "06 · निजता",
+        "कुछ भी डिवाइस नहीं छोड़ता। लगभग।",
+        "कोई अकाउंट नहीं, कोई एनालिटिक्स नहीं, कोई विज्ञापन नहीं। गिनती, पैसा, ललक — सब आपके फोन में रहता है। एकमात्र अपवाद गवाह की नब्ज है, और वह भी सिर्फ अगर आप चालू करें: एक छद्म नाम की धड़कन — दिनों की संख्या और ढालों की स्थिति। कभी आपका नाम नहीं, कभी आपके ऐप्स नहीं।"
+      ]
+    ],
+    "sub": "0bet आपके iPhone पर कैसीनो को Apple के स्क्रीन टाइम से ब्लॉक करता है, फैसले को 72 घंटे के लिए बंद करता है और — अगर आप चाहें — चुपचाप एक भरोसेमंद व्यक्ति को दिखाता है कि आपकी सुरक्षा अभी भी जीवित है या नहीं।",
+    "title": "0bet — दिन में शून्य दांव. iPhone के लिए जुआ-विरोधी साधन.",
+    "witnessLink": "लाइव गवाह पेज देखें"
+  },
+  "hr": {
+    "desc": "Blokira kazina na tvom iPhoneu Appleovim vlastitim Vremenom zaslona, bravom od 72 sata i jednom odabranom osobom koja vidi tvoj puls. Besplatno, open source, bez računa. Mama će znati.",
+    "fine": "besplatno · otvoreni kod · bez računa · bez praćenja",
+    "footer": "0bet.mom — jer mama bi trebala znati.",
+    "h1": "Nula oklada dnevno.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Otvoreni kod.",
+    "ossP": "Svaka je linija čitljiva: popisi blokiranja, matematika laboratorija, worker svjedoka. Audiraj ga, forkaj ga ili jednostavno provjeri da radimo što ova stranica kaže.",
+    "over": "ANTI-KOCKARSKI INSTRUMENT",
+    "sections": [
+      [
+        "01 · ŠTIT",
+        "Stroj se prestaje otvarati.",
+        "Casino aplikacije i kockarske stranice blokira Vrijeme zaslona Apple i safari sadržajni štit — isti sustav kojem roditelji vjeruju, okrenut tvojom jedinom odlukom. 0bet ga ne može isključiti umjesto tebe. To je najjače na njemu."
+      ],
+      [
+        "02 · BRAVA",
+        "72 sata protiv impulsa.",
+        "Oslabiti zaštitu zahtijeva čekanje, ne dodir. Žudnja vrhuncem u minutama; brava drži danima. Pitati uvijek možeš — odgovor jednostavno stiže kasnije, kad ti više ne treba."
+      ],
+      [
+        "03 · SVJEDOK",
+        "Mama će znati.",
+        "Jedna poveznica, jedna osoba koju izabereš. Bez aplikacije za nju, bez računa — tihu stranicu pokazuje tvoj čisti dan, tvoje štitove, tvoj zadnji puls. Ako zaštita umre, puls utihne, a tišina je poruka. To je trenutak na koji su obećali paziti."
+      ],
+      [
+        "04 · LABORATORIJ",
+        "Stroj, rendgenskog snimka.",
+        "Prava matematika automata radi na tvom uređaju: zamka prometa, tri noći uz bubnjeve, igra tri čaše provably-fair. Ne upozorenja — pravi brojevi, vrte se pred tobom."
+      ],
+      [
+        "05 · POŠTENJE",
+        "Što ne možemo blokirati.",
+        "Drugi telefon. VPN o kojem nikad nismo čuli. Tvornički reset. Tvojih vlastitih 72 sata. Nijedna aplikacija to ne može blokirati — tko obećava više, laže. 0bet je zid s poštenim vratima, a vrata imaju svjedoka."
+      ],
+      [
+        "06 · PRIVATNOST",
+        "Ništa ne napušta uređaj. Gotovo.",
+        "Bez računa, bez analitike, bez reklama. Brojač, novac, žudnja — sve živi u tvom telefonu. Jedini izuzetak je puls svjedoka, i samo ako ga uključiš: pseudonimni otkucaj srca — broj dana i stanje štitova. Nikad tvoje ime, nikad tvoje aplikacije."
+      ]
+    ],
+    "sub": "0bet blokira kazina na tvom iPhoneu Vremenom zaslona Apple, zaključava odluku na 72 sata i — ako želiš — tiho pokazuje jednoj osobi kojoj vjeruješ je li tvoja zaštita još živa.",
+    "title": "0bet — nula oklada dnevno. Anti-kockarski instrument za iPhone.",
+    "witnessLink": "pogledaj živu stranicu svjedoka"
+  },
+  "hu": {
+    "desc": "Blokkold a kaszinókat az iPhone-odon az Apple saját Képernyőidejével, egy 72 órás zárral és egy kiválasztott emberrel, aki látja a pulzusod. Ingyenes, nyílt forráskódú, fiókok nélkül. Anya tudni fogja.",
+    "fine": "ingyenes · nyílt forráskódú · fiókok nélkül · nyomon követés nélkül",
+    "footer": "0bet.mom — mert anyának tudnia kellene.",
+    "h1": "Nulla fogadás naponta.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Nyílt forráskód.",
+    "ossP": "Minden sor olvasható: a blokkolási listák, a labor matematikája, a tanú workere. Auditáld, forkold, vagy csak győződj meg róla, hogy azt tesszük, amit ez az oldal mond.",
+    "over": "A SZERENCSEJÁTÉK-ELLENES ESZKÖZ",
+    "sections": [
+      [
+        "01 · A PAJZS",
+        "A gép többé nem nyílik meg.",
+        "A kaszinóappokat és szerencsejáték-oldalakat az Apple saját Képernyőideje és egy Safari tartalompajzs blokkolja — ugyanaz a rendszer, amelyben a szülők bíznak, a te egyetlen döntéseddel megfordítva. A 0bet nem tudja helyetted kikapcsolni. Ez a legerősebb benne."
+      ],
+      [
+        "02 · A ZÁR",
+        "72 óra az impulzus ellen.",
+        "A védelem gyengítéséhez várakozási idő kell, nem egy koppintás. A vágy percek alatt tetőzik; a zár napokig tart. Kérdezni mindig lehet — a válasz csak később érkezik, amikor már nincs rá szükséged."
+      ],
+      [
+        "03 · A TANÚ",
+        "Anya tudni fogja.",
+        "Egy link, egy ember, akit te választasz. Nekik nincs app, nincs fiók — egy csendes oldal mutatja a tiszta napod, a pajzsaid, az utolsó pulzusod. Ha a védelem meghal, a pulzus elhallgat, és a csend az üzenet. Ez az a pillanat, amelyre ígéretet tettek."
+      ],
+      [
+        "04 · A LABOR",
+        "A gép, röntgenen.",
+        "A nyerőgép valódi matematikája a készülékeden fut: a forgalom-csapda, három éjszaka a tárcsáknál, a provably-fair kupakos játék. Nem figyelmeztetések — a valódi számok, előtted pörögve."
+      ],
+      [
+        "05 · A ŐSZINTESÉG",
+        "Amit nem tudunk blokkolni.",
+        "Egy másik telefon. Egy VPN, amelyről sosem hallottunk. Egy gyári visszaállítás. A saját 72 órád. Egyetlen app sem tudja ezeket blokkolni — aki többet ígér, hazudik. A 0bet egy fal egy becsületes ajtóval, és az ajtónak tanúja van."
+      ],
+      [
+        "06 · ADATVÉDELEM",
+        "Semmi nem hagyja el a készüléket. Majdnem.",
+        "Nincsenek fiókok, nincs analitika, nincsenek hirdetések. A számláló, a pénz, a vágy — minden a telefonodon él. Az egyetlen kivétel a tanú pulzusa, és csak ha bekapcsolod: egy álneves szívverés — a napok száma és a pajzsok állapota. Soha a neved, soha az appjaid."
+      ]
+    ],
+    "sub": "A 0bet blokkolja a kaszinókat az iPhone-odon az Apple saját Képernyőidejével, 72 órára zárolja a döntést, és — ha akarod — csendben megmutatja egyetlen megbízható embernek, hogy a védelmed még él-e.",
+    "title": "0bet — nulla fogadás naponta. A szerencsejáték-ellenes eszköz iPhone-ra.",
+    "witnessLink": "nézz meg egy élő tanúoldalt"
+  },
+  "id": {
+    "desc": "Blokir kasino di iPhone-mu dengan Durasi Layar milik Apple, gembok 72 jam, dan satu orang pilihan yang melihat denyutmu. Gratis, open source, tanpa akun. Mama akan tahu.",
+    "fine": "gratis · open source · tanpa akun · tanpa pelacakan",
+    "footer": "0bet.mom — karena mama harus tahu.",
+    "h1": "Nol taruhan sehari.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Open source.",
+    "ossP": "Setiap baris bisa dibaca: daftar blokir, matematika lab, worker saksi. Audit, fork, atau cukup periksa bahwa kami melakukan apa yang halaman ini katakan.",
+    "over": "INSTRUMEN ANTI-JUDI",
+    "sections": [
+      [
+        "01 · PERISAI",
+        "Mesin berhenti terbuka.",
+        "Aplikasi kasino dan situs judi diblokir oleh Durasi Layar milik Apple dan perisai konten Safari — sistem yang sama yang dipercaya orang tua, diputar oleh satu keputusanmu. 0bet tidak bisa mematikannya untukmu. Itulah yang paling kuat darinya."
+      ],
+      [
+        "02 · GEMBOK",
+        "72 jam melawan impuls.",
+        "Melemahkan perlindungan butuh masa tunggu, bukan satu ketukan. Dorongan itu memuncak dalam hitungan menit; gembok bertahan berhari-hari. Kamu selalu bisa meminta — jawabannya hanya datang belakangan, saat kamu sudah tidak membutuhkannya."
+      ],
+      [
+        "03 · SAKSI",
+        "Mama akan tahu.",
+        "Satu tautan, satu orang yang kamu pilih. Tanpa aplikasi untuk mereka, tanpa akun — halaman hening menampilkan harimu yang bersih, perisaimu, denyut terakhirmu. Jika perlindungan mati, denyut terdiam, dan keheningan adalah pesannya. Itulah momen yang mereka janjikan untuk peduli."
+      ],
+      [
+        "04 · LAB",
+        "Mesin, dirontgen.",
+        "Matematika asli mesin slot berjalan di perangkatmu: jebakan turnover, tiga malam di gulungan, permainan tiga cangkir provably-fair. Bukan peringatan — angka-angka asli, berputar di depanmu."
+      ],
+      [
+        "05 · KEJUJURAN",
+        "Yang tidak bisa kami blokir.",
+        "Ponsel lain. VPN yang belum pernah kami dengar. Reset pabrik. 72 jam milikmu sendiri. Tidak ada aplikasi yang bisa memblokir ini — siapa pun yang menjanjikan lebih sedang berbohong. 0bet adalah tembok dengan pintu yang jujur, dan pintunya punya saksi."
+      ],
+      [
+        "06 · PRIVASI",
+        "Tidak ada yang meninggalkan perangkat. Hampir.",
+        "Tanpa akun, tanpa analitik, tanpa iklan. Hitungan, uang, dorongan — semuanya hidup di ponselmu. Satu-satunya pengecualian adalah denyut saksi, dan hanya jika kamu menyalakannya: detak jantung pseudonim — jumlah hari dan keadaan perisai. Tidak pernah namamu, tidak pernah aplikasimu."
+      ]
+    ],
+    "sub": "0bet memblokir kasino di iPhone-mu dengan Durasi Layar milik Apple, mengunci keputusan selama 72 jam, dan — kalau kamu mau — diam-diam menunjukkan kepada satu orang yang kamu percaya apakah perlindunganmu masih hidup.",
+    "title": "0bet — nol taruhan sehari. Instrumen anti-judi untuk iPhone.",
+    "witnessLink": "lihat halaman saksi langsung"
+  },
+  "it": {
+    "desc": "Blocca i casinò sul tuo iPhone con Tempo di utilizzo di Apple, un lucchetto di 72 ore e una persona scelta che vede il tuo polso. Gratis, open source, senza account. La mamma lo saprà.",
+    "fine": "gratis · open source · senza account · senza tracking",
+    "footer": "0bet.mom — perché la mamma dovrebbe saperlo.",
+    "h1": "Zero scommesse al giorno.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Open source.",
+    "ossP": "Ogni riga è leggibile: le liste di blocco, la matematica del laboratorio, il worker del testimone. Verificalo, forkalo o controlla semplicemente che facciamo ciò che questa pagina dice.",
+    "over": "LO STRUMENTO CONTRO IL GIOCO D'AZZARDO",
+    "sections": [
+      [
+        "01 · LO SCUDO",
+        "La macchina smette di aprirsi.",
+        "Le app di casinò e i siti di scommesse sono bloccati da Tempo di utilizzo di Apple e da uno scudo di contenuti Safari — lo stesso sistema di cui si fidano i genitori, ruotato dalla tua unica decisione. 0bet non può spegnerlo per te. È la sua forza più grande."
+      ],
+      [
+        "02 · IL LUCCHETTO",
+        "72 ore contro l'impulso.",
+        "Indebolire la protezione richiede un'attesa, non un tap. L'impulso arriva al picco in minuti; il lucchetto tiene per giorni. Puoi sempre chiedere — la risposta arriva solo più tardi, quando non ti serve più."
+      ],
+      [
+        "03 · IL TESTIMONE",
+        "La mamma lo saprà.",
+        "Un link, una persona che scegli. Nessuna app per lei, nessun account — una pagina silenziosa mostra il tuo giorno pulito, i tuoi scudi, il tuo ultimo polso. Se la protezione muore, il polso tace, e il silenzio è il messaggio. Quello è il momento in cui hanno promesso di esserci."
+      ],
+      [
+        "04 · IL LABORATORIO",
+        "La macchina, ai raggi x.",
+        "La matematica vera della slot machine gira sul tuo dispositivo: la trappola del turnover, tre notti ai rulli, il gioco delle tre carte del provably-fair. Non avvertimenti — i numeri veri, che girano davanti a te."
+      ],
+      [
+        "05 · L'ONESTÀ",
+        "Cosa non possiamo bloccare.",
+        "Un altro telefono. Una VPN di cui non abbiamo mai sentito parlare. Un ripristino di fabbrica. Le tue stesse 72 ore. Nessuna app può bloccare queste cose — chi promette di più mente. 0bet è un muro con una porta onesta, e la porta ha un testimone."
+      ],
+      [
+        "06 · PRIVACY",
+        "Niente lascia il dispositivo. Quasi.",
+        "Nessun account, nessuna analytics, nessuna pubblicità. Il conteggio, i soldi, l'impulso — tutto vive sul tuo telefono. L'unica eccezione è il polso del testimone, e solo se lo attivi: un battito pseudonimo — il numero del giorno e lo stato degli scudi. Mai il tuo nome, mai le tue app."
+      ]
+    ],
+    "sub": "0bet blocca i casinò sul tuo iPhone con Tempo di utilizzo di Apple, serra la decisione per 72 ore e — se vuoi — mostra in silenzio a una persona di fiducia se la tua protezione è ancora viva.",
+    "title": "0bet — zero scommesse al giorno. Lo strumento anti-gioco per iPhone.",
+    "witnessLink": "vedi una pagina testimone dal vivo"
+  },
+  "ja": {
+    "desc": "Apple純正のスクリーンタイムでiPhoneのカジノをブロック。72時間のロックと、あなたの鼓動を見守る選んだひとり。無料、オープンソース、アカウント不要。お母さんに知られる。",
+    "fine": "無料 · オープンソース · アカウント不要 · トラッキングなし",
+    "footer": "0bet.mom — お母さんは知るべきだから。",
+    "h1": "一日ゼロベット。",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "オープンソース。",
+    "ossP": "すべての行が読めます：ブロックリスト、ラボの数学、証人のworker。監査するもよし、フォークするもよし、このページの通りにやっているか確かめるだけでもよし。",
+    "over": "アンチギャンブル・インストゥルメント",
+    "sections": [
+      [
+        "01 · シールド",
+        "マシンは開かなくなる。",
+        "カジノアプリとギャンブルサイトは、Apple純正のスクリーンタイムとSafariコンテンツシールドによってブロックされます——親が信頼するのと同じ仕組みを、あなたのひとつの決断で反転させたもの。0betはあなたの代わりにそれを切ることができません。それが最大の強みです。"
+      ],
+      [
+        "02 · ロック",
+        "衝動に抗する72時間。",
+        "保護を弱めるには、タップではなく待機時間が必要です。衝動は数分でピークを迎え、ロックは数日持ちこたえます。いつでも頼めます——答えが届くのは後で、もう必要ない頃です。"
+      ],
+      [
+        "03 · 証人",
+        "お母さんに知られる。",
+        "ひとつのリンク、あなたが選ぶひとり。相手にアプリはいらない、アカウントもいらない——静かなページが、クリーンな一日とシールドと最後の鼓動を映します。保護が死ねば鼓動は黙り、沈黙がメッセージになります。それが、彼らが気にかけると約束した瞬間です。"
+      ],
+      [
+        "04 · ラボ",
+        "マシン、レントゲン。",
+        "スロットマシンの本当の数学があなたのデバイスで動きます：ターンオーバーの罠、リールの三夜、provably-fairのカップゲーム。警告ではなく——目の前で回る本物の数字です。"
+      ],
+      [
+        "05 · 正直さ",
+        "私たちにブロックできないもの。",
+        "別の電話。聞いたことのないVPN。工場出荷時リセット。あなた自身の72時間。どのアプリもこれらをブロックできません——それ以上を約束する者は嘘をついています。0betは正直なドアのある壁であり、そのドアには証人がいます。"
+      ],
+      [
+        "06 · プライバシー",
+        "デバイスから何も出ない。ほぼ。",
+        "アカウントなし、分析なし、広告なし。カウントもお金も衝動も——すべてあなたの電話に住んでいます。唯一の例外は証人の鼓動で、あなたがオンにした時だけ：仮名の心拍——日数とシールドの状態。あなたの名前は決して、アプリも決して。"
+      ]
+    ],
+    "sub": "0betはApple純正のスクリーンタイムでiPhoneのカジノをブロックし、決断を72時間ロックし——望むなら——信頼するたったひとりに、あなたの保護がまだ生きているかを静かに伝えます。",
+    "title": "0bet — 一日ゼロベット。iPhoneのためのギャンブル対策ツール。",
+    "witnessLink": "ライブの証人ページを見る"
+  },
+  "ko": {
+    "desc": "Apple의 스크린 타임으로 iPhone의 카지노를 차단하고, 72시간 잠금과 당신의 맥박을 보는 단 한 명의 사람. 무료, 오픈소스, 계정 없음. 엄마가 알게 돼.",
+    "fine": "무료 · 오픈소스 · 계정 없음 · 추적 없음",
+    "footer": "0bet.mom — 엄마는 알아야 하니까.",
+    "h1": "하루 베팅 제로.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "오픈소스.",
+    "ossP": "모든 줄을 읽을 수 있습니다: 차단 목록, 실험실 수학, 증인 worker. 감사하든, 포크하든, 이 페이지가 말하는 대로 하는지 확인만 해도 됩니다.",
+    "over": "도박 차단 도구",
+    "sections": [
+      [
+        "01 · 방패",
+        "기계가 열리지 않는다.",
+        "카지노 앱과 도박 사이트는 Apple의 스크린 타임과 Safari 콘텐츠 방패에 의해 차단됩니다 — 부모가 신뢰하는 바로 그 시스템을 당신의 하나의 결정으로 뒤집은 것입니다. 0bet은 당신을 위해 그것을 끌 수 없습니다. 그것이 가장 강력한 점입니다."
+      ],
+      [
+        "02 · 자물쇠",
+        "충동에 맞서는 72시간.",
+        "보호를 약화하려면 탭이 아니라 대기 시간이 필요합니다. 충동은 몇 분 만에 정점에 달하고, 자물쇠는 며칠을 버팁니다. 언제든 요청할 수 있습니다 — 답은 그저 나중에 도착합니다, 더는 필요 없을 때쯤에요."
+      ],
+      [
+        "03 · 증인",
+        "엄마가 알게 돼.",
+        "하나의 링크, 당신이 고른 한 사람. 그들에게 앱도 필요 없고 계정도 필요 없습니다 — 조용한 페이지가 깨끗한 하루와 방패와 마지막 맥박을 보여줍니다. 보호가 죽으면 맥박이 침묵하고, 침묵이 메시지입니다. 그것이 그들이 돌보기로 약속한 순간입니다."
+      ],
+      [
+        "04 · 실험실",
+        "기계, 엑스레이.",
+        "슬롯머신의 진짜 수학이 당신의 기기에서 돌아갑니다: 회전율의 함정, 릴에서의 세 번의 밤, provably-fair 컵 게임. 경고가 아니라 — 눈앞에서 돌아가는 진짜 숫자들입니다."
+      ],
+      [
+        "05 · 정직",
+        "우리가 차단할 수 없는 것.",
+        "다른 폰. 들어본 적 없는 VPN. 공장 초기화. 당신 자신의 72시간. 어떤 앱도 이것들을 차단할 수 없습니다 — 그 이상을 약속하는 자는 거짓말을 하는 것입니다. 0bet은 정직한 문이 있는 벽이고, 그 문에는 증인이 있습니다."
+      ],
+      [
+        "06 · 프라이버시",
+        "아무것도 기기를 떠나지 않는다. 거의.",
+        "계정 없음, 분석 없음, 광고 없음. 카운트도 돈도 충동도 — 전부 당신의 폰에 살고 있습니다. 유일한 예외는 증인의 맥박이며, 켰을 때만입니다: 가명의 심장박동 — 날짜 수와 방패의 상태. 결코 당신의 이름도, 결코 당신의 앱도 아닙니다."
+      ]
+    ],
+    "sub": "0bet은 Apple의 스크린 타임으로 iPhone의 카지노를 차단하고, 결정을 72시간 잠그고 — 원한다면 — 당신이 신뢰하는 단 한 사람에게 보호가 아직 살아 있는지 조용히 보여줍니다.",
+    "title": "0bet — 하루 베팅 제로. iPhone을 위한 도박 차단 도구.",
+    "witnessLink": "라이브 증인 페이지 보기"
+  },
+  "ms": {
+    "desc": "Sekat kasino pada iPhone anda dengan Masa Skrin Apple sendiri, kunci 72 jam dan seorang insan pilihan yang melihat denyut anda. Percuma, sumber terbuka, tiada akaun. Mak akan tahu.",
+    "fine": "percuma · sumber terbuka · tiada akaun · tiada penjejakan",
+    "footer": "0bet.mom — kerana mak patut tahu.",
+    "h1": "Kosong taruhan sehari.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Sumber terbuka.",
+    "ossP": "Setiap baris boleh dibaca: senarai sekatan, matematik makmal, worker saksi. Audit ia, fork ia, atau hanya periksa bahawa kami melakukan apa yang halaman ini katakan.",
+    "over": "INSTRUMEN ANTI-JUDI",
+    "sections": [
+      [
+        "01 · PERISAI",
+        "Mesin berhenti terbuka.",
+        "Aplikasi kasino dan laman judi disekat oleh Masa Skrin Apple sendiri dan perisai kandungan Safari — sistem sama yang dipercayai ibu bapa, diputar oleh satu keputusan anda. 0bet tidak dapat mematikannya untuk anda. Itulah yang paling kuat padanya."
+      ],
+      [
+        "02 · KUNCI",
+        "72 jam menentang impuls.",
+        "Melemahkan perlindungan memerlukan tempoh menunggu, bukan satu ketukan. Keinginan memuncak dalam beberapa minit; kunci bertahan berhari-hari. Anda sentiasa boleh meminta — jawapannya hanya tiba kemudian, apabila anda tidak lagi memerlukannya."
+      ],
+      [
+        "03 · SAKSI",
+        "Mak akan tahu.",
+        "Satu pautan, seorang insan yang anda pilih. Tiada aplikasi untuk mereka, tiada akaun — halaman sunyi memaparkan hari bersih anda, perisai anda, denyut terakhir anda. Jika perlindungan mati, denyut terdiam, dan keheningan adalah mesejnya. Itulah detik yang mereka janjikan untuk ambil berat."
+      ],
+      [
+        "04 · MAKMAL",
+        "Mesin, dirontgen.",
+        "Matematik sebenar mesin slot berjalan pada peranti anda: perangkap turnover, tiga malam di gelendong, permainan tiga cawan provably-fair. Bukan amaran — angka sebenar, berputar di hadapan anda."
+      ],
+      [
+        "05 · KEJUJURAN",
+        "Apa yang kami tidak dapat sekat.",
+        "Telefon lain. VPN yang kami tidak pernah dengar. Tetapan semula kilang. 72 jam anda sendiri. Tiada aplikasi dapat menyekat ini — sesiapa yang menjanjikan lebih sedang berbohong. 0bet adalah tembok dengan pintu yang jujur, dan pintu itu mempunyai saksi."
+      ],
+      [
+        "06 · PRIVASI",
+        "Tiada apa yang meninggalkan peranti. Hampir.",
+        "Tiada akaun, tiada analitik, tiada iklan. Kiraan, wang, keinginan — semuanya hidup dalam telefon anda. Satu-satunya pengecualian ialah denyut saksi, dan hanya jika anda menghidupkannya: degupan jantung nama samaran — bilangan hari dan keadaan perisai. Tidak pernah nama anda, tidak pernah aplikasi anda."
+      ]
+    ],
+    "sub": "0bet menyekat kasino pada iPhone anda dengan Masa Skrin Apple sendiri, mengunci keputusan selama 72 jam dan — jika anda mahu — secara senyap menunjukkan kepada seorang yang anda percayai sama ada perlindungan anda masih hidup.",
+    "title": "0bet — kosong taruhan sehari. Instrumen anti-judi untuk iPhone.",
+    "witnessLink": "lihat halaman saksi langsung"
+  },
+  "nb": {
+    "desc": "Blokker casinoer på iPhonen din med Apples egen Skjermtid, en 72-timers lås og én utvalgt person som ser pulsen din. Gratis, åpen kildekode, ingen kontoer. Mamma vil vite.",
+    "fine": "gratis · åpen kildekode · ingen kontoer · ingen sporing",
+    "footer": "0bet.mom — fordi mamma burde vite.",
+    "h1": "Null spill om dagen.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Åpen kildekode.",
+    "ossP": "Hver linje er lesbar: blokkeringslistene, lab-matematikken, vitne-workern. Revider den, fork den eller bare sjekk at vi gjør det denne siden sier.",
+    "over": "ANTI-SPILLVERKTØYET",
+    "sections": [
+      [
+        "01 · SKJOLDET",
+        "Maskinen slutter å åpne seg.",
+        "Casino-apper og spillsider blokkeres av Apples egen Skjermtid og et Safari-innholdsskjold — det samme systemet foreldre stoler på, snudd av ditt ene valg. 0bet kan ikke skru det av for deg. Det er det sterkeste med det."
+      ],
+      [
+        "02 · LÅSEN",
+        "72 timer mot impulsen.",
+        "Å svekke beskyttelsen krever en ventetid, ikke et trykk. Trangen topper seg på minutter; låsen holder i dager. Du kan alltid be — svaret kommer bare senere, når du ikke lenger trenger det."
+      ],
+      [
+        "03 · VITNET",
+        "Mamma vil vite.",
+        "Én lenke, én person du velger. Ingen app for dem, ingen konto — en stille side viser den rene dagen din, skjoldene dine, siste puls. Hvis beskyttelsen dør, faller pulsen taus, og stillheten er meldingen. Det er øyeblikket de lovet å passe på."
+      ],
+      [
+        "04 · LABEN",
+        "Maskinen, røntgent.",
+        "Spilleautomatens virkelige matematikk kjører på enheten din: omsetningsfellen, tre netter ved hjulene, provably-fair-bekerspillet. Ikke advarsler — de virkelige tallene, snurrende foran deg."
+      ],
+      [
+        "05 · ÆRLIGHETEN",
+        "Hva vi ikke kan blokkere.",
+        "En annen telefon. En VPN vi aldri har hørt om. En fabrikktilbakestilling. Dine egne 72 timer. Ingen app kan blokkere det — den som lover mer, lyver. 0bet er en mur med en ærlig dør, og døren har et vitne."
+      ],
+      [
+        "06 · PERSONVERN",
+        "Ingenting forlater enheten. Nesten.",
+        "Ingen kontoer, ingen analyse, ingen reklame. Tellingen, pengene, trangen — alt lever på telefonen din. Det eneste unntaket er vitnepulsen, og bare hvis du skrur den på: en pseudonym hjerterytme — dagens tall og skjoldenes tilstand. Aldri navnet ditt, aldri appene dine."
+      ]
+    ],
+    "sub": "0bet blokkerer casinoer på iPhonen din med Apples egen Skjermtid, låser avgjørelsen i 72 timer og viser — hvis du vil — stille for én person du stoler på om beskyttelsen din fortsatt lever.",
+    "title": "0bet — null spill om dagen. Anti-spillverktøyet for iPhone.",
+    "witnessLink": "se en levende vitneside"
+  },
+  "nl": {
+    "desc": "Blokkeer casino's op je iPhone met Apples eigen Schermtijd, een slot van 72 uur en één gekozen persoon die je pols ziet. Gratis, open source, geen accounts. Mam zal het weten.",
+    "fine": "gratis · open source · geen accounts · geen tracking",
+    "footer": "0bet.mom — omdat mam het zou moeten weten.",
+    "h1": "Nul weddenschappen per dag.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Open source.",
+    "ossP": "Elke regel is leesbaar: de blokkeerlijsten, de lab-wiskunde, de getuigen-worker. Audit hem, fork hem, of check gewoon dat wij doen wat deze pagina zegt.",
+    "over": "HET ANTI-GOKINSTRUMENT",
+    "sections": [
+      [
+        "01 · HET SCHILD",
+        "De machine gaat niet meer open.",
+        "Casino-apps en goksites worden geblokkeerd door Apples eigen Schermtijd en een Safari-contentschild — hetzelfde systeem dat ouders vertrouwen, omgedraaid door jouw ene beslissing. 0bet kan het niet voor je uitzetten. Dat is het sterkste eraan."
+      ],
+      [
+        "02 · HET SLOT",
+        "72 uur tegen de impuls.",
+        "De bescherming verzwakken kost een wachttijd, geen tik. De drang piekt in minuten; het slot houdt dagen stand. Vragen kan altijd — het antwoord komt gewoon later, als je het niet meer nodig hebt."
+      ],
+      [
+        "03 · DE GETUIGE",
+        "Mam zal het weten.",
+        "Eén link, één persoon die jij kiest. Geen app voor hen, geen account — een stille pagina toont je schone dag, je schilden, je laatste pols. Als de bescherming sterft, zwijgt de pols, en de stilte is de boodschap. Dat is het moment waarop ze beloofden te letten."
+      ],
+      [
+        "04 · HET LAB",
+        "De machine, geröntgend.",
+        "De echte wiskunde van de gokautomaat draait op je apparaat: de turnover-val, drie nachten aan de rollen, het balletje-onder-de-kop van provably-fair. Geen waarschuwingen — de echte cijfers, draaiend voor je neus."
+      ],
+      [
+        "05 · DE EERLIJKHEID",
+        "Wat wij niet kunnen blokkeren.",
+        "Een andere telefoon. Een VPN waar we nooit van gehoord hebben. Een fabrieksreset. Je eigen 72 uur. Geen app kan dat blokkeren — wie meer belooft, liegt. 0bet is een muur met een eerlijke deur, en de deur heeft een getuige."
+      ],
+      [
+        "06 · PRIVACY",
+        "Niets verlaat het apparaat. Bijna.",
+        "Geen accounts, geen analytics, geen advertenties. De telling, het geld, de drang — alles leeft op je telefoon. De enige uitzondering is de getuigenpuls, en alleen als je hem aanzet: een pseudonieme hartslag — het aantal dagen en de staat van de schilden. Nooit je naam, nooit je apps."
+      ]
+    ],
+    "sub": "0bet blokkeert casino's op je iPhone met Apples eigen Schermtijd, vergrendelt de beslissing voor 72 uur en laat — als je wilt — stilletjes één persoon die je vertrouwt zien of je bescherming nog leeft.",
+    "title": "0bet — nul weddenschappen per dag. Het anti-gokinstrument voor iPhone.",
+    "witnessLink": "bekijk een live getuigenpagina"
+  },
+  "pl": {
+    "desc": "Blokuje kasyna na twoim iPhonie przez ekranowy czas Apple, kłódkę na 72 godziny i jedną wybraną osobę, która widzi twój puls. Za darmo, open source, bez kont. Mama będzie wiedziała.",
+    "fine": "za darmo · otwarty kod · bez kont · bez śledzenia",
+    "footer": "0bet.mom — bo mama powinna wiedzieć.",
+    "h1": "Zero zakładów dziennie.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Otwarty kod.",
+    "ossP": "Każda linia jest czytelna: listy blokowania, matematyka laboratorium, worker świadka. Audytuj, forkuj albo po prostu sprawdź, że robimy to, co mówi ta strona.",
+    "over": "INSTRUMENT ANTYHAZARDOWY",
+    "sections": [
+      [
+        "01 · TARCZA",
+        "Maszyna przestaje się otwierać.",
+        "Aplikacje kasyn i strony hazardowe są blokowane przez Czas przed ekranem Apple i tarczę treści Safari — ten sam system, któremu ufają rodzice, odwrócony twoją jedną decyzją. 0bet nie może go za ciebie wyłączyć. To jest w nim najsilniejsze."
+      ],
+      [
+        "02 · KŁÓDKA",
+        "72 godziny przeciw impulsowi.",
+        "Osłabienie ochrony wymaga oczekiwania, nie dotknięcia. Pragnienie osiąga szczyt w minuty; kłódka trzyma dniami. Zawsze możesz poprosić — odpowiedź po prostu przychodzi później, gdy już jej nie potrzebujesz."
+      ],
+      [
+        "03 · ŚWIADEK",
+        "Mama będzie wiedziała.",
+        "Jeden link, jedna osoba, którą wybierzesz. Bez aplikacji dla niej, bez konta — cicha strona pokazuje twój czysty dzień, twoje tarcze, twój ostatni puls. Jeśli ochrona umrze, puls milknie, a cisza jest wiadomością. To jest moment, na który obiecali czekać."
+      ],
+      [
+        "04 · LABORATORIUM",
+        "Maszyna, prześwietlona.",
+        "Prawdziwa matematyka automatu działa na twoim urządzeniu: pułapka obrotu, trzy noce przy bębnach, gra w trzy kubki provably-fair. Nie ostrzeżenia — prawdziwe liczby, kręcące się przed tobą."
+      ],
+      [
+        "05 · UCZCIWOŚĆ",
+        "Czego nie potrafimy zablokować.",
+        "Inny telefon. VPN, o którym nigdy nie słyszeliśmy. Reset fabryczny. Twoje własne 72 godziny. Żadna aplikacja tego nie zablokuje — kto obiecuje więcej, kłamie. 0bet jest murem z uczciwymi drzwiami, a drzwi mają świadka."
+      ],
+      [
+        "06 · PRYWATNOŚĆ",
+        "Nic nie opuszcza urządzenia. Prawie.",
+        "Bez kont, bez analityki, bez reklam. Licznik, pieniądze, pragnienie — wszystko żyje w twoim telefonie. Jedyny wyjątek to puls świadka, i tylko jeśli go włączysz: pseudonimowe bicie serca — liczba dni i stan tarcz. Nigdy twoje imię, nigdy twoje aplikacje."
+      ]
+    ],
+    "sub": "0bet blokuje kasyna na twoim iPhonie przez Czas przed ekranem Apple, zamyka decyzję na 72 godziny i — jeśli chcesz — po cichu pokazuje jednej zaufanej osobie, czy twoja ochrona wciąż żyje.",
+    "title": "0bet — zero zakładów dziennie. Instrument antyhazardowy na iPhone'a.",
+    "witnessLink": "zobacz żywą stronę świadka"
+  },
+  "pt": {
+    "desc": "Bloqueia cassinos no teu iPhone com o Tempo de ecrã da Apple, um cadeado de 72 horas e uma pessoa escolhida que vê o teu pulso. Grátis, open source, sem contas. A mamã vai saber.",
+    "fine": "grátis · código aberto · sem contas · sem rastreio",
+    "footer": "0bet.mom — porque a mamã devia saber.",
+    "h1": "Zero apostas por dia.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Código aberto.",
+    "ossP": "Cada linha é legível: as listas de bloqueio, a matemática do laboratório, o worker da testemunha. Audita-o, faz-lhe fork ou simplesmente confirma que fazemos o que esta página diz.",
+    "over": "O INSTRUMENTO CONTRA O JOGO",
+    "sections": [
+      [
+        "01 · O ESCUDO",
+        "A máquina deixa de abrir.",
+        "Apps de cassino e sites de apostas ficam bloqueados pelo Tempo de ecrã da Apple e por um escudo de conteúdo do Safari — o mesmo sistema em que os pais confiam, virado pela tua única decisão. O 0bet não o pode desligar por ti. É isso que tem de mais forte."
+      ],
+      [
+        "02 · O CADEADO",
+        "72 horas contra o impulso.",
+        "Enfraquecer a proteção exige uma espera, não um toque. O impulso atinge o pico em minutos; o cadeado aguenta dias. Podes sempre pedir — a resposta simplesmente chega mais tarde, quando já não precisas dela."
+      ],
+      [
+        "03 · A TESTEMUNHA",
+        "A mamã vai saber.",
+        "Um link, uma pessoa que escolhes. Sem app para ela, sem conta — uma página silenciosa mostra o teu dia limpo, os teus escudos, o teu último pulso. Se a proteção morrer, o pulso cala-se, e o silêncio é a mensagem. Esse é o momento em que ela prometeu estar."
+      ],
+      [
+        "04 · O LABORATÓRIO",
+        "A máquina, radiografada.",
+        "A matemática real da slot machine corre no teu dispositivo: a armadilha do turnover, três noites aos rolos, o jogo dos copos do provably-fair. Não avisos — os números reais, a girar à tua frente."
+      ],
+      [
+        "05 · A HONESTIDADE",
+        "O que não conseguimos bloquear.",
+        "Outro telemóvel. Uma VPN de que nunca ouvimos falar. Um reset de fábrica. As tuas próprias 72 horas. Nenhuma app consegue bloquear isto — quem promete mais está a mentir. O 0bet é um muro com uma porta honesta, e a porta tem uma testemunha."
+      ],
+      [
+        "06 · PRIVACIDADE",
+        "Nada sai do dispositivo. Quase.",
+        "Sem contas, sem analítica, sem anúncios. A contagem, o dinheiro, o impulso — tudo vive no teu telemóvel. A única exceção é o pulso da testemunha, e só se o ligares: um batimento cardíaco pseudónimo — o número do dia e o estado dos escudos. Nunca o teu nome, nunca as tuas apps."
+      ]
+    ],
+    "sub": "O 0bet bloqueia cassinos no teu iPhone com o Tempo de ecrã da Apple, tranca a decisão por 72 horas e — se quiseres — mostra em silêncio a uma pessoa em quem confias se a tua proteção ainda está viva.",
+    "title": "0bet — zero apostas por dia. O instrumento anti-jogo para iPhone.",
+    "witnessLink": "ver uma página de testemunha ao vivo"
+  },
+  "ro": {
+    "desc": "Blochează cazinourile pe iPhone-ul tău cu Screen Time-ul Apple, o lacăt de 72 de ore și o persoană aleasă care îți vede pulsul. Gratuit, open source, fără conturi. Mama va ști.",
+    "fine": "gratuit · cod deschis · fără conturi · fără urmărire",
+    "footer": "0bet.mom — pentru că mama ar trebui să știe.",
+    "h1": "Zero pariuri pe zi.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Cod deschis.",
+    "ossP": "Fiecare linie e citibilă: listele de blocare, matematica laboratorului, worker-ul martorului. Auditează-l, fork-uiește-l sau verifică pur și simplu că facem ce spune această pagină.",
+    "over": "INSTRUMENTUL ANTI-JOCURI DE NOROC",
+    "sections": [
+      [
+        "01 · SCUTUL",
+        "Mașina nu se mai deschide.",
+        "Aplicațiile de cazinou și site-urile de pariuri sunt blocate de Screen Time-ul Apple și un scut de conținut Safari — același sistem în care părinții au încredere, întors de singura ta decizie. 0bet nu îl poate opri în locul tău. Asta e ce mai tare lucru la el."
+      ],
+      [
+        "02 · LACĂTUL",
+        "72 de ore împotriva impulsului.",
+        "Slăbirea protecției cere o perioadă de așteptare, nu o atingere. Pofta culminează în minute; lacătul ține zile întregi. Poți oricând cere — răspunsul pur și simplu sosește mai târziu, când nu îl mai ai nevoie."
+      ],
+      [
+        "03 · MARTORUL",
+        "Mama va ști.",
+        "Un link, o persoană pe care o alegi. Fără aplicație pentru ei, fără cont — o pagină liniștită arată ziua ta curată, scuturile tale, ultimul puls. Dacă protecția moare, pulsul tace, și liniștea este mesajul. Acela e momentul de care au promis că vor avea grijă."
+      ],
+      [
+        "04 · LABORATORUL",
+        "Mașina, radiografiată.",
+        "Matematica reală a păcănelei rulează pe dispozitivul tău: capcana rulajului, trei nopți la role, jocul cu paharele provably-fair. Nu avertismente — cifrele reale, rotindu-se în fața ta."
+      ],
+      [
+        "05 · ONESTITATEA",
+        "Ce nu putem bloca.",
+        "Alt telefon. Un VPN de care n-am auzit vreodată. Un reset din fabrică. Propriile tale 72 de ore. Nicio aplicație nu poate bloca astea — cine promite mai mult minte. 0bet este un zid cu o ușă cinstită, iar ușa are un martor."
+      ],
+      [
+        "06 · CONFIDENȚIALITATE",
+        "Nimic nu părăsește dispozitivul. Aproape.",
+        "Fără conturi, fără analitice, fără reclame. Numărătoarea, banii, pofta — totul trăiește în telefonul tău. Singura excepție este pulsul martorului, și numai dacă îl pornești: o bătaie de inimă pseudonimă — numărul zilei și starea scuturilor. Niciodată numele tău, niciodată aplicațiile tale."
+      ]
+    ],
+    "sub": "0bet blochează cazinourile pe iPhone-ul tău cu Screen Time-ul Apple, încuie decizia pentru 72 de ore și — dacă vrei — arată în liniște unei persoane de încredere dacă protecția ta încă trăiește.",
+    "title": "0bet — zero pariuri pe zi. Instrumentul anti-jocuri de noroc pentru iPhone.",
+    "witnessLink": "vezi o pagină de martor live"
+  },
+  "ru": {
+    "desc": "Блокировка казино и ставок на айфоне штатным Экранным временем Apple, замок на 72 часа и один близкий человек, который видит твой пульс. Бесплатно, open source, без аккаунтов. Мама будет знать.",
+    "fine": "бесплатно · открытый код · без аккаунтов · без слежки",
+    "footer": "0bet.mom — потому что мама должна знать.",
+    "h1": "Ни одной ставки в день.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Открытый код.",
+    "ossP": "Каждая строка читается: списки блокировки, математика лаборатории, воркер свидетеля. Проверяй, форкай или просто убедись, что мы делаем то, что здесь написано.",
+    "over": "ИНСТРУМЕНТ ПРОТИВ АЗАРТА",
+    "sections": [
+      [
+        "01 · ЩИТ",
+        "Машина перестаёт открываться.",
+        "Казино-приложения и сайты блокируются Экранным временем Apple и щитом в Safari — та же система, которой родители доверяют детей, повёрнутая твоим одним решением. 0bet не может выключить её за тебя. Это самое сильное в ней место."
+      ],
+      [
+        "02 · ЗАМОК",
+        "72 часа против импульса.",
+        "Ослабить защиту — это ожидание, а не один тап. Тяга пиковая в минутах; замок держит днями. Попросить можно всегда — просто ответ приходит позже, когда он уже не нужен."
+      ],
+      [
+        "03 · СВИДЕТЕЛЬ",
+        "Мама будет знать.",
+        "Одна ссылка, один человек по твоему выбору. Ему не нужно ни приложения, ни аккаунта — тихая страница показывает твой чистый день, твои щиты, твой последний пульс. Если защита умрёт, пульс замолчит, и молчание — это и есть сообщение. Это тот момент, о котором он обещал заботиться."
+      ],
+      [
+        "04 · ЛАБОРАТОРИЯ",
+        "Машина под рентгеном.",
+        "Настоящая математика слот-машины считается на твоём устройстве: ловушка оборота, три ночи у барабанов, честная-честная игра. Не предупреждения — сами числа, крутящиеся перед тобой."
+      ],
+      [
+        "05 · ЧЕСТНОСТЬ",
+        "Что мы не можем заблокировать.",
+        "Другой телефон. VPN, о котором мы не знаем. Полный сброс. Твои собственные 72 часа. Ни одно приложение не может это — кто обещает больше, врёт. 0bet — это стена с честной дверью, а у двери есть свидетель."
+      ],
+      [
+        "06 · ПРИВАТНОСТЬ",
+        "Ничего не покидает устройство. Почти.",
+        "Без аккаунтов, без аналитики, без рекламы. Счёт, деньги, тяга — всё живёт на твоём телефоне. Единственное исключение — пульс свидетеля, и только если ты сам его включил: псевдонимное сердцебиение — число дня и состояние щитов. Никогда имя, никогда список приложений."
+      ]
+    ],
+    "sub": "0bet закрывает казино на твоём айфоне штатным Экранным временем Apple, замораживает решение на 72 часа и — если захочешь — тихо показывает одному близкому человеку, жива ли твоя защита.",
+    "title": "0bet — ни одной ставки. Инструмент против казино для iPhone.",
+    "witnessLink": "посмотреть живую страницу свидетеля"
+  },
+  "sk": {
+    "desc": "Blokuje kasína na tvojom iPhone vlastným Časom pred obrazovkou Apple, zámkom na 72 hodín a jedným vybraným človekom, ktorý vidí tvoj pulz. Zadarmo, open source, bez účtov. Mama sa to dozvie.",
+    "fine": "zadarmo · otvorený kód · bez účtov · bez sledovania",
+    "footer": "0bet.mom — pretože mama by to mala vedieť.",
+    "h1": "Nula stávok denne.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Otvorený kód.",
+    "ossP": "Každý riadok je čitateľný: blokovacie zoznamy, matematika laboratória, worker svedka. Audituj ho, forkni ho, alebo si jednoducho over, že robíme, čo táto stránka hovorí.",
+    "over": "ANTI-HAZARDNÝ NÁSTROJ",
+    "sections": [
+      [
+        "01 · ŠTÍT",
+        "Stroj sa prestáva otvárať.",
+        "Casino aplikácie a hazardné weby blokuje Čas pred obrazovkou Apple a safari obsahový štít — rovnaký systém, ktorému rodičia veria, otočený tvojím jediným rozhodnutím. 0bet ho za teba nemôže vypnúť. To je na ňom to najsilnejšie."
+      ],
+      [
+        "02 · ZÁMOK",
+        "72 hodín proti impulzu.",
+        "Oslabiť ochranu vyžaduje čakaciu dobu, nie klepnutie. Túžba vrcholí v minútach; zámok drží dni. Opýtať sa môžeš vždy — odpoveď jednoducho dorazí neskôr, keď ju už nepotrebuješ."
+      ],
+      [
+        "03 · SVEDOK",
+        "Mama sa to dozvie.",
+        "Jeden odkaz, jeden človek, ktorého vyberieš. Bez aplikácie pre neho, bez účtu — tichá stránka ukazuje tvoj čistý deň, tvoje štíty, tvoj posledný pulz. Ak ochrana zomrie, pulz stíchne, a ticho je správa. To je ten okamih, na ktorý sľúbili dávať pozor."
+      ],
+      [
+        "04 · LABORATÓRIUM",
+        "Stroj, röntgenový.",
+        "Skutočná matematika hracieho automatu beží na tvojom zariadení: pasca obratu, tri noci pri valcoch, guličková hra provably-fair. Nie varovania — skutočné čísla, točiace sa pred tebou."
+      ],
+      [
+        "05 · POCTIVOSŤ",
+        "Čo nedokážeme zablokovať.",
+        "Iný telefón. VPN, o ktorej sme nikdy nepočuli. Továrenský reset. Tvojich vlastných 72 hodín. Žiadna aplikácia toto nezablokuje — kto sľubuje viac, klame. 0bet je múr s poctivými dverami, a dvere majú svedka."
+      ],
+      [
+        "06 · SÚKROMIE",
+        "Nic neopustí zariadenie. Takmer.",
+        "Bez účtov, bez analytiky, bez reklám. Počítadlo, peniaze, túžba — všetko žije v tvojom telefóne. Jediná výnimka je pulz svedka, a len ak ho zapneš: pseudonymné búšenie srdca — počet dní a stav štítov. Nikdy tvoje meno, nikdy tvoje aplikácie."
+      ]
+    ],
+    "sub": "0bet blokuje kasína na tvojom iPhone Časom pred obrazovkou Apple, zamkne rozhodnutie na 72 hodín a — ak chceš — ticho ukazuje jednému človeku, ktorému veríš, či tvoja ochrana ešte žije.",
+    "title": "0bet — nula stávok denne. Anti-hazardný nástroj pre iPhone.",
+    "witnessLink": "pozrieť živú stránku svedka"
+  },
+  "sl": {
+    "desc": "Blokira igralnice na tvojem iPhonu z Applovim lastnim Časom zaslona, ključavnico za 72 ur in eno izbrano osebo, ki vidi tvoj utrip. Brezplačno, odprta koda, brez računov. Mama bo vedela.",
+    "fine": "brezplačno · odprta koda · brez računov · brez sledenja",
+    "footer": "0bet.mom — ker mama bi morala vedeti.",
+    "h1": "Nič stav na dan.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Odprta koda.",
+    "ossP": "Vsaka vrstica je berljiva: seznami blokiranja, matematika laboratorija, worker priče. Preglej jo, forkaj jo ali preprosto preveri, da delamo, kar ta stran pravi.",
+    "over": "ANTI-IGRALNIŠKI INSTRUMENT",
+    "sections": [
+      [
+        "01 · ŠČIT",
+        "Stroj se neha odpirati.",
+        "Casino aplikacije in igralniške strani blokira Čas zaslona Apple in safari vsebinski ščit — isti sistem, ki mu starši zaupajo, obrnjen s tvojo edino odločitvijo. 0bet ga ne more izklopiti namesto tebe. To je najmočnejše na njem."
+      ],
+      [
+        "02 · KLJUČAVNICA",
+        "72 ur proti impulzu.",
+        "Oslabiti zaščito zahteva čakalno dobo, ne tap. Hrepenenje doseže vrh v minutah; ključavnica drži dneve. Vedno lahko prosiš — odgovor preprosto pride kasneje, ko ga ne potrebuješ več."
+      ],
+      [
+        "03 · PRIČA",
+        "Mama bo vedela.",
+        "Ena povezava, ena oseba, ki jo izbereš. Brez aplikacije zanjo, brez računa — tiho stran prikazuje tvoj čisti dan, tvoje ščite, tvoj zadnji utrip. Če zaščita umre, utrip utihne, in tišina je sporočilo. To je trenutek, na katerega so obljubili paziti."
+      ],
+      [
+        "04 · LABORATORIJ",
+        "Stroj, rentgensko slikan.",
+        "Prava matematika igralnega avtomata teče na tvoji napravi: past obračanja, tri noči ob kolutih, igra treh kozarcev provably-fair. Ne opozorila — prave številke, vrtijo se pred tabo."
+      ],
+      [
+        "05 · POŠTENOST",
+        "Česar ne moremo blokirati.",
+        "Drug telefon. VPN, o katerem nikoli nismo slišali. Tovarniška ponastavitev. Tvojih lastnih 72 ur. Nobena aplikacija tega ne more blokirati — kdor obljublja več, laže. 0bet je zid s poštenimi vrati, in vrata imajo pričo."
+      ],
+      [
+        "06 · ZASEBNOST",
+        "Nič ne zapusti naprave. Skoraj.",
+        "Brez računov, brez analitike, brez oglasov. Števec, denar, hrepenenje — vse živi v tvojem telefonu. Edina izjema je utrip priče, in samo če ga vklopiš: psevdonimni srčni utrip — število dni in stanje ščitov. Nikoli tvoje ime, nikoli tvoje aplikacije."
+      ]
+    ],
+    "sub": "0bet blokira igralnice na tvojem iPhonu s Časom zaslona Apple, zaklene odločitev za 72 ur in — če želiš — tiho pokaže eni osebi, ki ji zaupaš, ali tvoja zaščita še živi.",
+    "title": "0bet — nič stav na dan. Anti-igralniški instrument za iPhone.",
+    "witnessLink": "poglej živo stran priče"
+  },
+  "sv": {
+    "desc": "Blockera casinon på din iPhone med Apples egen Skärmtid, ett 72-timmarslås och en utvald person som ser din puls. Gratis, öppen källkod, inga konton. Mamma kommer att veta.",
+    "fine": "gratis · öppen källkod · inga konton · ingen spårning",
+    "footer": "0bet.mom — för att mamma borde veta.",
+    "h1": "Noll spel om dagen.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Öppen källkod.",
+    "ossP": "Varje rad är läsbar: blockeringslistorna, labbmatematiken, vittnes-workern. Granska den, forka den eller kontrollera bara att vi gör vad den här sidan säger.",
+    "over": "ANTI-SPELVERKTYGET",
+    "sections": [
+      [
+        "01 · SKÖLDEN",
+        "Maskinen slutar öppnas.",
+        "Casinoappar och spelsajter blockeras av Apples egen Skärmtid och en Safari-innehållssköld — samma system som föräldrar litar på, vänt av ditt enda beslut. 0bet kan inte stänga av det åt dig. Det är det starkaste med det."
+      ],
+      [
+        "02 · LÅSET",
+        "72 timmar mot impulsen.",
+        "Att försvaga skyddet kräver en väntetid, inte ett tryck. Suget toppar på minuter; låset håller i dagar. Du kan alltid be om det — svaret kommer bara senare, när du inte längre behöver det."
+      ],
+      [
+        "03 · VITTNET",
+        "Mamma kommer att veta.",
+        "En länk, en person du väljer. Ingen app för dem, inget konto — en tyst sida visar din rena dag, dina sköldar, din sista puls. Om skyddet dör tystnar pulsen, och tystnaden är meddelandet. Det är det ögonblicket de lovat att bry sig om."
+      ],
+      [
+        "04 · LABBET",
+        "Maskinen, röntgad.",
+        "Spelautomatens riktiga matematik körs på din enhet: omsättningsfällan, tre nätter vid hjulen, provably-fair-kopparspelet. Inte varningar — de riktiga siffrorna, snurrande framför dig."
+      ],
+      [
+        "05 · ÄRLIGHETEN",
+        "Vad vi inte kan blockera.",
+        "En annan telefon. En VPN vi aldrig hört talas om. En fabriksåterställning. Dina egna 72 timmar. Ingen app kan blockera det — den som lovar mer ljuger. 0bet är en mur med en ärlig dörr, och dörren har ett vittne."
+      ],
+      [
+        "06 · INTEGRITET",
+        "Ingenting lämnar enheten. Nästan.",
+        "Inga konton, ingen analys, inga annonser. Räkningen, pengarna, suget — allt lever i din telefon. Det enda undantaget är vittnespulsen, och bara om du slår på den: en pseudonym hjärtrytm — dagens antal och sköldarnas tillstånd. Aldrig ditt namn, aldrig dina appar."
+      ]
+    ],
+    "sub": "0bet blockerar casinon på din iPhone med Apples egen Skärmtid, låser beslutet i 72 timmar och visar — om du vill — tyst för en person du litar på om ditt skydd fortfarande lever.",
+    "title": "0bet — noll spel om dagen. Anti-spelverktyget för iPhone.",
+    "witnessLink": "se en levande vittnessida"
+  },
+  "th": {
+    "desc": "บล็อกคาสิโนบน iPhone ของคุณด้วย Screen Time ของ Apple เอง ล็อก 72 ชั่วโมง และคนที่คุณเลือกเพียงคนเดียวที่เห็นการเต้นของคุณ ฟรี โอเพนซอร์ส ไม่ต้องมีบัญชี แม่จะรู้",
+    "fine": "ฟรี · โอเพนซอร์ส · ไม่ต้องมีบัญชี · ไม่ติดตาม",
+    "footer": "0bet.mom — เพราะแม่ควรรู้",
+    "h1": "ไม่เดิมพันเลยในแต่ละวัน",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "โอเพนซอร์ส",
+    "ossP": "ทุกบรรทัดอ่านได้: รายการบล็อก คณิตศาสตร์ของแล็บ worker ของพยาน ตรวจสอบมัน fork มัน หรือแค่เช็คว่าเราทำตามที่หน้านี้พูด",
+    "over": "เครื่องมือต้านการพนัน",
+    "sections": [
+      [
+        "01 · โล่",
+        "เครื่องจักรหยุดเปิด",
+        "แอปคาสิโนและเว็บพนันถูกบล็อกด้วย Screen Time ของ Apple และโล่เนื้อหา Safari — ระบบเดียวกับที่พ่อแม่ไว้ใจ หันกลับด้วยการตัดสินใจเพียงครั้งเดียวของคุณ 0bet ไม่สามารถปิดมันแทนคุณได้ นั่นคือจุดที่แข็งแกร่งที่สุดของมัน"
+      ],
+      [
+        "02 · กุญแจ",
+        "72 ชั่วโมงต้านแรงกระตุ้น",
+        "การทำให้การป้องกันอ่อนลงต้องใช้เวลารอ ไม่ใช่แค่แตะครั้งเดียว ความอยากพุ่งสูงสุดในไม่กี่นาที แต่กุญแจยึดไว้ได้เป็นวัน คุณขอได้เสมอ — คำตอบแค่มาถึงทีหลัง เมื่อคุณไม่ต้องการมันแล้ว"
+      ],
+      [
+        "03 · พยาน",
+        "แม่จะรู้",
+        "ลิงก์เดียว คนที่คุณเลือกเพียงคนเดียว ไม่ต้องมีแอปสำหรับพวกเขา ไม่ต้องมีบัญชี — หน้าเงียบ ๆ แสดงวันที่สะอาดของคุณ โล่ของคุณ การเต้นล่าสุดของคุณ ถ้าการป้องกันตาย การเต้นก็เงียบ และความเงียบคือข้อความ นั่นคือช่วงเวลาที่พวกเขาสัญญาว่าจะใส่ใจ"
+      ],
+      [
+        "04 · แล็บ",
+        "เครื่องจักร เอกซเรย์",
+        "คณิตศาสตร์จริงของสล็อตแมชชีนทำงานบนอุปกรณ์ของคุณ: กับดักเทิร์นโอเวอร์ สามคืนที่วงล้อ เกมถ้วยสามใบของ provably-fair ไม่ใช่คำเตือน — แต่เป็นตัวเลขจริงที่หมุนอยู่ต่อหน้าคุณ"
+      ],
+      [
+        "05 · ความซื่อสัตย์",
+        "สิ่งที่เราบล็อกไม่ได้",
+        "โทรศัพท์อีกเครื่อง VPN ที่เราไม่เคยได้ยิน การรีเซ็ตเป็นค่าจากโรงงาน 72 ชั่วโมงของคุณเอง ไม่มีแอปใดบล็อกสิ่งเหล่านี้ได้ — ใครที่สัญญามากกว่านี้กำลังโกหก 0bet คือกำแพงที่มีประตูซื่อสัตย์ และประตูนั้นมีพยาน"
+      ],
+      [
+        "06 · ความเป็นส่วนตัว",
+        "ไม่มีอะไรออกจากอุปกรณ์ เกือบทั้งหมด",
+        "ไม่มีบัญชี ไม่มีการวิเคราะห์ ไม่มีโฆษณา การนับ เงิน ความอยาก — ทุกอย่างอยู่ในโทรศัพท์ของคุณ ข้อยกเว้นเดียวคือการเต้นของพยาน และเฉพาะเมื่อคุณเปิดมันเท่านั้น: หัวใจเต้นแบบไม่ระบุตัว — จำนวนวันและสถานะของโล่ ไม่ใช่ชื่อของคุณ ไม่ใช่แอปของคุณ ไม่เคย"
+      ]
+    ],
+    "sub": "0bet บล็อกคาสิโนบน iPhone ของคุณด้วย Screen Time ของ Apple ล็อกการตัดสินใจไว้ 72 ชั่วโมง และ — ถ้าคุณต้องการ — ค่อย ๆ บอกคนที่คุณไว้ใจเพียงคนเดียวว่าการป้องกันของคุณยังมีชีวิตอยู่หรือไม่",
+    "title": "0bet — ไม่เดิมพันเลยในแต่ละวัน เครื่องมือต้านการพนันสำหรับ iPhone",
+    "witnessLink": "ดูหน้าพยานสด"
+  },
+  "tr": {
+    "desc": "iPhone'undaki kumarhaneleri Apple'ın kendi Ekran Süresi ile engelle, 72 saatlik kilit ve nabzını gören seçilmiş bir kişi. Ücretsiz, açık kaynak, hesapsız. Anne bilecek.",
+    "fine": "ücretsiz · açık kaynak · hesapsız · takipsiz",
+    "footer": "0bet.mom — çünkü anne bilmeli.",
+    "h1": "Günde sıfır bahis.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Açık kaynak.",
+    "ossP": "Her satır okunabilir: engelleme listeleri, laboratuvar matematiği, tanık worker'ı. Denetle, çatalla ya da sadece bu sayfanın dediğini yaptığımızı doğrula.",
+    "over": "KUMAR KARŞITI ARAÇ",
+    "sections": [
+      [
+        "01 · KALKAN",
+        "Makine artık açılmıyor.",
+        "Kumarhane uygulamaları ve kumar siteleri, Apple'ın kendi Ekran Süresi ve bir Safari içerik kalkanı tarafından engellenir — ebeveynlerin güvendiği aynı sistem, senin tek kararınla tersine çevrilmiş. 0bet onu senin için kapatamaz. En güçlü yanı bu."
+      ],
+      [
+        "02 · KİLİT",
+        "Dürtüye karşı 72 saat.",
+        "Korumayı zayıflatmak bir dokunuş değil, bekleme süresi gerektirir. Dürtü dakikalar içinde zirve yapar; kilit günlerce dayanır. Her zaman isteyebilirsin — cevap sadece sonra gelir, artık ihtiyacın kalmadığında."
+      ],
+      [
+        "03 · TANIK",
+        "Anne bilecek.",
+        "Bir bağlantı, seçtiğin bir kişi. Onlar için uygulama yok, hesap yok — sessiz bir sayfa temiz gününü, kalkanlarını, son nabzını gösterir. Koruma ölürse nabız susar ve sessizlik mesajdır. İşte önemsemeye söz verdikleri an budur."
+      ],
+      [
+        "04 · LABORATUVAR",
+        "Makine, röntgenlenmiş.",
+        "Slot makinesinin gerçek matematiği cihazında çalışır: çevrim tuzağı, makaralarda üç gece, provably-fair bardak oyunu. Uyarılar değil — önünde dönen gerçek sayılar."
+      ],
+      [
+        "05 · DÜRÜSTLÜK",
+        "Engelleyemediklerimiz.",
+        "Başka bir telefon. Hiç duymadığımız bir VPN. Fabrika ayarlarına sıfırlama. Kendi 72 saatin. Hiçbir uygulama bunları engelleyemez — daha fazlasını vadeden yalan söyler. 0bet, dürüst bir kapısı olan bir duvardır ve kapının bir tanığı vardır."
+      ],
+      [
+        "06 · GİZLİLİK",
+        "Hiçbir şey cihazdan çıkmaz. Neredeyse.",
+        "Hesap yok, analitik yok, reklam yok. Sayaç, para, dürtü — hepsi telefonunda yaşar. Tek istisna tanık nabzıdır ve yalnızca açarsan: takma adlı bir kalp atışı — gün sayısı ve kalkanların durumu. Asla adın değil, asla uygulamaların değil."
+      ]
+    ],
+    "sub": "0bet, iPhone'undaki kumarhaneleri Apple'ın kendi Ekran Süresi ile engeller, kararı 72 saat kilitler ve — istersen — güvendiğin tek bir kişiye korumasının hâlâ canlı olup olmadığını sessizce gösterir.",
+    "title": "0bet — günde sıfır bahis. iPhone için kumar karşıtı araç.",
+    "witnessLink": "canlı bir tanık sayfası gör"
+  },
+  "uk": {
+    "desc": "Блокує казино на твоєму iPhone штатним Екранним часом Apple, замком на 72 години і однією вибраною людиною, яка бачить твій пульс. Безкоштовно, open source, без акаунтів. Мама буде знати.",
+    "fine": "безкоштовно · відкритий код · без акаунтів · без стеження",
+    "footer": "0bet.mom — бо мама має знати.",
+    "h1": "Жодної ставки на день.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Відкритий код.",
+    "ossP": "Кожен рядок читається: списки блокування, математика лабораторії, воркер свідка. Аудить, форкай або просто переконайся, що ми робимо те, що тут написано.",
+    "over": "ІНСТРУМЕНТ ПРОТИ АЗАРТНИХ ІГОР",
+    "sections": [
+      [
+        "01 · ЩИТ",
+        "Машина перестає відкриватися.",
+        "Казино-застосунки й сайти азартних ігор блокуються Екранним часом Apple і щитом контенту Safari — та сама система, якій довіряють батьки, повернута твоїм одним рішенням. 0bet не може вимкнути її за тебе. Це найсильніше в ньому."
+      ],
+      [
+        "02 · ЗАМОК",
+        "72 години проти імпульсу.",
+        "Щоб послабити захист, потрібне очікування, а не тап. Тяга сягає піку за хвилини; замок тримає днями. Просити можна завжди — відповідь просто приходить пізніше, коли вона вже не потрібна."
+      ],
+      [
+        "03 · СВІДОК",
+        "Мама буде знати.",
+        "Одне посилання, одна людина, яку ти обереш. Без застосунку для неї, без акаунта — тиха сторінка показує твій чистий день, твої щити, твій останній пульс. Якщо захист помре, пульс мовкне, і тиша — це повідомлення. Саме заради цього моменту вони обіцяли бути поруч."
+      ],
+      [
+        "04 · ЛАБОРАТОРІЯ",
+        "Машина, просвічена.",
+        "Справжня математика ігрового автомата працює на твоєму пристрої: пастка обороту, три ночі біля барабанів, напівчесна гра в наперстки provably-fair. Не застереження — справжні числа, що крутяться перед тобою."
+      ],
+      [
+        "05 · ЧЕСНІСТЬ",
+        "Чого ми не можемо заблокувати.",
+        "Інший телефон. VPN, про який ми ніколи не чули. Заводське скидання. Твої власні 72 години. Жоден застосунок цього не заблокує — хто обіцяє більше, той бреше. 0bet — це мур з чесними дверима, а в дверей є свідок."
+      ],
+      [
+        "06 · ПРИВАТНІСТЬ",
+        "Ніщо не покидає пристрій. Майже.",
+        "Без акаунтів, без аналітики, без реклами. Лічильник, гроші, тяга — все живе в твоєму телефоні. Єдиний виняток — пульс свідка, і тільки якщо ти його увімкнеш: псевдонімне серцебиття — число дня і стан щитів. Ніколи твоє ім'я, ніколи твої застосунки."
+      ]
+    ],
+    "sub": "0bet блокує казино на твоєму iPhone Екранним часом Apple, замикає рішення на 72 години і — якщо хочеш — тихо показує одній людині, якій ти довіряєш, чи твій захист ще живий.",
+    "title": "0bet — жодної ставки на день. Інструмент проти казино для iPhone.",
+    "witnessLink": "подивитися живу сторінку свідка"
+  },
+  "vi": {
+    "desc": "Chặn sòng bạc trên iPhone của bạn bằng chính Thời gian sử dụng của Apple, khóa 72 giờ và một người được chọn nhìn thấy nhịp của bạn. Miễn phí, mã nguồn mở, không tài khoản. Mẹ sẽ biết.",
+    "fine": "miễn phí · mã nguồn mở · không tài khoản · không theo dõi",
+    "footer": "0bet.mom — vì mẹ nên biết.",
+    "h1": "Không một ván cược mỗi ngày.",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "Mã nguồn mở.",
+    "ossP": "Mọi dòng đều đọc được: danh sách chặn, toán học phòng lab, worker nhân chứng. Kiểm toán nó, fork nó, hoặc đơn giản kiểm tra rằng chúng tôi làm đúng như trang này nói.",
+    "over": "CÔNG CỤ CHỐNG CỜ BẠC",
+    "sections": [
+      [
+        "01 · TẤM KHIÊN",
+        "Cỗ máy ngừng mở.",
+        "Ứng dụng casino và trang cờ bạc bị chặn bởi chính Thời gian sử dụng của Apple và một tấm khiên nội dung Safari — cùng hệ thống mà cha mẹ tin dùng, được xoay chuyển bởi một quyết định của bạn. 0bet không thể tắt nó thay bạn. Đó là điều mạnh nhất của nó."
+      ],
+      [
+        "02 · Ổ KHÓA",
+        "72 giờ chống lại xung động.",
+        "Làm suy yếu sự bảo vệ cần một thời gian chờ, không phải một cú chạm. Cơn thúc đẩy đạt đỉnh trong vài phút; ổ khóa giữ được vài ngày. Bạn luôn có thể hỏi — câu trả lời chỉ đến muộn hơn, khi bạn không còn cần nó nữa."
+      ],
+      [
+        "03 · NHÂN CHỨNG",
+        "Mẹ sẽ biết.",
+        "Một liên kết, một người do bạn chọn. Không cần app cho họ, không tài khoản — một trang lặng yên hiển thị ngày sạch của bạn, các tấm khiên, nhịp cuối cùng. Nếu sự bảo vệ chết, nhịp im lặng, và sự im lặng chính là thông điệp. Đó là khoảnh khắc họ đã hứa sẽ để ý."
+      ],
+      [
+        "04 · PHÒNG LAB",
+        "Cỗ máy, dưới tia x.",
+        "Toán học thật của máy slot chạy trên thiết bị của bạn: bẫy doanh thu, ba đêm bên guồng quay, trò ba cốc provably-fair. Không phải lời cảnh báo — những con số thật, quay ngay trước mặt bạn."
+      ],
+      [
+        "05 · SỰ TRUNG THỰC",
+        "Những gì chúng tôi không thể chặn.",
+        "Một chiếc điện thoại khác. Một VPN mà chúng tôi chưa từng nghe. Một lần khôi phục cài đặt gốc. Chính 72 giờ của bạn. Không app nào chặn được những thứ này — ai hứa nhiều hơn là nói dối. 0bet là bức tường có một cánh cửa trung thực, và cánh cửa có một nhân chứng."
+      ],
+      [
+        "06 · QUYỀN RIÊNG TƯ",
+        "Không gì rời khỏi thiết bị. Gần như.",
+        "Không tài khoản, không phân tích, không quảng cáo. Bộ đếm, tiền, cơn thúc đẩy — mọi thứ sống trong điện thoại của bạn. Ngoại lệ duy nhất là nhịp nhân chứng, và chỉ khi bạn bật nó: một nhịp tim ẩn danh — số ngày và trạng thái các tấm khiên. Không bao giờ tên bạn, không bao giờ các app của bạn."
+      ]
+    ],
+    "sub": "0bet chặn sòng bạc trên iPhone của bạn bằng chính Thời gian sử dụng của Apple, khóa quyết định trong 72 giờ và — nếu bạn muốn — lặng lẽ cho một người bạn tin tưởng thấy liệu sự bảo vệ của bạn còn sống không.",
+    "title": "0bet — không một ván cược mỗi ngày. Công cụ chống cờ bạc cho iPhone.",
+    "witnessLink": "xem một trang nhân chứng trực tiếp"
+  },
+  "zh-Hans": {
+    "desc": "用 Apple 自家的屏幕使用时间封锁 iPhone 上的赌场，72 小时的锁，和一个能看到你脉搏的你选定的人。免费，开源，无账户。妈妈会知道。",
+    "fine": "免费 · 开源 · 无账户 · 无追踪",
+    "footer": "0bet.mom — 因为妈妈应该知道。",
+    "h1": "每天零注。",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "开源。",
+    "ossP": "每一行都可读：封锁列表、实验室数学、证人 worker。审计它，fork 它，或者只是核实我们确实在做这个页面所说的事。",
+    "over": "反赌博工具",
+    "sections": [
+      [
+        "01 · 盾",
+        "机器不再打开。",
+        "赌场应用和赌博网站被 Apple 自家的屏幕使用时间和 Safari 内容盾所封锁——正是父母信任的那个系统，被你的一个决定所反转。0bet 无法替你关掉它。这正是它最强的地方。"
+      ],
+      [
+        "02 · 锁",
+        "72 小时对抗冲动。",
+        "削弱防护需要等待时间，而不是一次轻点。冲动在几分钟内达到顶峰；锁能守住数天。你随时可以请求——答案只是晚些到达，那时你已不再需要它。"
+      ],
+      [
+        "03 · 证人",
+        "妈妈会知道。",
+        "一个链接，一个你选定的人。对方不需要应用，不需要账户——一个安静的页面展示你干净的一天、你的盾、你最后的脉搏。如果防护死了，脉搏就沉默，而沉默就是讯息。那就是他们答应过会在意的时刻。"
+      ],
+      [
+        "04 · 实验室",
+        "机器，X 光透视。",
+        "老虎机的真实数学在你的设备上运行：流水陷阱、轮盘旁的三个夜晚、provably-fair 的三杯游戏。不是警告——是在你眼前旋转的真实数字。"
+      ],
+      [
+        "05 · 诚实",
+        "我们无法封锁的东西。",
+        "另一部手机。一个我们从未听说过的 VPN。一次恢复出厂设置。你自己的 72 小时。没有任何应用能封锁这些——承诺更多的人在说谎。0bet 是一堵带有一扇诚实的门的墙，而那扇门有一个证人。"
+      ],
+      [
+        "06 · 隐私",
+        "什么都不离开设备。几乎。",
+        "没有账户，没有分析，没有广告。计数、金钱、冲动——一切都活在你的手机里。唯一的例外是证人脉搏，而且只有当你打开它：一个匿名的心跳——天数和盾的状态。永远不是你的名字，永远不是你的应用。"
+      ]
+    ],
+    "sub": "0bet 用 Apple 自家的屏幕使用时间封锁你 iPhone 上的赌场，把决定锁定 72 小时，并且——如果你愿意——悄悄向你信任的那一个人展示你的防护是否还活着。",
+    "title": "0bet — 每天零注。iPhone 的反赌博工具。",
+    "witnessLink": "查看实时证人页面"
+  },
+  "zh-Hant": {
+    "desc": "用 Apple 自家的螢幕使用時間封鎖 iPhone 上的賭場，72 小時的鎖，和一個能看到你脈搏的你選定的人。免費，開源，無帳戶。媽媽會知道。",
+    "fine": "免費 · 開源 · 無帳戶 · 無追蹤",
+    "footer": "0bet.mom — 因為媽媽應該知道。",
+    "h1": "每天零注。",
+    "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+    "ossH": "開源。",
+    "ossP": "每一行都可讀：封鎖列表、實驗室數學、證人 worker。審計它，fork 它，或者只是核實我們確實在做這個頁面所說的事。",
+    "over": "反賭博工具",
+    "sections": [
+      [
+        "01 · 盾",
+        "機器不再打開。",
+        "賭場應用和賭博網站被 Apple 自家的螢幕使用時間和 Safari 內容盾所封鎖——正是父母信任的那個系統，被你的一個決定所反轉。0bet 無法替你關掉它。這正是它最強的地方。"
+      ],
+      [
+        "02 · 鎖",
+        "72 小時對抗衝動。",
+        "削弱防護需要等待時間，而不是一次輕點。衝動在幾分鐘內達到頂峰；鎖能守住數天。你隨時可以請求——答案只是晚些到達，那時你已不再需要它。"
+      ],
+      [
+        "03 · 證人",
+        "媽媽會知道。",
+        "一個連結，一個你選定的人。對方不需要應用，不需要帳戶——一個安靜的頁面展示你乾淨的一天、你的盾、你最後的脈搏。如果防護死了，脈搏就沉默，而沉默就是訊息。那就是他們答應過會在意的時刻。"
+      ],
+      [
+        "04 · 實驗室",
+        "機器，X 光透視。",
+        "老虎機的真實數學在你的裝置上運行：流水陷阱、輪盤旁的三個夜晚、provably-fair 的三杯遊戲。不是警告——是在你眼前旋轉的真實數字。"
+      ],
+      [
+        "05 · 誠實",
+        "我們無法封鎖的東西。",
+        "另一部手機。一個我們從未聽說過的 VPN。一次恢復出廠設定。你自己的 72 小時。沒有任何應用能封鎖這些——承諾更多的人在說謊。0bet 是一堵帶有一扇誠實的門的牆，而那扇門有一個證人。"
+      ],
+      [
+        "06 · 隱私",
+        "什麼都不離開裝置。幾乎。",
+        "沒有帳戶，沒有分析，沒有廣告。計數、金錢、衝動——一切都活在你的手機裡。唯一的例外是證人脈搏，而且只有當你打開它：一個匿名的心跳——天數和盾的狀態。永遠不是你的名字，永遠不是你的應用。"
+      ]
+    ],
+    "sub": "0bet 用 Apple 自家的螢幕使用時間封鎖你 iPhone 上的賭場，把決定鎖定 72 小時，並且——如果你願意——悄悄向你信任的那一個人展示你的防護是否還活著。",
+    "title": "0bet — 每天零注。iPhone 的反賭博工具。",
+    "witnessLink": "查看即時證人頁面"
+  }
 };
+
+
+// Accept-Language negotiation: exact tag first, then base language, zh resolved
+// to Hans/Hant by region/script hint, en as the floor. Languages follow the app's 34.
+function pickLang(header) {
+  const supported = Object.keys(LAND);
+  const parts = (header || '').toLowerCase().split(',').map(s => s.split(';')[0].trim()).filter(Boolean);
+  for (const p of parts) {
+    if (p.startsWith('zh')) {
+      if (/hant|tw|hk|mo/.test(p) && supported.includes('zh-Hant')) return 'zh-Hant';
+      if (supported.includes('zh-Hans')) return 'zh-Hans';
+    }
+    if (supported.includes(p)) return p;
+    const base = p.split('-')[0];
+    const hit = supported.find(s => s.toLowerCase() === base || s.toLowerCase().startsWith(base + '-'));
+    if (hit) return hit;
+  }
+  return 'en';
+}
 
 function landing(lang) {
   const c = LAND[lang];
   const sections = c.sections.map(([cap, h, p], i) => {
     const extra = i === 2
-      ? '<a class="wl" href="/w/' + DEMO_TOKEN + '>' + c.witnessLink + ' →</a>'
+      ? '<a class="wl" href="/w/' + DEMO_TOKEN + '>' + c.witnessLink + (lang === 'he' || lang === 'ar' ? ' ←' : ' →') + '</a>'
       : '';
     return '<section><div class="cap">' + cap + '</div><h2>' + h + '</h2><p>' + p + '</p>' + extra + '</section>';
   }).join('\n');
@@ -138,7 +1633,7 @@ function landing(lang) {
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     description: c.desc, url: 'https://0bet.mom/',
   });
-  return `<!doctype html><html lang="${lang}"><head>
+  return `<!doctype html><html lang="${lang}"${lang === 'he' || lang === 'ar' ? ' dir="rtl"' : ''}><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${c.title}</title>
@@ -266,7 +1761,7 @@ function page(row, token, lang) {
     ? `<div class="verdict silent">${c.silent}</div><p class="note">${c.silentNote}</p>`
     : `<div class="verdict">${c.alive}</div><p class="note dim">${c.aliveNote}</p>`;
 
-  return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8">
+  return `<!doctype html><html lang="${lang}"${lang === 'he' || lang === 'ar' ? ' dir="rtl"' : ''}><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>0bet — ${esc(label)}</title>
@@ -374,7 +1869,7 @@ export default {
     }
 
     if (url.pathname === '/') {
-      const lang = (request.headers.get('accept-language') || '').toLowerCase().startsWith('ru') ? 'ru' : 'en';
+      const lang = pickLang(request.headers.get('accept-language'));
       return new Response(landing(lang), {
         headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300', 'vary': 'Accept-Language' },
       });

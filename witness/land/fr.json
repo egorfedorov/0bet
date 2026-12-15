@@ -1,0 +1,45 @@
+{
+  "desc": "Bloque les casinos sur ton iPhone avec le Temps d'écran d'Apple, un verrou de 72 heures et une personne choisie qui voit ton pouls. Gratuit, open source, sans compte. Maman le saura.",
+  "fine": "gratuit · open source · sans compte · sans tracking",
+  "footer": "0bet.mom — parce que maman devrait savoir.",
+  "h1": "Zéro pari par jour.",
+  "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+  "ossH": "Open source.",
+  "ossP": "Chaque ligne est lisible : les listes de blocage, les maths du labo, le worker du témoin. Audite-le, forke-le ou vérifie simplement que nous faisons ce que cette page dit.",
+  "over": "L'INSTRUMENT ANTI-CASINO",
+  "sections": [
+    [
+      "01 · LE BOUCLIER",
+      "La machine ne s'ouvre plus.",
+      "Les apps de casino et les sites de jeux d'argent sont bloqués par le Temps d'écran d'Apple et un bouclier de contenu Safari — le même système auquel les parents font confiance, retourné par ta seule décision. 0bet ne peut pas l'éteindre à ta place. C'est sa plus grande force."
+    ],
+    [
+      "02 · LE VERROU",
+      "72 heures contre l'impulsion.",
+      "Affaiblir la protection demande un délai, pas un tap. L'envie culmine en minutes ; le verrou tient des jours. Tu peux toujours demander — la réponse arrive juste plus tard, quand tu n'en as plus besoin."
+    ],
+    [
+      "03 · LE TÉMOIN",
+      "Maman le saura.",
+      "Un lien, une personne que tu choisis. Pas d'app pour elle, pas de compte — une page silencieuse montre ta journée propre, tes boucliers, ton dernier pouls. Si la protection meurt, le pouls se tait, et le silence est le message. C'est exactement le moment où ils ont promis d'être là."
+    ],
+    [
+      "04 · LE LABO",
+      "La machine, radiographiée.",
+      "La vraie mathématique de la machine à sous tourne sur ton appareil : le piège du turnover, trois nuits aux rouleaux, la bonneteau du provably-fair. Pas des avertissements — les vrais chiffres, qui tournent devant toi."
+    ],
+    [
+      "05 · L'HONNÊTETÉ",
+      "Ce que nous ne pouvons pas bloquer.",
+      "Un autre téléphone. Un VPN dont nous n'avons jamais entendu parler. Une réinitialisation d'usine. Tes propres 72 heures. Aucune app ne peut bloquer ça — qui promet plus ment. 0bet est un mur avec une porte honnête, et la porte a un témoin."
+    ],
+    [
+      "06 · VIE PRIVÉE",
+      "Rien ne quitte l'appareil. Presque.",
+      "Pas de comptes, pas d'analytics, pas de pubs. Le compteur, l'argent, l'envie — tout vit sur ton téléphone. La seule exception est le pouls du témoin, et seulement si tu l'actives : un battement de cœur pseudonyme — le nombre de jours et l'état des boucliers. Jamais ton nom, jamais tes apps."
+    ]
+  ],
+  "sub": "0bet bloque les casinos sur ton iPhone avec le Temps d'écran d'Apple, verrouille la décision pour 72 heures et — si tu veux — montre discrètement à une personne de confiance si ta protection est encore vivante.",
+  "title": "0bet — zéro pari par jour. L'instrument anti-casino pour iPhone.",
+  "witnessLink": "voir une page témoin en direct"
+}

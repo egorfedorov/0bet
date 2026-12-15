@@ -1,0 +1,45 @@
+{
+  "desc": "Blokér casinoer på din iPhone med Apples egen Skærmtid, en 72-timers lås og én udvalgt person, der ser din puls. Gratis, open source, ingen konti. Mor vil vide det.",
+  "fine": "gratis · open source · ingen konti · ingen sporing",
+  "footer": "0bet.mom — fordi mor burde vide det.",
+  "h1": "Nul spil om dagen.",
+  "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+  "ossH": "Open source.",
+  "ossP": "Hver linje er læsbar: blokkeringslisterne, lab-matematikken, vidne-workern. Auditér den, fork den eller tjek bare, at vi gør, hvad denne side siger.",
+  "over": "ANTI-SPILVÆRKTØJET",
+  "sections": [
+    [
+      "01 · SKOLDET",
+      "Maskinen holder op med at åbne.",
+      "Casino-apps og spillesider blokeres af Apples egen Skærmtid og et Safari-indholdsskjold — det samme system, forældre stoler på, vendt af din ene beslutning. 0bet kan ikke slå det fra for dig. Det er det stærkeste ved det."
+    ],
+    [
+      "02 · LÅSEN",
+      "72 timer mod impulsen.",
+      "At svække beskyttelsen kræver en ventetid, ikke et tryk. Trangen topper på minutter; låsen holder i dage. Du kan altid bede om det — svaret kommer bare senere, når du ikke længere har brug for det."
+    ],
+    [
+      "03 · VIDNET",
+      "Mor vil vide det.",
+      "Ét link, én person du vælger. Ingen app til dem, ingen konto — en stille side viser din rene dag, dine skjolde, din sidste puls. Hvis beskyttelsen dør, tier pulsen, og stilheden er beskeden. Det er det øjeblik, de har lovet at holde øje med."
+    ],
+    [
+      "04 · LABORATORIET",
+      "Maskinen, røntgenfotograferet.",
+      "Spilleautomatens rigtige matematik kører på din enhed: omsætningsfælden, tre nætter ved hjulene, provably-fair-koppespillet. Ikke advarsler — de rigtige tal, der snurrer foran dig."
+    ],
+    [
+      "05 · ÆRLIGHEDEN",
+      "Hvad vi ikke kan blokere.",
+      "En anden telefon. En VPN, vi aldrig har hørt om. En fabriksnulstilling. Dine egne 72 timer. Ingen app kan blokere det — den der lover mere, lyver. 0bet er en mur med en ærlig dør, og døren har et vidne."
+    ],
+    [
+      "06 · PRIVATLIV",
+      "Intet forlader enheden. Næsten.",
+      "Ingen konti, ingen analyse, ingen reklamer. Tællingen, pengene, trangen — alt lever på din telefon. Den eneste undtagelse er vidnepulsen, og kun hvis du tænder den: en pseudonym hjerterytme — dagens tal og skjoldenes tilstand. Aldrig dit navn, aldrig dine apps."
+    ]
+  ],
+  "sub": "0bet blokerer casinoer på din iPhone med Apples egen Skærmtid, låser beslutningen i 72 timer og viser — hvis du vil — stille for én person, du stoler på, om din beskyttelse stadig lever.",
+  "title": "0bet — nul spil om dagen. Anti-spilværktøjet til iPhone.",
+  "witnessLink": "se en levende vidneside"
+}

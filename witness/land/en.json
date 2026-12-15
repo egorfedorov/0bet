@@ -1,0 +1,45 @@
+{
+  "desc": "Block casinos on your iPhone with Apple's own Screen Time, a 72-hour lock, and one chosen person who sees your pulse. Free, open source, no accounts. Mom will know.",
+  "fine": "free · open source · no accounts · no tracking",
+  "footer": "0bet.mom — because mom should know.",
+  "h1": "Zero bets a day.",
+  "ossBtn": "GITHUB.COM/EGORFEDOROV/0BET",
+  "ossH": "Open source.",
+  "ossP": "Every line is readable: the blocking lists, the lab math, the witness worker. Audit it, fork it, or just check that we do what this page says.",
+  "over": "THE ANTI-GAMBLING INSTRUMENT",
+  "sections": [
+    [
+      "01 · THE SHIELD",
+      "The machine stops opening.",
+      "Casino apps and gambling sites are blocked by Apple's own Screen Time and a Safari content shield — the same system parents trust, turned by your one decision. 0bet cannot switch it off for you. That is the strongest thing about it."
+    ],
+    [
+      "02 · THE LOCK",
+      "72 hours against the impulse.",
+      "Weakening the protection takes a waiting period, not a tap. The urge peaks in minutes; the lock holds for days. You can always ask — the answer just arrives later, when you no longer need it."
+    ],
+    [
+      "03 · THE WITNESS",
+      "Mom will know.",
+      "One link, one person you choose. No app for them, no account — a quiet page shows your clean day, your shields, your last pulse. If the protection dies, the pulse falls silent, and silence is the message. That is the moment they promised to care about."
+    ],
+    [
+      "04 · THE LAB",
+      "The machine, x-rayed.",
+      "The slot machine's real math runs on your device: the turnover trap, three nights at the reels, the provably-fair shell game. Not warnings — the actual numbers, spinning in front of you."
+    ],
+    [
+      "05 · THE HONESTY",
+      "What we cannot block.",
+      "Another phone. A VPN we have never heard of. A factory reset. Your own 72 hours. No app can block these — whoever promises more is lying. 0bet is a wall with an honest door, and the door has a witness."
+    ],
+    [
+      "06 · PRIVACY",
+      "Nothing leaves the device. Almost.",
+      "No accounts, no analytics, no ads. The count, the money, the urge — everything lives on your phone. The one exception is the witness pulse, and only if you switch it on: a pseudonymous heartbeat — the day count and the state of the shields. Never your name, never your apps."
+    ]
+  ],
+  "sub": "0bet blocks casinos on your iPhone with Apple's own Screen Time, locks the decision for 72 hours, and — if you want — quietly shows one person you trust whether your protection is still alive.",
+  "title": "0bet — zero bets a day. The anti-gambling instrument for iPhone.",
+  "witnessLink": "see a live witness page"
+}
