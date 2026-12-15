@@ -10,4 +10,11 @@ class PulseMonitor: DeviceActivityMonitor {
     override func intervalDidStart(for activity: DeviceActivityName) {
         WitnessBeat.postBlocking()
     }
+
+    /// The far edge of the window is a second chance for the same beat — if the start
+    /// found the phone asleep or offline, the end often does not. Two beats per window,
+    /// four windows a day: eight daily proofs of life, and silence stays loud.
+    override func intervalDidEnd(for activity: DeviceActivityName) {
+        WitnessBeat.postBlocking()
+    }
 }

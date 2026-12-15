@@ -38,10 +38,13 @@ struct WitnessScreen: View {
                 }
                 .padding(.top, 6)
 
+                SlashedCherryMark(size: 46)
+                    .padding(.top, 16)
+
                 Text("Mom will know.")
                     .font(InkFont.sans(28, weight: .semibold))
                     .foregroundStyle(Ink.white)
-                    .padding(.top, 10)
+                    .padding(.top, 14)
 
                 Text("Choose one person you trust. They get one link — no app, no account — and see a live page: your clean day, your shields, your last pulse.\n\nIf the protection dies, the pulse falls silent. Silence is the message. That is the moment they promised to care about.")
                     .font(InkFont.sans(16))
@@ -160,7 +163,16 @@ struct WitnessScreen: View {
             }
             .padding(.vertical, 9)
             .overlay(alignment: .bottom) { InkRule() }
+            HStack {
+                InkLabel("PULSE WHEN CLOSED", size: 11)
+                Spacer()
+                InkLabel(witness.pulseArmed >= 4 ? "armed" : "not armed",
+                         color: witness.pulseArmed >= 4 ? Ink.grey : Ink.white, size: 11)
+            }
+            .padding(.vertical, 9)
+            .overlay(alignment: .bottom) { InkRule() }
         }
+        .onAppear { witness.refreshPulseState() }
     }
 
     private var lastBeatText: String {

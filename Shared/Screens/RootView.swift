@@ -175,9 +175,7 @@ struct RootView: View {
         } label: {
             HStack(spacing: 8) {
                 if square {
-                    Rectangle()
-                        .strokeBorder(scene == dest && macOverlay == nil ? Ink.white : Ink.grey, lineWidth: 1.5)
-                        .frame(width: 11, height: 11)
+                    SlashedCherryMark(size: 13, color: scene == dest && macOverlay == nil ? Ink.white : Ink.grey)
                 }
                 Text(title)
                     .font(InkFont.mono(10, weight: .medium))

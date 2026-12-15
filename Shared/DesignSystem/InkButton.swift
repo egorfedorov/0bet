@@ -40,8 +40,8 @@ struct InkPressStyle: ButtonStyle {
     }
 }
 
-/// The navigation rail of the bottom of the screen: LAB, the empty square of the day, HELP.
-/// The square in the middle is never filled — that is the whole brand.
+/// The navigation rail of the bottom of the screen: LAB, the struck cherry of the day, HELP.
+/// The cherry in the middle is never filled — that is the whole brand.
 struct InkRail: View {
     enum Destination {
         case lab, day, help
@@ -57,9 +57,7 @@ struct InkRail: View {
             Button {
                 onPick(.day)
             } label: {
-                Rectangle()
-                    .strokeBorder(current == .day ? Ink.white : Ink.grey, lineWidth: 1.5)
-                    .frame(width: 15, height: 15)
+                SlashedCherryMark(size: 17, color: current == .day ? Ink.white : Ink.grey)
                     .contentShape(Rectangle())
             }
             .buttonStyle(.plain)

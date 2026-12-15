@@ -206,9 +206,11 @@ The first thing in the product that leaves the device: a pseudonymous heartbeat 
 person. Architecture facts that are not obvious from the code:
 - Backend: Cloudflare Worker + D1, `witness/worker.js`, deployed at `0bet.mom` (custom domain)
   AND `zerobet-witness.egorfdrv.workers.dev` — the app tries both, remembers which answered.
-  `/beat` POSTs, `/w/<token>` is the witness page, silence > 36h is the signal. Deploy through
-  the cloudflare-api MCP: gzip+base64 the source, DecompressionStream in the sandbox — plain
-  atob double-encodes UTF-8 and mojibakes the page.
+  `/beat` POSTs, `/w/<token>` is the witness page, silence > 36h is the signal. Deploy with
+  wrangler — it is logged in (OAuth, egorfdrv@gmail.com): `cd witness && npx --no-install wrangler deploy`,
+  D1 queries via `npx --no-install wrangler d1 execute zerobet-witness --remote --command "SQL"`.
+  Do NOT resurrect the gzip+base64-through-MCP dance — it was the pre-wrangler workaround.
+  UTF-8 through any atob path double-encodes — keep everything in the repo file and deploy the file.
 - DeviceActivityMonitor extension (`WitnessPulse/`, bundle `app.zerobet.ios.pulse`) does the
   background beats — networking from this extension works (6MB memory budget, blocking POST
   with a semaphore). Schedules: 4 staggered 15-min windows at 7/13/19/1h, registered in

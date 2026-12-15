@@ -41,6 +41,7 @@
 		313F0EF07C24086F51D959FF /* XrayRelapseScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0A3FC60B7A23B188ED282A /* XrayRelapseScreen.swift */; };
 		31AAC713C98D2724CDEE7680 /* XrayVariableRatioScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD5D7CCB2A42DCDC3843F21 /* XrayVariableRatioScreen.swift */; };
 		34FD29289D23335295C5DE94 /* XrayTargetingScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A477086BF29650767B420DD1 /* XrayTargetingScreen.swift */; };
+		352E5B461ED9F1C4F179353F /* XrayMarks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2805F8589F9A12F9D5C30F10 /* XrayMarks.swift */; };
 		35F3388BB60707A59D273BCD /* ZerobetPulse.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 19A8639D1C945084A498B275 /* ZerobetPulse.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		379296DEC99928017ADB5C75 /* MonteCarlo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CA6F62B14F22C3A7C17B677 /* MonteCarlo.swift */; };
 		379C2B02E5E1FA43F75A4927 /* XrayOffshoreScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84F9853A62266665B9511209 /* XrayOffshoreScreen.swift */; };
@@ -107,6 +108,7 @@
 		896CE22F0D2A622C8D3742C3 /* Notify.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD24C08464F8BE5DF262DFFD /* Notify.swift */; };
 		8C1D7A04724FD9B0FF2B329B /* XrayRtpScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25F190D94553BF5FE473B582 /* XrayRtpScreen.swift */; };
 		8D6A30FAD8498B7F6F071F7B /* CommitmentScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 441D57E446FEA0D313FF7458 /* CommitmentScreen.swift */; };
+		8FB2A6C3E8D85741C6D7869C /* XrayMarks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2805F8589F9A12F9D5C30F10 /* XrayMarks.swift */; };
 		961C1217D764EC48890310BA /* TeachingStrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 658B86E0ADF3AF022BD13CDE /* TeachingStrip.swift */; };
 		9639663C33EF06682DCFFA57 /* JetBrainsMono-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EE403B8E4F254A39A533DFBD /* JetBrainsMono-Bold.ttf */; };
 		96565A8E09A5DE6B31F5001E /* JetBrainsMono-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4328D85C60DFC8939163A567 /* JetBrainsMono-Medium.ttf */; };
@@ -230,6 +232,7 @@
 		25F190D94553BF5FE473B582 /* XrayRtpScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayRtpScreen.swift; sourceTree = "<group>"; };
 		263BE41119E6012701036FA6 /* WitnessScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WitnessScreen.swift; sourceTree = "<group>"; };
 		27828F964D07B436B495CF8E /* JetBrainsMono-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "JetBrainsMono-Regular.ttf"; sourceTree = "<group>"; };
+		2805F8589F9A12F9D5C30F10 /* XrayMarks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayMarks.swift; sourceTree = "<group>"; };
 		2A35664D62441671E6E95C71 /* XrayWillpowerScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayWillpowerScreen.swift; sourceTree = "<group>"; };
 		2A3E6FF000F18035CF02C92B /* ZerobetWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZerobetWidget.swift; sourceTree = "<group>"; };
 		2B71F6252DE3B2676C326644 /* zerobet.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = zerobet.entitlements; sourceTree = "<group>"; };
@@ -455,6 +458,7 @@
 				75C2004F025A3D9DEBB15918 /* InkFont.swift */,
 				8ED118065FB9B0E9E5C75B7D /* InkType.swift */,
 				658B86E0ADF3AF022BD13CDE /* TeachingStrip.swift */,
+				2805F8589F9A12F9D5C30F10 /* XrayMarks.swift */,
 			);
 			path = DesignSystem;
 			sourceTree = "<group>";
@@ -811,6 +815,7 @@
 				B733F60B6D0B0314935780D3 /* XrayLdwScreen.swift in Sources */,
 				88C52D3A2FB53CAA152BEB0D /* XrayLootScreen.swift in Sources */,
 				45AAE7261C67F031240E0BDF /* XrayLtvScreen.swift in Sources */,
+				352E5B461ED9F1C4F179353F /* XrayMarks.swift in Sources */,
 				493056E54989AD32AD37C79B /* XrayMemoryEditScreen.swift in Sources */,
 				69AA22CED07D46DCB9ED5573 /* XrayMirrorsScreen.swift in Sources */,
 				E81F59EBD2339B26F2BA2BFA /* XrayMoneyAfterScreen.swift in Sources */,
@@ -890,6 +895,7 @@
 				41BFEF381BFBB0B7DE9F4B09 /* XrayLdwScreen.swift in Sources */,
 				3FB75F73B8D2B3A4C66A3FD3 /* XrayLootScreen.swift in Sources */,
 				1A25B033631D38D84DFC4A1E /* XrayLtvScreen.swift in Sources */,
+				8FB2A6C3E8D85741C6D7869C /* XrayMarks.swift in Sources */,
 				984EF6405E69070692CFAA05 /* XrayMemoryEditScreen.swift in Sources */,
 				3ED60DF82788AEA60293062F /* XrayMirrorsScreen.swift in Sources */,
 				279B3B0575324C91B88DB351 /* XrayMoneyAfterScreen.swift in Sources */,

@@ -341,7 +341,7 @@ struct ShieldStatusSheet: View {
                     .padding(.top, 8)
 
                 HStack {
-                    CrossedSquareMark(size: 52)
+                    SlashedCherryMark(size: 52)
                         .padding(.trailing, 10)
                     Text("The shield is Apple's own Screen Time, turned by your one decision. 0bet cannot switch it off for you — and that is the strongest thing about it.")
                         .font(InkFont.sans(12.5))

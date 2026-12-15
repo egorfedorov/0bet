@@ -49,20 +49,17 @@ struct CommitmentScreen: View {
                 }
                 .padding(.vertical, 8)
                 .overlay(alignment: .top) { InkRule() }
-                Button {
-                    withAnimation(.inkMove) { witnessUp = true }
-                } label: {
-                    HStack {
-                        InkLabel("SECOND KEY", size: 9)
-                        Spacer()
-                        InkLabel(witness.isSetUp && witness.enabled ? "MOM IS WATCHING" : "—", color: Ink.white, size: 9)
-                    }
-                    .padding(.vertical, 8)
-                    .overlay(alignment: .top) { InkRule() }
-                    .contentShape(Rectangle())
-                }
-                .buttonStyle(.plain)
                 statRow("PAYDAY GUARD", "OFF IN THIS BUILD")
+
+                InkButton(
+                    title: witness.isSetUp && witness.enabled
+                        ? "SECOND KEY — MOM IS WATCHING"
+                        : "SECOND KEY — MOM WILL KNOW",
+                    style: .outline, height: 46
+                ) {
+                    withAnimation(.inkMove) { witnessUp = true }
+                }
+                .padding(.top, 12)
 
                 if store.pendingChangeSince != nil {
                     InkButton(title: "CANCEL THE REQUEST — STAY STRONG", height: 46) {
@@ -103,11 +100,11 @@ struct CommitmentScreen: View {
         .background(Ink.black)
     }
 
-    private func statRow(_ key: LocalizedStringKey, _ value: String) -> some View {
+    private func statRow(_ key: LocalizedStringKey, _ value: LocalizedStringKey) -> some View {
         HStack {
             InkLabel(key, size: 9)
             Spacer()
-            InkLabel(verbatim: value, color: Ink.white, size: 9)
+            InkLabel(value, color: Ink.white, size: 9)
         }
         .padding(.vertical, 8)
         .overlay(alignment: .top) { InkRule() }

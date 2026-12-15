@@ -1,0 +1,10 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "zerobet-witness"
+main = "worker.js"
+compatibility_date = "2024-12-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "zerobet-witness"
+database_id = "086f536a-4f7a-4e20-9200-7d9ba06406e0"

@@ -14,6 +14,7 @@ final class WitnessStore: ObservableObject {
     @Published var label: String
     @Published var enabled: Bool
     @Published var lastBeatAt: TimeInterval
+    @Published var pulseArmed: Int
 
     private let suite = UserDefaults(suiteName: WitnessBeat.group)
 
@@ -23,6 +24,13 @@ final class WitnessStore: ObservableObject {
         label = s?.string(forKey: "witness.label") ?? ""
         enabled = s?.bool(forKey: "witness.enabled") ?? false
         lastBeatAt = s?.double(forKey: "witness.lastBeatAt") ?? 0
+        pulseArmed = s?.integer(forKey: "witness.pulseArmed") ?? 0
+    }
+
+    /// The registration count is written by PulseSchedule in the app's process — re-read it
+    /// when the screen shows, because authorization can change while the app lives.
+    func refreshPulseState() {
+        pulseArmed = suite?.integer(forKey: "witness.pulseArmed") ?? 0
     }
 
     var isSetUp: Bool { !token.isEmpty }

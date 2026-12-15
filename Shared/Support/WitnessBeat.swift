@@ -33,6 +33,7 @@ enum WitnessBeat {
             "fc": suite.bool(forKey: "witness.fcOn"),
             "safari": suite.bool(forKey: "witness.safariOn"),
             "pledged": suite.bool(forKey: "witness.pledgedToday"),
+            "armed": suite.integer(forKey: "witness.pulseArmed"),
         ]
         let label = suite.string(forKey: "witness.label") ?? ""
         if !label.isEmpty { body["label"] = label }

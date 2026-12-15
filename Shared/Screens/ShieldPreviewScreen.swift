@@ -11,7 +11,7 @@ struct ShieldPreviewScreen: View {
         VStack(spacing: 0) {
             Spacer()
             InkLabel("SHIELD · SINCE DAY 001", size: 9)
-            CrossedSquareMark(size: 72)
+            SlashedCherryMark(size: 72)
                 .padding(.top, 16)
             Text(site)
                 .font(InkFont.sans(17, weight: .semibold))
