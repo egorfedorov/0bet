@@ -1,3 +1,4 @@
+#if os(iOS)
 import SwiftUI
 import UIKit
 
@@ -61,3 +62,15 @@ enum ShareCard {
         return renderer.uiImage
     }
 }
+#else
+import SwiftUI
+
+/// macOS never renders the share card — the sheet and renderer are iOS-only. The stub exists
+/// so RootView's debug path compiles on both platforms.
+struct ShareCardView: View {
+    let days: Int
+    let moneyKept: String
+    let spinsNotMade: String
+    var body: some View { EmptyView() }
+}
+#endif

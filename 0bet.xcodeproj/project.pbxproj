@@ -608,8 +608,8 @@
 				tr,
 				uk,
 				vi,
-				zh-Hans,
-				zh-Hant,
+				"zh-Hans",
+				"zh-Hant",
 			);
 			mainGroup = FA6CE7D5EB2B4116366CD22B;
 			minimizedProjectReferenceProxies = 1;
