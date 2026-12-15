@@ -1,0 +1,78 @@
+{
+  "versionLocalizationId": "18bdff8f-fc0a-475d-ae1c-60af307cc65b",
+  "path": ".asc/reports/screenshots-upload/failures-1797336492610931000.json",
+  "rootPath": "/Users/egorfedorov/Downloads/claude/0bet/build/screenshots/final/ru",
+  "displayType": "APP_IPHONE_67",
+  "replace": true,
+  "replacement": {
+    "checksums": {
+      "/Users/egorfedorov/Downloads/claude/0bet/build/screenshots/final/ru/01-day.png": "fb0b7a40fc4e5c1b1507cc442e42da3c",
+      "/Users/egorfedorov/Downloads/claude/0bet/build/screenshots/final/ru/02-lab.png": "181bcfbba2ea52d018a67025d72d7628",
+      "/Users/egorfedorov/Downloads/claude/0bet/build/screenshots/final/ru/03-whales.png": "6f23e8a8660128d2ebf267d608db523e",
+      "/Users/egorfedorov/Downloads/claude/0bet/build/screenshots/final/ru/04-urge.png": "6efc84d79eedb74ff38b29716dbffc7f",
+      "/Users/egorfedorov/Downloads/claude/0bet/build/screenshots/final/ru/05-lock.png": "f27ab98653f60e887b7e20924bc8749c"
+    },
+    "remove": [
+      {
+        "fileName": "01-day.png",
+        "filePath": "",
+        "assetId": "a7800019-81be-8614-801c-9b924b830b67",
+        "checksum": "3e007d29d546a4c6676ec2d532aab2bd",
+        "state": "COMPLETE"
+      },
+      {
+        "fileName": "03-whales.png",
+        "filePath": "",
+        "assetId": "67400019-81be-8614-803d-84fdd191ac23",
+        "checksum": "d3042dfc6fb8f32e02afd4661dd095c6",
+        "state": "COMPLETE"
+      },
+      {
+        "fileName": "04-urge.png",
+        "filePath": "",
+        "assetId": "9ac00019-81be-8614-800e-822d36968165",
+        "checksum": "de8c4a1f50fa138c75d1c07c5412f027",
+        "state": "COMPLETE"
+      },
+      {
+        "fileName": "05-lock.png",
+        "filePath": "",
+        "assetId": "46800019-81be-8614-8028-ba032fb450bf",
+        "checksum": "cb35fccd443dc2ea39f29f1d2069cd28",
+        "state": "COMPLETE"
+      }
+    ]
+  },
+  "setId": "f6933e2b-e96e-4487-bb4a-14089cda9a66",
+  "files": [
+    "/Users/egorfedorov/Downloads/claude/0bet/build/screenshots/final/ru/01-day.png",
+    "/Users/egorfedorov/Downloads/claude/0bet/build/screenshots/final/ru/02-lab.png",
+    "/Users/egorfedorov/Downloads/claude/0bet/build/screenshots/final/ru/03-whales.png",
+    "/Users/egorfedorov/Downloads/claude/0bet/build/screenshots/final/ru/04-urge.png",
+    "/Users/egorfedorov/Downloads/claude/0bet/build/screenshots/final/ru/05-lock.png"
+  ],
+  "pendingFiles": [
+    "/Users/egorfedorov/Downloads/claude/0bet/build/screenshots/final/ru/01-day.png",
+    "/Users/egorfedorov/Downloads/claude/0bet/build/screenshots/final/ru/03-whales.png",
+    "/Users/egorfedorov/Downloads/claude/0bet/build/screenshots/final/ru/04-urge.png",
+    "/Users/egorfedorov/Downloads/claude/0bet/build/screenshots/final/ru/05-lock.png"
+  ],
+  "results": [
+    {
+      "fileName": "02-lab.png",
+      "filePath": "/Users/egorfedorov/Downloads/claude/0bet/build/screenshots/final/ru/02-lab.png",
+      "assetId": "a5400019-81be-8614-800a-1ade8cf9ad9a",
+      "state": "skipped",
+      "skipped": true
+    }
+  ],
+  "failures": [
+    {
+      "fileName": "01-day.png",
+      "error": "The request cannot be fulfilled because of the state of another resource.: Can't Delete Screenshot After Submit for review appScreenshots",
+      "failedPhase": "delete"
+    }
+  ],
+  "error": "The request cannot be fulfilled because of the state of another resource.: Can't Delete Screenshot After Submit for review appScreenshots",
+  "generatedAt": "2026-12-15T12:08:12Z"
+}

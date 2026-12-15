@@ -177,6 +177,7 @@ targets:
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         ITSAppUsesNonExemptEncryption: false
+        LSApplicationCategoryType: public.app-category.healthcare-fitness
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: app.zerobet.ios

@@ -1,5 +1,8 @@
 {
   "desc": "Bloque les casinos sur ton iPhone avec le Temps d'écran d'Apple, un verrou de 72 heures et une personne choisie qui voit ton pouls. Gratuit, open source, sans compte. Maman le saura.",
+  "dlIphone": "POUR IPHONE",
+  "dlMac": "POUR MAC",
+  "dlNote": "en révision — les liens s'activent quand Apple dit oui",
   "fine": "gratuit · open source · sans compte · sans tracking",
   "footer": "0bet.mom — parce que maman devrait savoir.",
   "h1": "Zéro pari par jour.",

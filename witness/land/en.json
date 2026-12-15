@@ -1,5 +1,8 @@
 {
   "desc": "Block casinos on your iPhone with Apple's own Screen Time, a 72-hour lock, and one chosen person who sees your pulse. Free, open source, no accounts. Mom will know.",
+  "dlIphone": "FOR IPHONE",
+  "dlMac": "FOR MAC",
+  "dlNote": "in review — the links wake up when Apple says yes",
   "fine": "free · open source · no accounts · no tracking",
   "footer": "0bet.mom — because mom should know.",
   "h1": "Zero bets a day.",

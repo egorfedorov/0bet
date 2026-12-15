@@ -1,5 +1,8 @@
 {
   "desc": "Blokkold a kaszinókat az iPhone-odon az Apple saját Képernyőidejével, egy 72 órás zárral és egy kiválasztott emberrel, aki látja a pulzusod. Ingyenes, nyílt forráskódú, fiókok nélkül. Anya tudni fogja.",
+  "dlIphone": "IPHONE-RA",
+  "dlMac": "MAC-RE",
+  "dlNote": "felülvizsgálat alatt — a linkek akkor ébrednek, amikor az Apple igent mond",
   "fine": "ingyenes · nyílt forráskódú · fiókok nélkül · nyomon követés nélkül",
   "footer": "0bet.mom — mert anyának tudnia kellene.",
   "h1": "Nulla fogadás naponta.",

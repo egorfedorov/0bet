@@ -70,6 +70,9 @@ const CHERRY_SVG = '<svg width="104" height="104" viewBox="0 0 100 100" fill="no
 const LAND = {
   "ar": {
     "desc": "احظر الكازينوهات على آيفونك بوقت الشاشة الخاص بآبل نفسها، وقفل 72 ساعة، وشخص واحد مختار يرى نبضك. مجاني، مفتوح المصدر، بلا حسابات. ستعرف ماما.",
+    "dlIphone": "لآيفون",
+    "dlMac": "لماك",
+    "dlNote": "قيد المراجعة — تُفعَّل الروابط عندما تقول آبل نعم",
     "fine": "مجاني · مفتوح المصدر · بلا حسابات · بلا تتبع",
     "footer": "0bet.mom — لأن ماما يجب أن تعرف.",
     "h1": "صفر رهان في اليوم.",
@@ -115,6 +118,9 @@ const LAND = {
   },
   "ca": {
     "desc": "Bloca casinos al teu iPhone amb el Temps d'ús de l'Apple, un pany de 72 hores i una persona escollida que veu el teu pols. Gratis, codi obert, sense comptes. La mare ho sabrà.",
+    "dlIphone": "PER A IPHONE",
+    "dlMac": "PER A MAC",
+    "dlNote": "en revisió — els enllaços despertaran quan Apple digui sí",
     "fine": "gratis · codi obert · sense comptes · sense rastreig",
     "footer": "0bet.mom — perquè la mare hauria de saber-ho.",
     "h1": "Zero apostes al dia.",
@@ -160,6 +166,9 @@ const LAND = {
   },
   "cs": {
     "desc": "Blokuje kasina na tvém iPhonu vlastním Časem u obrazovky Apple, zámkem na 72 hodin a jedním vybraným člověkem, který vidí tvůj puls. Zdarma, open source, bez účtů. Máma se to dozví.",
+    "dlIphone": "PRO IPHONE",
+    "dlMac": "PRO MAC",
+    "dlNote": "v recenzi — odkazy se probudí, až Apple řekne ano",
     "fine": "zdarma · otevřený kód · bez účtů · bez sledování",
     "footer": "0bet.mom — protože máma by to měla vědět.",
     "h1": "Nula sázek denně.",
@@ -205,6 +214,9 @@ const LAND = {
   },
   "da": {
     "desc": "Blokér casinoer på din iPhone med Apples egen Skærmtid, en 72-timers lås og én udvalgt person, der ser din puls. Gratis, open source, ingen konti. Mor vil vide det.",
+    "dlIphone": "TIL IPHONE",
+    "dlMac": "TIL MAC",
+    "dlNote": "til gennemgang — linksene vågner, når Apple siger ja",
     "fine": "gratis · open source · ingen konti · ingen sporing",
     "footer": "0bet.mom — fordi mor burde vide det.",
     "h1": "Nul spil om dagen.",
@@ -250,6 +262,9 @@ const LAND = {
   },
   "de": {
     "desc": "Casinos auf deinem iPhone mit Apples eigener Bildschirmzeit sperren, ein 72-Stunden-Schloss und ein ausgewählter Mensch, der deinen Puls sieht. Kostenlos, Open Source, keine Accounts. Mama wird es wissen.",
+    "dlIphone": "FÜRS IPHONE",
+    "dlMac": "FÜRS MAC",
+    "dlNote": "im Review — die Links wachen auf, sobald Apple ja sagt",
     "fine": "kostenlos · open source · keine accounts · kein tracking",
     "footer": "0bet.mom — weil Mama es wissen soll.",
     "h1": "Null Wetten am Tag.",
@@ -295,6 +310,9 @@ const LAND = {
   },
   "el": {
     "desc": "Κλείσε καζίνο στο iPhone σου με τον ίδιο τον Χρόνο Οθόνης της Apple, μια κλειδαριά 72 ωρών και έναν επιλεγμένο άνθρωπο που βλέπει τον παλμό σου. Δωρεάν, ανοιχτός κώδικας, χωρίς λογαριασμούς. Η μαμά θα ξέρει.",
+    "dlIphone": "ΓΙΑ IPHONE",
+    "dlMac": "ΓΙΑ MAC",
+    "dlNote": "υπό εξέταση — οι σύνδεσμοι ενεργοποιούνται όταν η Apple πει ναι",
     "fine": "δωρεάν · ανοιχτός κώδικας · χωρίς λογαριασμούς · χωρίς παρακολούθηση",
     "footer": "0bet.mom — γιατί η μαμά πρέπει να ξέρει.",
     "h1": "Μηδέν στοιχήματα την ημέρα.",
@@ -340,6 +358,9 @@ const LAND = {
   },
   "en": {
     "desc": "Block casinos on your iPhone with Apple's own Screen Time, a 72-hour lock, and one chosen person who sees your pulse. Free, open source, no accounts. Mom will know.",
+    "dlIphone": "FOR IPHONE",
+    "dlMac": "FOR MAC",
+    "dlNote": "in review — the links wake up when Apple says yes",
     "fine": "free · open source · no accounts · no tracking",
     "footer": "0bet.mom — because mom should know.",
     "h1": "Zero bets a day.",
@@ -385,6 +406,9 @@ const LAND = {
   },
   "es": {
     "desc": "Bloquea casinos en tu iPhone con el Tiempo en pantalla de Apple, un cerrojo de 72 horas y una persona elegida que ve tu pulso. Gratis, open source, sin cuentas. Mamá lo sabrá.",
+    "dlIphone": "PARA IPHONE",
+    "dlMac": "PARA MAC",
+    "dlNote": "en revisión — los enlaces despiertan cuando Apple diga sí",
     "fine": "gratis · código abierto · sin cuentas · sin rastreo",
     "footer": "0bet.mom — porque mamá debería saberlo.",
     "h1": "Cero apuestas al día.",
@@ -430,6 +454,9 @@ const LAND = {
   },
   "fi": {
     "desc": "Estä kasinot iPhonessasi Applen omalla Ruutuajalla, 72 tunnin lukolla ja yhdellä valitulla ihmisellä, joka näkee pulssisi. Ilmainen, avoin lähdekoodi, ei tilejä. Äiti tulee tietämään.",
+    "dlIphone": "IPHONELLE",
+    "dlMac": "MACILLE",
+    "dlNote": "arvioinnissa — linkit heräävät, kun Apple sanoo kyllä",
     "fine": "ilmainen · avoin lähdekoodi · ei tilejä · ei seurantaa",
     "footer": "0bet.mom — koska äidin pitäisi tietää.",
     "h1": "Nolla vetoa päivässä.",
@@ -475,6 +502,9 @@ const LAND = {
   },
   "fr": {
     "desc": "Bloque les casinos sur ton iPhone avec le Temps d'écran d'Apple, un verrou de 72 heures et une personne choisie qui voit ton pouls. Gratuit, open source, sans compte. Maman le saura.",
+    "dlIphone": "POUR IPHONE",
+    "dlMac": "POUR MAC",
+    "dlNote": "en révision — les liens s'activent quand Apple dit oui",
     "fine": "gratuit · open source · sans compte · sans tracking",
     "footer": "0bet.mom — parce que maman devrait savoir.",
     "h1": "Zéro pari par jour.",
@@ -520,6 +550,9 @@ const LAND = {
   },
   "he": {
     "desc": "חסום קזינו באייפון שלך עם זמן המסך של אפל עצמה, מנעול של 72 שעות ואדם נבחר אחד שרואה את הדופק שלך. חינם, קוד פתוח, בלי חשבונות. אמא תדע.",
+    "dlIphone": "לאייפון",
+    "dlMac": "ל-MAC",
+    "dlNote": "בבדיקה — הקישורים יתעוררו כשאפל תאמר כן",
     "fine": "חינם · קוד פתוח · בלי חשבונות · בלי מעקב",
     "footer": "0bet.mom — כי אמא צריכה לדעת.",
     "h1": "אפס הימורים ביום.",
@@ -565,6 +598,9 @@ const LAND = {
   },
   "hi": {
     "desc": "अपने iPhone पर कैसीनो को Apple के अपने स्क्रीन टाइम से ब्लॉक करें, 72 घंटे का ताला और एक चुना हुआ व्यक्ति जो आपकी नब्ज देखता है। मुफ्त, ओपन सोर्स, बिना अकाउंट। माँ को पता चल जाएगा।",
+    "dlIphone": "IPHONE के लिए",
+    "dlMac": "MAC के लिए",
+    "dlNote": "समीक्षा में — Apple की हाँ मिलते ही लिंक जाग जाएँगे",
     "fine": "मुफ्त · ओपन सोर्स · बिना अकाउंट · बिना ट्रैकिंग",
     "footer": "0bet.mom — क्योंकि माँ को पता होना चाहिए।",
     "h1": "दिन में शून्य दांव।",
@@ -610,6 +646,9 @@ const LAND = {
   },
   "hr": {
     "desc": "Blokira kazina na tvom iPhoneu Appleovim vlastitim Vremenom zaslona, bravom od 72 sata i jednom odabranom osobom koja vidi tvoj puls. Besplatno, open source, bez računa. Mama će znati.",
+    "dlIphone": "ZA IPHONE",
+    "dlMac": "ZA MAC",
+    "dlNote": "na pregledu — poveznice se bude kad Apple kaže da",
     "fine": "besplatno · otvoreni kod · bez računa · bez praćenja",
     "footer": "0bet.mom — jer mama bi trebala znati.",
     "h1": "Nula oklada dnevno.",
@@ -655,6 +694,9 @@ const LAND = {
   },
   "hu": {
     "desc": "Blokkold a kaszinókat az iPhone-odon az Apple saját Képernyőidejével, egy 72 órás zárral és egy kiválasztott emberrel, aki látja a pulzusod. Ingyenes, nyílt forráskódú, fiókok nélkül. Anya tudni fogja.",
+    "dlIphone": "IPHONE-RA",
+    "dlMac": "MAC-RE",
+    "dlNote": "felülvizsgálat alatt — a linkek akkor ébrednek, amikor az Apple igent mond",
     "fine": "ingyenes · nyílt forráskódú · fiókok nélkül · nyomon követés nélkül",
     "footer": "0bet.mom — mert anyának tudnia kellene.",
     "h1": "Nulla fogadás naponta.",
@@ -700,6 +742,9 @@ const LAND = {
   },
   "id": {
     "desc": "Blokir kasino di iPhone-mu dengan Durasi Layar milik Apple, gembok 72 jam, dan satu orang pilihan yang melihat denyutmu. Gratis, open source, tanpa akun. Mama akan tahu.",
+    "dlIphone": "UNTUK IPHONE",
+    "dlMac": "UNTUK MAC",
+    "dlNote": "dalam peninjauan — tautan aktif saat Apple menyetujui",
     "fine": "gratis · open source · tanpa akun · tanpa pelacakan",
     "footer": "0bet.mom — karena mama harus tahu.",
     "h1": "Nol taruhan sehari.",
@@ -745,6 +790,9 @@ const LAND = {
   },
   "it": {
     "desc": "Blocca i casinò sul tuo iPhone con Tempo di utilizzo di Apple, un lucchetto di 72 ore e una persona scelta che vede il tuo polso. Gratis, open source, senza account. La mamma lo saprà.",
+    "dlIphone": "PER IPHONE",
+    "dlMac": "PER MAC",
+    "dlNote": "in revisione — i link si attivano quando Apple dice sì",
     "fine": "gratis · open source · senza account · senza tracking",
     "footer": "0bet.mom — perché la mamma dovrebbe saperlo.",
     "h1": "Zero scommesse al giorno.",
@@ -790,6 +838,9 @@ const LAND = {
   },
   "ja": {
     "desc": "Apple純正のスクリーンタイムでiPhoneのカジノをブロック。72時間のロックと、あなたの鼓動を見守る選んだひとり。無料、オープンソース、アカウント不要。お母さんに知られる。",
+    "dlIphone": "IPHONE版",
+    "dlMac": "MAC版",
+    "dlNote": "審査中 — Appleの承認後にリンクが有効になります",
     "fine": "無料 · オープンソース · アカウント不要 · トラッキングなし",
     "footer": "0bet.mom — お母さんは知るべきだから。",
     "h1": "一日ゼロベット。",
@@ -835,6 +886,9 @@ const LAND = {
   },
   "ko": {
     "desc": "Apple의 스크린 타임으로 iPhone의 카지노를 차단하고, 72시간 잠금과 당신의 맥박을 보는 단 한 명의 사람. 무료, 오픈소스, 계정 없음. 엄마가 알게 돼.",
+    "dlIphone": "IPHONE용",
+    "dlMac": "MAC용",
+    "dlNote": "심사 중 — Apple이 승인하면 링크가 활성화됩니다",
     "fine": "무료 · 오픈소스 · 계정 없음 · 추적 없음",
     "footer": "0bet.mom — 엄마는 알아야 하니까.",
     "h1": "하루 베팅 제로.",
@@ -880,6 +934,9 @@ const LAND = {
   },
   "ms": {
     "desc": "Sekat kasino pada iPhone anda dengan Masa Skrin Apple sendiri, kunci 72 jam dan seorang insan pilihan yang melihat denyut anda. Percuma, sumber terbuka, tiada akaun. Mak akan tahu.",
+    "dlIphone": "UNTUK IPHONE",
+    "dlMac": "UNTUK MAC",
+    "dlNote": "dalam semakan — pautan aktif apabila Apple berkata ya",
     "fine": "percuma · sumber terbuka · tiada akaun · tiada penjejakan",
     "footer": "0bet.mom — kerana mak patut tahu.",
     "h1": "Kosong taruhan sehari.",
@@ -925,6 +982,9 @@ const LAND = {
   },
   "nb": {
     "desc": "Blokker casinoer på iPhonen din med Apples egen Skjermtid, en 72-timers lås og én utvalgt person som ser pulsen din. Gratis, åpen kildekode, ingen kontoer. Mamma vil vite.",
+    "dlIphone": "FOR IPHONE",
+    "dlMac": "FOR MAC",
+    "dlNote": "til vurdering — lenkene våkner når Apple sier ja",
     "fine": "gratis · åpen kildekode · ingen kontoer · ingen sporing",
     "footer": "0bet.mom — fordi mamma burde vite.",
     "h1": "Null spill om dagen.",
@@ -970,6 +1030,9 @@ const LAND = {
   },
   "nl": {
     "desc": "Blokkeer casino's op je iPhone met Apples eigen Schermtijd, een slot van 72 uur en één gekozen persoon die je pols ziet. Gratis, open source, geen accounts. Mam zal het weten.",
+    "dlIphone": "VOOR IPHONE",
+    "dlMac": "VOOR MAC",
+    "dlNote": "in beoordeling — de links worden actief zodra Apple ja zegt",
     "fine": "gratis · open source · geen accounts · geen tracking",
     "footer": "0bet.mom — omdat mam het zou moeten weten.",
     "h1": "Nul weddenschappen per dag.",
@@ -1015,6 +1078,9 @@ const LAND = {
   },
   "pl": {
     "desc": "Blokuje kasyna na twoim iPhonie przez ekranowy czas Apple, kłódkę na 72 godziny i jedną wybraną osobę, która widzi twój puls. Za darmo, open source, bez kont. Mama będzie wiedziała.",
+    "dlIphone": "NA IPHONE'A",
+    "dlMac": "NA MACA",
+    "dlNote": "w recenzji — linki obudzą się, gdy Apple powie tak",
     "fine": "za darmo · otwarty kod · bez kont · bez śledzenia",
     "footer": "0bet.mom — bo mama powinna wiedzieć.",
     "h1": "Zero zakładów dziennie.",
@@ -1060,6 +1126,9 @@ const LAND = {
   },
   "pt": {
     "desc": "Bloqueia cassinos no teu iPhone com o Tempo de ecrã da Apple, um cadeado de 72 horas e uma pessoa escolhida que vê o teu pulso. Grátis, open source, sem contas. A mamã vai saber.",
+    "dlIphone": "PARA IPHONE",
+    "dlMac": "PARA MAC",
+    "dlNote": "em revisão — os links acordam quando a Apple disser sim",
     "fine": "grátis · código aberto · sem contas · sem rastreio",
     "footer": "0bet.mom — porque a mamã devia saber.",
     "h1": "Zero apostas por dia.",
@@ -1105,6 +1174,9 @@ const LAND = {
   },
   "ro": {
     "desc": "Blochează cazinourile pe iPhone-ul tău cu Screen Time-ul Apple, o lacăt de 72 de ore și o persoană aleasă care îți vede pulsul. Gratuit, open source, fără conturi. Mama va ști.",
+    "dlIphone": "PENTRU IPHONE",
+    "dlMac": "PENTRU MAC",
+    "dlNote": "în revizuire — linkurile se trezesc când Apple spune da",
     "fine": "gratuit · cod deschis · fără conturi · fără urmărire",
     "footer": "0bet.mom — pentru că mama ar trebui să știe.",
     "h1": "Zero pariuri pe zi.",
@@ -1150,6 +1222,9 @@ const LAND = {
   },
   "ru": {
     "desc": "Блокировка казино и ставок на айфоне штатным Экранным временем Apple, замок на 72 часа и один близкий человек, который видит твой пульс. Бесплатно, open source, без аккаунтов. Мама будет знать.",
+    "dlIphone": "ДЛЯ IPHONE",
+    "dlMac": "ДЛЯ MAC",
+    "dlNote": "в ревью — ссылки оживут, когда Apple скажет да",
     "fine": "бесплатно · открытый код · без аккаунтов · без слежки",
     "footer": "0bet.mom — потому что мама должна знать.",
     "h1": "Ни одной ставки в день.",
@@ -1195,6 +1270,9 @@ const LAND = {
   },
   "sk": {
     "desc": "Blokuje kasína na tvojom iPhone vlastným Časom pred obrazovkou Apple, zámkom na 72 hodín a jedným vybraným človekom, ktorý vidí tvoj pulz. Zadarmo, open source, bez účtov. Mama sa to dozvie.",
+    "dlIphone": "PRE IPHONE",
+    "dlMac": "PRE MAC",
+    "dlNote": "v recenzii — odkazy sa prebudia, keď Apple povie áno",
     "fine": "zadarmo · otvorený kód · bez účtov · bez sledovania",
     "footer": "0bet.mom — pretože mama by to mala vedieť.",
     "h1": "Nula stávok denne.",
@@ -1240,6 +1318,9 @@ const LAND = {
   },
   "sl": {
     "desc": "Blokira igralnice na tvojem iPhonu z Applovim lastnim Časom zaslona, ključavnico za 72 ur in eno izbrano osebo, ki vidi tvoj utrip. Brezplačno, odprta koda, brez računov. Mama bo vedela.",
+    "dlIphone": "ZA IPHONE",
+    "dlMac": "ZA MAC",
+    "dlNote": "v pregledu — povezave se prebudijo, ko Apple reče da",
     "fine": "brezplačno · odprta koda · brez računov · brez sledenja",
     "footer": "0bet.mom — ker mama bi morala vedeti.",
     "h1": "Nič stav na dan.",
@@ -1285,6 +1366,9 @@ const LAND = {
   },
   "sv": {
     "desc": "Blockera casinon på din iPhone med Apples egen Skärmtid, ett 72-timmarslås och en utvald person som ser din puls. Gratis, öppen källkod, inga konton. Mamma kommer att veta.",
+    "dlIphone": "FÖR IPHONE",
+    "dlMac": "FÖR MAC",
+    "dlNote": "under granskning — länkarna vaknar när Apple säger ja",
     "fine": "gratis · öppen källkod · inga konton · ingen spårning",
     "footer": "0bet.mom — för att mamma borde veta.",
     "h1": "Noll spel om dagen.",
@@ -1330,6 +1414,9 @@ const LAND = {
   },
   "th": {
     "desc": "บล็อกคาสิโนบน iPhone ของคุณด้วย Screen Time ของ Apple เอง ล็อก 72 ชั่วโมง และคนที่คุณเลือกเพียงคนเดียวที่เห็นการเต้นของคุณ ฟรี โอเพนซอร์ส ไม่ต้องมีบัญชี แม่จะรู้",
+    "dlIphone": "สำหรับ IPHONE",
+    "dlMac": "สำหรับ MAC",
+    "dlNote": "อยู่ระหว่างตรวจสอบ — ลิงก์จะทำงานเมื่อ Apple อนุมัติ",
     "fine": "ฟรี · โอเพนซอร์ส · ไม่ต้องมีบัญชี · ไม่ติดตาม",
     "footer": "0bet.mom — เพราะแม่ควรรู้",
     "h1": "ไม่เดิมพันเลยในแต่ละวัน",
@@ -1375,6 +1462,9 @@ const LAND = {
   },
   "tr": {
     "desc": "iPhone'undaki kumarhaneleri Apple'ın kendi Ekran Süresi ile engelle, 72 saatlik kilit ve nabzını gören seçilmiş bir kişi. Ücretsiz, açık kaynak, hesapsız. Anne bilecek.",
+    "dlIphone": "IPHONE İÇİN",
+    "dlMac": "MAC İÇİN",
+    "dlNote": "incelemede — Apple evet deyince bağlantılar uyanır",
     "fine": "ücretsiz · açık kaynak · hesapsız · takipsiz",
     "footer": "0bet.mom — çünkü anne bilmeli.",
     "h1": "Günde sıfır bahis.",
@@ -1420,6 +1510,9 @@ const LAND = {
   },
   "uk": {
     "desc": "Блокує казино на твоєму iPhone штатним Екранним часом Apple, замком на 72 години і однією вибраною людиною, яка бачить твій пульс. Безкоштовно, open source, без акаунтів. Мама буде знати.",
+    "dlIphone": "ДЛЯ IPHONE",
+    "dlMac": "ДЛЯ MAC",
+    "dlNote": "на ревью — посилання оживуть, коли Apple скаже так",
     "fine": "безкоштовно · відкритий код · без акаунтів · без стеження",
     "footer": "0bet.mom — бо мама має знати.",
     "h1": "Жодної ставки на день.",
@@ -1465,6 +1558,9 @@ const LAND = {
   },
   "vi": {
     "desc": "Chặn sòng bạc trên iPhone của bạn bằng chính Thời gian sử dụng của Apple, khóa 72 giờ và một người được chọn nhìn thấy nhịp của bạn. Miễn phí, mã nguồn mở, không tài khoản. Mẹ sẽ biết.",
+    "dlIphone": "CHO IPHONE",
+    "dlMac": "CHO MAC",
+    "dlNote": "đang xét duyệt — liên kết sẽ hoạt động khi Apple đồng ý",
     "fine": "miễn phí · mã nguồn mở · không tài khoản · không theo dõi",
     "footer": "0bet.mom — vì mẹ nên biết.",
     "h1": "Không một ván cược mỗi ngày.",
@@ -1510,6 +1606,9 @@ const LAND = {
   },
   "zh-Hans": {
     "desc": "用 Apple 自家的屏幕使用时间封锁 iPhone 上的赌场，72 小时的锁，和一个能看到你脉搏的你选定的人。免费，开源，无账户。妈妈会知道。",
+    "dlIphone": "下载 IPHONE 版",
+    "dlMac": "下载 MAC 版",
+    "dlNote": "审核中 — Apple 通过后链接即可使用",
     "fine": "免费 · 开源 · 无账户 · 无追踪",
     "footer": "0bet.mom — 因为妈妈应该知道。",
     "h1": "每天零注。",
@@ -1555,6 +1654,9 @@ const LAND = {
   },
   "zh-Hant": {
     "desc": "用 Apple 自家的螢幕使用時間封鎖 iPhone 上的賭場，72 小時的鎖，和一個能看到你脈搏的你選定的人。免費，開源，無帳戶。媽媽會知道。",
+    "dlIphone": "下載 IPHONE 版",
+    "dlMac": "下載 MAC 版",
+    "dlNote": "審核中 — Apple 通過後連結即可使用",
     "fine": "免費 · 開源 · 無帳戶 · 無追蹤",
     "footer": "0bet.mom — 因為媽媽應該知道。",
     "h1": "每天零注。",
@@ -1688,6 +1790,11 @@ body { position: relative; }
 .oss h2 { margin-top: 0; }
 .oss p { font-size: 15.5px; line-height: 1.65; color: #c9c9c9; margin-top: 12px; }
 .gh { display: block; margin-top: 18px; background: #fff; color: #000; font-family: ui-monospace, monospace; font-size: 13px; font-weight: 700; letter-spacing: .1em; text-decoration: none; text-align: center; padding: 15px 12px; }
+.store { display: flex; gap: 10px; margin-top: 26px; flex-wrap: wrap; }
+.stbtn { flex: 1; min-width: 150px; font-family: ui-monospace, monospace; font-size: 13px; font-weight: 700; letter-spacing: .1em; text-decoration: none; text-align: center; padding: 14px 10px; border: 1px solid #fff; color: #000; background: #fff; }
+a.stbtn:hover { background: #000; color: #fff; }
+span.stbtn { background: transparent; color: #555; border-color: #2a2a2a; cursor: default; }
+.stnote { width: 100%; font-family: ui-monospace, monospace; font-size: 10px; letter-spacing: .08em; color: #555; margin-top: 2px; }
 footer { margin-top: 64px; }
 footer .f1 { font-family: ui-monospace, monospace; font-size: 11px; letter-spacing: .14em; color: #555; }
 footer .f2 { font-family: ui-monospace, monospace; font-size: 11px; letter-spacing: .1em; color: #333; margin-top: 8px; }
@@ -1702,12 +1809,23 @@ ${CHERRY_SVG}
 <div class="over">${c.over}</div>
 <h1>${c.h1}</h1>
 <p class="sub">${c.sub}</p>
+<div class="store">${STORE_LIVE
+  ? '<a class="stbtn" href="' + STORE_URL + '" rel="noopener">' + c.dlIphone + '</a><a class="stbtn" href="' + STORE_URL + '" rel="noopener">' + c.dlMac + '</a>'
+  : '<span class="stbtn">' + c.dlIphone + '</span><span class="stbtn">' + c.dlMac + '</span><div class="stnote">' + c.dlNote + '</div>'}
+</div>
 ${sections}
 <div class="oss"><h2>${c.ossH}</h2><p>${c.ossP}</p><a class="gh" href="https://github.com/egorfedorov/0bet" rel="noopener">${c.ossBtn}</a></div>
 <footer><div class="f1">${c.footer}</div><div class="f2">${c.fine}</div></footer>
 </div></body></html>`;
 }
 
+
+// The App Store link is deterministic from the app id and covers BOTH platforms
+// through universal purchase — one URL, the store shows what the visitor's device runs.
+// False while in review: the buttons render honestly as "soon" and point nowhere.
+// Flip to true and redeploy the moment the approval mail lands.
+const STORE_LIVE = false;
+const STORE_URL = 'https://apps.apple.com/app/id6846932500';
 
 // The demo witness page: synthetic, always live, never written, honest about what it is.
 // It exists so the landing can show the product without exposing anyone's real channel.
