@@ -142,6 +142,10 @@ Verified in the exported IPA: profile FC=True, binary FC=YES, get-task-allow=fal
   same SKU). `app.zerobet.mac` was created in the portal and abandoned — harmless clutter.
 - macOS App Store REQUIRES `LSApplicationCategoryType` in the plist or the upload is rejected
   (error 90242) — iOS does not. It's in project.yml (`public.app-category.healthcare-fitness`).
+- macOS device registration: use the **Provisioning UDID** (`system_profiler SPHardwareDataType`),
+  NOT the Hardware UUID — Apple Silicon Macs carry both, Xcode wants the ECID-style one
+  (00008122-…). Registering the Hardware UUID is silently useless: every build keeps erroring
+  "device isn't registered".
 - macOS screenshots: capture the debug build on the host Mac — the window sometimes spawns
   offscreen, reposition it with AppleScript (`set position of window "0bet"`), shoot at logical
   1280x800 (= physical 2560x1600, an accepted APP_DESKTOP size), flatten alpha before upload
