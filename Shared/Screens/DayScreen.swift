@@ -122,9 +122,11 @@ struct DayScreen: View {
                     .overlay(alignment: .top) { InkRule() }
                 }
 
+                #if os(iOS)
                 if !widgetHintShown && store.isTodayPledged {
                     widgetHint
                 }
+                #endif
 
                 InkButton(title: "THE URGE IS HERE", style: .outline, height: 44) {
                     onUrge()

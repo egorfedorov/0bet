@@ -85,7 +85,7 @@ struct CommitmentScreen: View {
                     .padding(.top, 8)
 
                 #if os(macOS)
-                MacHostsShieldSection()
+                MacDNSShieldSection()
                     .padding(.top, 4)
                 #endif
 

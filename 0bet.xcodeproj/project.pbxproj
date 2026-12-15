@@ -86,13 +86,13 @@
 		6C684894A8793FD1B31569B1 /* XrayStreamerScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A88DF98AD0F9352984A88414 /* XrayStreamerScreen.swift */; };
 		70D39BCB061329CA400A00F7 /* TurnoverTrapScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B2A9AF513F39890BC460DED /* TurnoverTrapScreen.swift */; };
 		711389CC14D9E482007A381B /* DebugSeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = F52BFB84B08E812D78A8656B /* DebugSeed.swift */; };
-		7180C49A945946349E0AAB6C /* MacHostsShield.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DEC81D913B22B95C93BCD4C /* MacHostsShield.swift */; };
 		7182ABE1B2737C1DDB2B30B4 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C227142AA99F52157D3C1693 /* RootView.swift */; };
 		7209245D633570D3EAB999A0 /* XraySunkScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A49452F89B6EC925ADCC0CD0 /* XraySunkScreen.swift */; };
 		73107C596D35B54AA2F20E4D /* XrayIdentityScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99F0A4E307D2A57C88392569 /* XrayIdentityScreen.swift */; };
 		749DE855A578C05572015B9C /* XrayOffshoreScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84F9853A62266665B9511209 /* XrayOffshoreScreen.swift */; };
 		76BF77B72CB4C6B6F3D4809D /* InkButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A40E5825A1CF0B25D3F2D317 /* InkButton.swift */; };
 		77F8E5A39EE207798F43DD77 /* JetBrainsMono-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 27828F964D07B436B495CF8E /* JetBrainsMono-Regular.ttf */; };
+		78853E880F778D5F555861AE /* MacDNSShield.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E5BAD5AB6FEB89C85B9AEAE /* MacDNSShield.swift */; };
 		7909E0EBF92F4D993C08272E /* MedeoSans-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B8B6AF6C7277F662CA123FA8 /* MedeoSans-Variable.ttf */; };
 		7D168A40C2C0BD4F6325E043 /* XrayEnvironmentScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9ED64FC04AF4D5CDAA1DB1E /* XrayEnvironmentScreen.swift */; };
 		7D62EE2F5348386B97F774B0 /* WitnessScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 263BE41119E6012701036FA6 /* WitnessScreen.swift */; };
@@ -118,6 +118,7 @@
 		99F0F0B761F53551D0EF9AF5 /* XrayWhalesScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59B1D2142B0E712DE7DF74F9 /* XrayWhalesScreen.swift */; };
 		9B730D83DBDB45228D6C2980 /* XrayEnvironmentScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9ED64FC04AF4D5CDAA1DB1E /* XrayEnvironmentScreen.swift */; };
 		A873649B076577AFA55BF96F /* XrayWinnerCurseScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AFA24116F6D215CC546270F /* XrayWinnerCurseScreen.swift */; };
+		A9C073B97B3046C505F3A5B2 /* MacDNSShield.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E5BAD5AB6FEB89C85B9AEAE /* MacDNSShield.swift */; };
 		B09140FF3F56E0DF3B9F716C /* XraySpeedScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3452F93B15B2E2C21086D56D /* XraySpeedScreen.swift */; };
 		B0C0F30C2D1E1DB46DFABF5C /* DNSShield.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0F9F235B2BBF47E67AB11E /* DNSShield.swift */; };
 		B15EDA510DAAAA048B52DD2C /* DayScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CBD6A7D7A65A538223BC227 /* DayScreen.swift */; };
@@ -161,7 +162,6 @@
 		EAE24644F8FBC2E9BB8A1F1A /* ZerobetApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB4782CDD02CD50BE17CCADA /* ZerobetApp.swift */; };
 		EED5F98600D909C46EFEAB77 /* LaunchOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12B6BF4C81206FA12827F186 /* LaunchOverlay.swift */; };
 		F08B826C438DF39276B00286 /* XrayLastScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBABF6755032B59E28A27EB3 /* XrayLastScreen.swift */; };
-		F259C7DDB0C59B687688FB7F /* MacHostsShield.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DEC81D913B22B95C93BCD4C /* MacHostsShield.swift */; };
 		F46BD489DBA6D5CFA2545E1C /* JetBrainsMono-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 27828F964D07B436B495CF8E /* JetBrainsMono-Regular.ttf */; };
 		F5A9D5B6266FC75A3BBA9DC8 /* ThreeNightsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0665BC26A58B54F571ECA854 /* ThreeNightsScreen.swift */; };
 		F7341BE5DA9C87F9A5DA4066 /* XrayTiltScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = F796C371EED76EE782E7EA27 /* XrayTiltScreen.swift */; };
@@ -218,6 +218,7 @@
 		0691D143E02390B0CE1073E3 /* 0bet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 0bet.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		07074F3B5CF3DC2A9B024163 /* ShieldManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShieldManager.swift; sourceTree = "<group>"; };
 		0A0F9F235B2BBF47E67AB11E /* DNSShield.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNSShield.swift; sourceTree = "<group>"; };
+		0E5BAD5AB6FEB89C85B9AEAE /* MacDNSShield.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacDNSShield.swift; sourceTree = "<group>"; };
 		11F41EB6369AD0BAE4C3975F /* PulseMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PulseMonitor.swift; sourceTree = "<group>"; };
 		12B6BF4C81206FA12827F186 /* LaunchOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchOverlay.swift; sourceTree = "<group>"; };
 		16F39EC1089A1B0CC82AB1CC /* ContentBlockerRequestHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentBlockerRequestHandler.swift; sourceTree = "<group>"; };
@@ -246,7 +247,6 @@
 		448AE408A429332A12C25987 /* OnboardingScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingScreen.swift; sourceTree = "<group>"; };
 		49F4C8BFF9E4FD44AC3E3AAF /* XrayMoneyAfterScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayMoneyAfterScreen.swift; sourceTree = "<group>"; };
 		4AFA24116F6D215CC546270F /* XrayWinnerCurseScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayWinnerCurseScreen.swift; sourceTree = "<group>"; };
-		4DEC81D913B22B95C93BCD4C /* MacHostsShield.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacHostsShield.swift; sourceTree = "<group>"; };
 		540307617FB86B8C1358DB62 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		5723C02E74081D4B943CDF18 /* SafariBlocker.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = SafariBlocker.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		59B1D2142B0E712DE7DF74F9 /* XrayWhalesScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayWhalesScreen.swift; sourceTree = "<group>"; };
@@ -286,6 +286,7 @@
 		BB4782CDD02CD50BE17CCADA /* ZerobetApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZerobetApp.swift; sourceTree = "<group>"; };
 		C227142AA99F52157D3C1693 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		C5063F8E5D8D579FFA629AF1 /* blocker.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = blocker.entitlements; sourceTree = "<group>"; };
+		C9EFC0E34FC588E224A1DEAE /* zerobet-mac.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "zerobet-mac.entitlements"; sourceTree = "<group>"; };
 		CBABF6755032B59E28A27EB3 /* XrayLastScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XrayLastScreen.swift; sourceTree = "<group>"; };
 		D17CE670541265FB51021704 /* casino-domains.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "casino-domains.txt"; sourceTree = "<group>"; };
 		D675C853962BC34685BDF938 /* Ink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ink.swift; sourceTree = "<group>"; };
@@ -347,6 +348,7 @@
 			isa = PBXGroup;
 			children = (
 				6F1DD44319ABE802C7FE6C42 /* Info.plist */,
+				C9EFC0E34FC588E224A1DEAE /* zerobet-mac.entitlements */,
 				70497D2AB5BC76BD8C0BD07C /* ZerobetMacApp.swift */,
 			);
 			path = macOS;
@@ -479,7 +481,7 @@
 			children = (
 				D17CE670541265FB51021704 /* casino-domains.txt */,
 				0A0F9F235B2BBF47E67AB11E /* DNSShield.swift */,
-				4DEC81D913B22B95C93BCD4C /* MacHostsShield.swift */,
+				0E5BAD5AB6FEB89C85B9AEAE /* MacDNSShield.swift */,
 				F83AD557865BA2ACABE16E42 /* WebShield.swift */,
 			);
 			path = Blocker;
@@ -786,7 +788,7 @@
 				63B8C5FC9E9F20C56F3E436D /* InkType.swift in Sources */,
 				6507B6857D5AA6C42D0D5373 /* LabScreen.swift in Sources */,
 				EED5F98600D909C46EFEAB77 /* LaunchOverlay.swift in Sources */,
-				7180C49A945946349E0AAB6C /* MacHostsShield.swift in Sources */,
+				A9C073B97B3046C505F3A5B2 /* MacDNSShield.swift in Sources */,
 				379296DEC99928017ADB5C75 /* MonteCarlo.swift in Sources */,
 				279E0E9736696383503EF392 /* Notify.swift in Sources */,
 				0A36082C6CF0FE31CB37D7C7 /* OnboardingScreen.swift in Sources */,
@@ -868,7 +870,7 @@
 				E3D6F3BA9958297BE475BD88 /* InkType.swift in Sources */,
 				2572523C4E109FC3E0CB671C /* LabScreen.swift in Sources */,
 				663D1880B9756F1A4B85DB1F /* LaunchOverlay.swift in Sources */,
-				F259C7DDB0C59B687688FB7F /* MacHostsShield.swift in Sources */,
+				78853E880F778D5F555861AE /* MacDNSShield.swift in Sources */,
 				4315ACD05A420E3BD5B60716 /* MonteCarlo.swift in Sources */,
 				896CE22F0D2A622C8D3742C3 /* Notify.swift in Sources */,
 				82026D19B9D1F51FCC02091B /* OnboardingScreen.swift in Sources */,
@@ -1025,13 +1027,14 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "macOS/zerobet-mac.entitlements";
 				COMBINE_HIDPI_IMAGES = YES;
 				INFOPLIST_FILE = macOS/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = app.zerobet.mac;
+				PRODUCT_BUNDLE_IDENTIFIER = app.zerobet.ios;
 				SDKROOT = macosx;
 			};
 			name = Release;
@@ -1101,13 +1104,14 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "macOS/zerobet-mac.entitlements";
 				COMBINE_HIDPI_IMAGES = YES;
 				INFOPLIST_FILE = macOS/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = app.zerobet.mac;
+				PRODUCT_BUNDLE_IDENTIFIER = app.zerobet.ios;
 				SDKROOT = macosx;
 			};
 			name = Debug;

@@ -154,6 +154,13 @@ targets:
     type: application
     platform: macOS
     productName: 0bet
+    entitlements:
+      path: macOS/zerobet-mac.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.network.client: true
+        com.apple.developer.networking.networkextension:
+          - dns-settings
     sources:
       - path: macOS
       - path: Shared
@@ -172,5 +179,5 @@ targets:
         ITSAppUsesNonExemptEncryption: false
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: app.zerobet.mac
+        PRODUCT_BUNDLE_IDENTIFIER: app.zerobet.ios
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
