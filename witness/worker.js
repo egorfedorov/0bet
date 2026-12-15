@@ -21,6 +21,7 @@ async function beat(request, env) {
   let b;
   try { b = await request.json(); } catch { return json({ error: 'bad json' }, 400); }
   const t = String(b.t || '');
+  if (t === DEMO_TOKEN) return json({ ok: true, demo: true });
   if (!TOKEN_RE.test(t)) return json({ error: 'bad token' }, 400);
 
   const now = Math.floor(Date.now() / 1000);
@@ -127,7 +128,7 @@ function landing(lang) {
   const c = LAND[lang];
   const sections = c.sections.map(([cap, h, p], i) => {
     const extra = i === 2
-      ? '<a class="wl" href="/w/testtoken_abc123456789_XYZ">' + c.witnessLink + ' →</a>'
+      ? '<a class="wl" href="/w/' + DEMO_TOKEN + '>' + c.witnessLink + ' →</a>'
       : '';
     return '<section><div class="cap">' + cap + '</div><h2>' + h + '</h2><p>' + p + '</p>' + extra + '</section>';
   }).join('\n');
@@ -189,6 +190,11 @@ ${sections}
 <footer><div class="f1">${c.footer}</div><div class="f2">${c.fine}</div></footer>
 </div></body></html>`;
 }
+
+
+// The demo witness page: synthetic, always live, never written, honest about what it is.
+// It exists so the landing can show the product without exposing anyone's real channel.
+const DEMO_TOKEN = 'demo-witness-page-0bet-example';
 
 const COPY = {
   en: {
@@ -290,6 +296,7 @@ function page(row, token, lang) {
   .note.dim { color: #8a8a8a; }
   .what { margin-top: 44px; font-size: 13px; line-height: 1.6; color: #8a8a8a; border-top: 1px solid #1f1f1f; padding-top: 18px; }
   .meta { font-family: ui-monospace, monospace; font-size: 11px; color: #555; margin-top: 8px; }
+  .demoribbon { font-family: ui-monospace, monospace; font-size: 10px; letter-spacing: .14em; color: #555; border: 1px solid #2a2a2a; display: inline-block; padding: 5px 9px; margin-top: 10px; }
   .mom { margin-top: 34px; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #444; font-family: ui-monospace, monospace; }
 </style></head><body>
 <div class="logo"><svg width="52" height="52" viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-linecap="round" aria-label="0bet">
@@ -299,7 +306,7 @@ function page(row, token, lang) {
   <path d="M 66 61 C 64 45 62 30 60 17" stroke-width="6" fill="none"/>
   <line x1="13" y1="9" x2="91" y2="93" stroke-width="9"/>
 </svg></div>
-<div class="tag">0bet — ${c.title}</div>
+<div class="tag">0bet — ${c.title}</div>\n${row.demo ? `<div class="demoribbon">${lang === 'ru' ? 'ДЕМО — ТАК ВЫГЛЯДИТ ЖИВАЯ СТРАНИЦА' : 'DEMO — THIS IS WHAT A LIVE PAGE LOOKS LIKE'}</div>` : ''}
 <h1>${esc(label)}</h1>
 <div class="daynum">${String(row.day)}</div>
 <div class="daycap">${c.day} — ${c.clean}</div>
@@ -332,7 +339,11 @@ export default {
 
     const wMatch = url.pathname.match(/^\/w\/([A-Za-z0-9_-]{22,48})$/);
     if (wMatch) {
-      const row = await env.DB.prepare('SELECT * FROM beats WHERE token = ?').bind(wMatch[1]).first();
+      const nowSec = Math.floor(Date.now() / 1000);
+      const row = wMatch[1] === DEMO_TOKEN
+        ? { token: DEMO_TOKEN, label: 'demo', day: 47, fc: 1, safari: 1, lock_until: 1, pledged: 1,
+            relapsed_at: 0, armed: 4, last_beat: nowSec - 420, created: nowSec - 47 * 86400, beats: 312, demo: 1 }
+        : await env.DB.prepare('SELECT * FROM beats WHERE token = ?').bind(wMatch[1]).first();
       const lang = (request.headers.get('accept-language') || '').toLowerCase().startsWith('ru') ? 'ru' : 'en';
       if (!row) {
         const c = COPY[lang];

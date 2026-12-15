@@ -7,6 +7,7 @@ import UIKit
 /// Nothing pulses, nothing sparkles. The absence is the reward.
 struct DayScreen: View {
     @ObservedObject private var store = DayStore.shared
+    @ObservedObject private var witness = WitnessStore.shared
     var onUrge: () -> Void
     var onCommitment: () -> Void
 
@@ -18,6 +19,7 @@ struct DayScreen: View {
     }
     #endif
     @State private var shieldDetail = false
+    @State private var witnessUp = false
     @AppStorage("teaching.widgethint") private var widgetHintShown = false
 
     var body: some View {
@@ -39,6 +41,14 @@ struct DayScreen: View {
             ZStack {
                 Ink.black.ignoresSafeArea()
                 ShieldStatusSheet(close: { shieldDetail = false })
+            }
+            .presentationDetents([.large])
+            .presentationDragIndicator(.hidden)
+        }
+        .sheet(isPresented: $witnessUp) {
+            ZStack {
+                Ink.black.ignoresSafeArea()
+                WitnessScreen(onClose: { witnessUp = false })
             }
             .presentationDetents([.large])
             .presentationDragIndicator(.hidden)
@@ -116,16 +126,23 @@ struct DayScreen: View {
                     widgetHint
                 }
 
-                HStack(spacing: 8) {
-                    InkButton(title: "THE URGE IS HERE", style: .outline, height: 44) {
-                        onUrge()
-                    }
-                    InkButton(title: "LOCK", style: .outline, height: 44) {
-                        onCommitment()
-                    }
-                    .frame(width: 90)
+                InkButton(title: "THE URGE IS HERE", style: .outline, height: 44) {
+                    onUrge()
                 }
                 .padding(.top, 14)
+
+                HStack(spacing: 8) {
+                    InkButton(title: "PROTECTION", style: .outline, height: 44) {
+                        onCommitment()
+                    }
+                    InkButton(
+                        title: witness.isSetUp && witness.enabled ? "MOM IS WATCHING" : "MOM WILL KNOW",
+                        style: .outline, height: 44
+                    ) {
+                        witnessUp = true
+                    }
+                }
+                .padding(.top, 8)
 
                 #if os(iOS)
                 if store.isTodayPledged {
@@ -224,6 +241,7 @@ struct MilestoneOverlay: View {
     var onDone: () -> Void
 
     @ObservedObject private var store = DayStore.shared
+    @ObservedObject private var witness = WitnessStore.shared
 
     private var sentence: String {
         switch day {
@@ -275,6 +293,7 @@ struct MilestoneOverlay: View {
 /// is worse than no counter. Nothing earned is erased — the lifetime count keeps everything.
 struct RelapseSheet: View {
     @ObservedObject private var store = DayStore.shared
+    @ObservedObject private var witness = WitnessStore.shared
     var close: () -> Void
 
     var body: some View {
