@@ -216,6 +216,7 @@ person. Architecture facts that are not obvious from the code:
   D1 queries via `npx --no-install wrangler d1 execute zerobet-witness --remote --command "SQL"`.
   Do NOT resurrect the gzip+base64-through-MCP dance — it was the pre-wrangler workaround.
   UTF-8 through any atob path double-encodes — keep everything in the repo file and deploy the file.
+  Public SEO contract check after touching the worker landing/sitemap/privacy routes: `node witness/check-seo.mjs`.
 - DeviceActivityMonitor extension (`WitnessPulse/`, bundle `app.zerobet.ios.pulse`) does the
   background beats — networking from this extension works (6MB memory budget, blocking POST
   with a semaphore). Schedules: 4 staggered 15-min windows at 7/13/19/1h, registered in
